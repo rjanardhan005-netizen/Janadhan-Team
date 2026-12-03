@@ -51,12 +51,12 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
       - name: Run model-independent backend & contract tests
-        run: pytest tests/test_contracts.py tests/test_fieldwork.py -v
+        run: python -m pytest tests/test_contracts.py tests/test_fieldwork.py -v
       - name: Run automated security audit (21 control groups)
         run: python scripts/security_audit.py
       - name: Verify model-independent CPU startup & /api/health
         run: |
-          python -c "
+          PYTHONPATH=. python -c "
           import os, tempfile
           from fastapi.testclient import TestClient
           os.environ['PHYTO_DATA_DIR'] = tempfile.mkdtemp()
