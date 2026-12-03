@@ -1,0 +1,28 @@
+"use client";
+import React,{useEffect,useState} from "react";
+import {forms,parent,label} from "./views";
+export type Row={id:string,title:string,payload:any,parent_id?:string,created:string};
+export async function api(path:string,method="GET",body?:any,signal?:AbortSignal){
+ const form=body instanceof FormData;const res=await fetch("/api/"+path,{method,headers:body&&!form?{"Content-Type":"application/json"}:{},body:body?(form?body:JSON.stringify(body)):undefined,signal,cache:"no-store"});
+ const d=await res.json();if(!res.ok)throw Error(typeof d.detail==="string"?d.detail:JSON.stringify(d.detail));return d;
+}
+export function useGet(path:string){const [data,set]=useState<any>(null),[err,setErr]=useState(""),[seq,bump]=useState(0);
+ useEffect(()=>{let on=true;set(null);setErr("");if(path)api(path).then(x=>on&&set(x)).catch(e=>on&&setErr(e.message));return()=>{on=false}},[path,seq]);return {data,err,refresh:()=>bump(x=>x+1)};
+}
+export function Notice({s}:{s:string}){return s?<p role="status" className="notice">{s}</p>:null}
+export function Empty({s}:{s:string}){return <div className="empty">{s}</div>}
+export function Exports({kind}:{kind:string}){return <div className="tools">{["csv","json","pdf"].map(f=><a className="chip" key={f} href={"/api/export/"+kind+"/"+f} download>{f.toUpperCase()} ↓</a>)}</div>}
+export function Table({rows,actions}:{rows:Row[],actions?:(r:Row)=>React.ReactNode}){return rows.length?<div className="scroll"><table><thead><tr><th>Record</th><th>Details</th><th>Recorded (UTC)</th>{actions&&<th>Actions</th>}</tr></thead><tbody>{rows.map(r=><tr key={r.id}><td>{r.title}</td><td>{Object.entries(r.payload||{}).filter(([k])=>!["sha256","series"].includes(k)).map(([k,v])=><div key={k}><small>{label(k)}</small> {typeof v==='object'?JSON.stringify(v):String(v)}</div>)}</td><td>{r.created?.slice(0,16).replace("T"," ")}</td>{actions&&<td>{actions(r)}</td>}</tr>)}</tbody></table></div>:<Empty s="No records in this collection yet."/>}
+export function Entry({kind}:{kind:string}){
+ const [q,setQ]=useState(""),[page,pg]=useState(0),[editing,edit]=useState<Row|null>(null),[open,show]=useState(false),[msg,say]=useState("");
+ const rows=useGet("records/"+kind+"?limit=20&offset="+page*20+"&q="+encodeURIComponent(q)),ps=useGet(parent[kind]?"records/"+parent[kind]:""),cat=useGet(kind==="fields"?"catalog":"");
+ const save=async(e:React.FormEvent<HTMLFormElement>)=>{e.preventDefault();let f=Object.fromEntries(new FormData(e.currentTarget));const {title,parent_id,...payload}=f;
+ try{await api("records/"+kind+(editing?"/"+editing.id:""),editing?"PUT":"POST",{title,parent_id:parent_id||null,payload:Object.fromEntries(Object.entries(payload).filter(v=>v[1]!==""))});show(false);edit(null);rows.refresh();say("Record saved.")}catch(e:any){say(e.message)}};
+ return <section className="panel"><div className="bar"><div><p className="eyebrow">FIELD REGISTER</p><h2>{label(kind)}</h2></div><button onClick={()=>{edit(null);show(!open)}}>＋ Add record</button></div><Notice s={msg||rows.err||ps.err}/>
+ {open&&<form key={editing?.id||"new"} onSubmit={save} className="formgrid"><label>Record name<input required name="title" defaultValue={editing?.title}/></label>{parent[kind]&&<label>{label(parent[kind])}<select required name="parent_id" defaultValue={editing?.parent_id}><option value="">Select parent record</option>{ps.data?.map((r:Row)=><option key={r.id} value={r.id}>{r.title}</option>)}</select>{ps.data?.length===0&&<small>Create a {parent[kind]} record first.</small>}</label>}
+ {forms[kind]?.map(k=><label key={k}>{label(k)}{k==="crop"?<select name={k} defaultValue={editing?.payload[k]}><option value="">Select crop</option>{cat.data?.crops.map((c:string)=><option key={c}>{c}</option>)}</select>:<input name={k} type={k.includes("date")?"date":k==="observed_at"?"datetime-local":"text"} defaultValue={editing?.payload[k]!=null?(typeof editing.payload[k]==='object'?JSON.stringify(editing.payload[k]):editing.payload[k]):undefined}/>}</label>)}<div className="tools"><button>Save record</button><button type="button" className="secondary" onClick={()=>show(false)}>Cancel</button></div></form>}
+ <div className="bar"><input className="search" aria-label="Filter records" placeholder="Filter records…" value={q} onChange={e=>{setQ(e.target.value);pg(0)}}/><Exports kind={kind}/></div>
+ {rows.data?<Table rows={rows.data} actions={r=><div className="tools"><button className="link" onClick={()=>{edit(r);show(true)}}>Edit</button><button className="link" onClick={async()=>{if(confirm("Delete this record and its dependent records?"))try{await api("records/"+kind+"/"+r.id,"DELETE");rows.refresh()}catch(e:any){say(e.message)}}}>Delete</button></div>}/>:<p aria-busy="true">Loading records…</p>}
+ <div className="tools"><button className="chip" disabled={!page} onClick={()=>pg(page-1)}>Previous</button><button className="chip" disabled={rows.data?.length!==20} onClick={()=>pg(page+1)}>Next</button></div>
+ {["soil","environment","metrics","datasets","experiments"].includes(kind)&&<form className="inline" onSubmit={async e=>{e.preventDefault();const f=new FormData(e.currentTarget);try{const x=await api("import/"+kind+"?parent="+(f.get("parent")||""),"POST",f);say(x.imported+" rows imported");rows.refresh()}catch(e:any){say(e.message)}}}><label>Import CSV<input type="file" name="file" required accept=".csv"/></label>{parent[kind]&&<label>Default parent<select name="parent"><option value="">From file</option>{ps.data?.map((r:Row)=><option key={r.id} value={r.id}>{r.title}</option>)}</select></label>}<button className="secondary">Import</button></form>}</section>
+}

@@ -1,0 +1,72 @@
+# Python & Virtual Environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node.js & Next.js
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+npm-debug.log*
+
+# Local Runtime State, User Databases & Uploads
+var/
+backups/
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.db-wal
+test-results/
+validation/browser-workspace*/
+
+# Secrets & Environment Files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+secrets/
+
+# AI Model Weights, Checkpoints & GGUF Binaries (Never commit weights)
+*.pt
+*.pth
+*.safetensors
+*.gguf
+*.onnx
+*.h5
+*.hdf5
+*.ckpt
+*.bin
+*.pkl
+*.joblib
+models/*/weights/
+models/**/*.pt
+models/**/*.pth
+models/**/*.safetensors
+models/**/*.gguf
+
+# Training Corpora, Large Datasets & Experiment Logs
+data/
+runs/
+experiments/
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.parquet
+*.jsonl
+logs/
+*.log
+
+# Unrelated Local Projects
+Frameforge/
+DiscoveryLab/

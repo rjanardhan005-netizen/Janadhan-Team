@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "model_name": "PhytoSim-AKM",
+  "architecture": "Agricultural Knowledge Model + Hybrid RAG + GGUF-Compatible Provider Interface",
+  "version": "4.0.0-contract",
+  "component": "AKM",
+  "expected_weight_location": "models/akm/weights/model.gguf",
+  "supported_providers": ["disabled", "local-python", "gguf", "http", "lm-studio", "ollama", "openai-compatible"],
+  "input_schema": {
+    "contract": "AKMRequest",
+    "required_fields": ["messages"]
+  },
+  "output_schema": {
+    "contract": "AKMResult",
+    "fields": ["text", "citations"]
+  },
+  "preprocessing_requirements": {
+    "prompt_template": "ChatML / OpenAI messages array",
+    "rag_grounding": "SQLite FTS5 / Hybrid retrieval citations"
+  },
+  "hardware_requirements": {
+    "cpu_supported": true,
+    "min_ram_gb": 4,
+    "recommended_vram_gb": 2
+  },
+  "checksum_sha256": "PENDING_WEIGHT_RELEASE",
+  "license": "Pending upstream foundation model & adapter release clearance",
+  "evaluation_metrics": {},
+  "integration_status": "disabled_awaiting_weights"
+}

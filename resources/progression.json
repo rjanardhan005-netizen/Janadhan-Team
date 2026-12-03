@@ -1,0 +1,29 @@
+{
+  "source": "runs/study-evaluation/dpsm_v2_held_site_season.json",
+  "sha256": "a1cbc36e0b1e3b3ae193e86c61596208f11a18bebdb4c976d8d04a279ba82b88",
+  "results": {
+    "no_intervention": {
+      "held_out_site_seasons": 15,
+      "transitions": 11582,
+      "persistence_next_visit_rmse": 0.0459,
+      "markov_prior_next_visit_rmse": 0.0591,
+      "markov_fitted_cv_next_visit_rmse": 0.0623,
+      "empirical_mean_endpoint_rmse": 0.2688,
+      "markov_prior_exact_stage_acc": 0.9725,
+      "markov_fitted_cv_exact_stage_acc": 0.9723,
+      "markov_fitted_within_1_stage_acc": 0.9951
+    },
+    "fungicide_application": {
+      "held_out_site_seasons": 18,
+      "transitions": 114850,
+      "persistence_next_visit_rmse": 0.02,
+      "markov_prior_next_visit_rmse": 0.0541,
+      "markov_fitted_cv_next_visit_rmse": 0.0535,
+      "empirical_mean_endpoint_rmse": 0.3527,
+      "markov_prior_exact_stage_acc": 0.9904,
+      "markov_fitted_cv_exact_stage_acc": 0.9921,
+      "markov_fitted_within_1_stage_acc": 0.9993
+    }
+  },
+  "status": "Imported saved study"
+}

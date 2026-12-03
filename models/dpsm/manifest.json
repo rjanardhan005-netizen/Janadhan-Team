@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "model_name": "PhytoSim-ContextMarkovDPSM",
+  "architecture": "5-State Context-Dependent Markov Disease Progression Model",
+  "version": "2.0.0",
+  "component": "DPSM",
+  "expected_weight_location": "models/dpsm/weights/dpsm_calibrated.json",
+  "supported_providers": ["disabled", "local-python"],
+  "input_schema": {
+    "contract": "DPSMRequest",
+    "required_fields": ["initial_state", "events", "duration"]
+  },
+  "output_schema": {
+    "contract": "DPSMResult",
+    "fields": ["trajectory", "intervals"]
+  },
+  "preprocessing_requirements": {
+    "severity_states": ["healthy", "mild", "moderate", "severe", "critical"],
+    "weather_inputs": ["temperature_c", "humidity_pct", "rainfall_mm_24h"]
+  },
+  "hardware_requirements": {
+    "cpu_supported": true,
+    "min_ram_gb": 1,
+    "recommended_vram_gb": 0
+  },
+  "checksum_sha256": "PENDING_CALIBRATED_RELEASE",
+  "license": "Pending field calibration validation",
+  "evaluation_metrics": {
+    "source": "research/evaluation/dpsm_v2_held_site_season.json",
+    "no_intervention_persistence_next_visit_rmse": 0.0459,
+    "no_intervention_markov_fitted_cv_next_visit_rmse": 0.0623,
+    "fungicide_persistence_next_visit_rmse": 0.02,
+    "fungicide_markov_fitted_cv_next_visit_rmse": 0.0535,
+    "note": "In short-interval next-visit RMSE, persistence outperforms fitted Markov; Markov provides scenario-level state transition estimates"
+  },
+  "integration_status": "disabled_awaiting_weights"
+}

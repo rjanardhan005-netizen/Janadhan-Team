@@ -1,0 +1,16 @@
+*
+!app/
+!app/**
+!public/
+!public/**
+!backend/
+!backend/**
+!resources/
+!resources/**
+!migrations/
+!migrations/**
+!alembic.ini
+!requirements.txt
+!package*.json
+!*.config.*
+!tsconfig.json

@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "model_name": "PhytoSim-Vision-Baselines",
+  "architecture": "Comparative CNN & ViT Baselines (AlexNet, VGG16, ResNet-50, DenseNet-121, ViT-B/16, Swin-T, EfficientNet-B3, MobileNetV3-Large)",
+  "version": "1.0.0",
+  "component": "CVDDM",
+  "expected_weight_location": "models/baselines/weights/<architecture>.pt",
+  "supported_providers": ["disabled", "local-python", "pytorch"],
+  "input_schema": {
+    "contract": "CVDDMRequest",
+    "required_fields": ["image_id"]
+  },
+  "output_schema": {
+    "contract": "CVDDMResult",
+    "fields": ["disease", "severity"]
+  },
+  "preprocessing_requirements": {
+    "image_size": [224, 224],
+    "normalization": "ImageNet mean/std"
+  },
+  "hardware_requirements": {
+    "cpu_supported": true,
+    "min_ram_gb": 4,
+    "recommended_vram_gb": 4
+  },
+  "checksum_sha256": "PENDING_WEIGHT_RELEASE",
+  "license": "Pending release clearance",
+  "evaluation_metrics": {},
+  "integration_status": "disabled_awaiting_weights"
+}

@@ -1,0 +1,49 @@
+{
+  "dataset": "C:\\Users\\Janardhan\\Desktop\\Project\\data\\raw\\dpsm\\zenodo_6352735\\corteva-potato-late-blight.txt",
+  "arms": {
+    "no_intervention": {
+      "held_out_site_seasons": 15,
+      "transitions": 11582,
+      "persistence_next_visit_rmse": 0.0459,
+      "markov_prior_next_visit_rmse": 0.0591,
+      "markov_fitted_cv_next_visit_rmse": 0.0623,
+      "empirical_mean_endpoint_rmse": 0.2688,
+      "markov_prior_exact_stage_acc": 0.9725,
+      "markov_fitted_cv_exact_stage_acc": 0.9723,
+      "markov_fitted_within_1_stage_acc": 0.9951
+    },
+    "fungicide_application": {
+      "held_out_site_seasons": 18,
+      "transitions": 114850,
+      "persistence_next_visit_rmse": 0.02,
+      "markov_prior_next_visit_rmse": 0.0541,
+      "markov_fitted_cv_next_visit_rmse": 0.0535,
+      "empirical_mean_endpoint_rmse": 0.3527,
+      "markov_prior_exact_stage_acc": 0.9904,
+      "markov_fitted_cv_exact_stage_acc": 0.9921,
+      "markov_fitted_within_1_stage_acc": 0.9993
+    }
+  },
+  "all_5_scenarios_demo": {
+    "no_intervention": {
+      "final_expected_severity": 0.9928,
+      "final_recovery_prob": 0.0028
+    },
+    "fungicide_application": {
+      "final_expected_severity": 0.4091,
+      "final_recovery_prob": 0.5299
+    },
+    "nutrient_supplementation": {
+      "final_expected_severity": 0.8701,
+      "final_recovery_prob": 0.0892
+    },
+    "irrigation_optimization": {
+      "final_expected_severity": 0.8062,
+      "final_recovery_prob": 0.1422
+    },
+    "integrated_disease_management": {
+      "final_expected_severity": 0.095,
+      "final_recovery_prob": 0.8996
+    }
+  }
+}

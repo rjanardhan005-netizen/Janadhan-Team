@@ -1,0 +1,83 @@
+name: PhytoSim AI CI
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+permissions:
+  contents: read
+
+jobs:
+  frontend-build-and-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+      - name: Install Node dependencies
+        run: npm ci
+      - name: TypeScript type check
+        run: npx tsc --noEmit
+      - name: Production static export build
+        run: npm run build
+      - name: Dependency vulnerability check (high+)
+        run: npm audit --audit-level=high
+      - name: Upload built frontend artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: frontend-out
+          path: out/
+
+  backend-and-security:
+    needs: frontend-build-and-audit
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: frontend-out
+          path: out/
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+      - name: Run model-independent backend & contract tests
+        run: pytest tests/test_contracts.py tests/test_fieldwork.py -v
+      - name: Run automated security audit (21 control groups)
+        run: python scripts/security_audit.py
+      - name: Verify model-independent CPU startup & /api/health
+        run: |
+          python -c "
+          import os, tempfile
+          from fastapi.testclient import TestClient
+          os.environ['PHYTO_DATA_DIR'] = tempfile.mkdtemp()
+          os.environ['DATABASE_URL'] = ''
+          from backend.main import app
+          with TestClient(app) as client:
+              r = client.get('/api/health')
+              assert r.status_code == 200 and r.json()['status'] == 'ready' and r.json()['inference'] == 'disabled'
+              print('HEALTH_OK:', r.json())
+          "
+
+  release-hygiene:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify no model weights or private databases tracked
+        run: |
+          python -c "
+          from pathlib import Path
+          bad_ext = {'.pt', '.pth', '.safetensors', '.gguf', '.onnx', '.sqlite', '.db', '.env'}
+          bad = [str(p) for p in Path('.').rglob('*') if p.is_file() and '.git' not in p.parts and p.suffix.lower() in bad_ext]
+          assert not bad, f'Forbidden artifacts found: {bad}'
+          print('HYGIENE_OK')
+          "

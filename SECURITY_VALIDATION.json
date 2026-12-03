@@ -1,0 +1,687 @@
+{
+  "executed_utc": "2026-12-03T03:29:25.031781+00:00",
+  "storage": "disposable SQLite, removed after execution",
+  "transport": "in-process ASGI; no sockets, model weights or external providers",
+  "source_sha256": {
+    "main": "c2d7e0cd52a8f6c245650d5bee4a26b85fcc3ceeccb15d605681e34094075857",
+    "db": "c7656d9abd60d3c537e05bfc7d10c129b5312ba584c78d586b50332fa0d9e63a",
+    "services": "27069bf9b607b070c3fe346d7287ee193941cd9d3b90090cb057a1a8ca77dfa8",
+    "gateway": "5f00d63a4a5da8cad106a294338af589d9779d9177221d9321ee4cde936c3abf",
+    "reports": "5eb8ee806a05541c8cbb3855bcbfab5a6dd6e70a0d013892a0c87a813db3e9e0",
+    "extra": "bb2b7b24e94bcd7d866b5297492579b9506449caf5dcd52d08aefaa0956f2f5f",
+    "aggregates": "00a3b476a1f8da2c5d110c0bbff37989a4743e1bd610ffeec79ba0ca0e7a1243"
+  },
+  "controls": {
+    "01": [
+      {
+        "check": "Owned farms listing",
+        "passed": true,
+        "observed": null
+      },
+      {
+        "check": "Owned farms listing",
+        "passed": true,
+        "observed": null
+      },
+      {
+        "check": "Owned fields listing",
+        "passed": true,
+        "observed": null
+      },
+      {
+        "check": "Owned fields listing",
+        "passed": true,
+        "observed": null
+      },
+      {
+        "check": "Foreign farm as parent",
+        "passed": true,
+        "observed": {
+          "actual": [
+            404
+          ],
+          "expected": [
+            404
+          ]
+        }
+      }
+    ],
+    "02": [
+      {
+        "check": "Image read by owner, other researcher and guest; foreign upload",
+        "passed": true,
+        "observed": {
+          "actual": [
+            200,
+            404,
+            401,
+            404
+          ],
+          "expected": [
+            200,
+            404,
+            401,
+            404
+          ]
+        }
+      }
+    ],
+    "03": [
+      {
+        "check": "Owner export; foreign export, send, edit and attachment",
+        "passed": true,
+        "observed": {
+          "actual": [
+            200,
+            404,
+            404,
+            404,
+            404
+          ],
+          "expected": [
+            200,
+            404,
+            404,
+            404,
+            404
+          ]
+        }
+      }
+    ],
+    "04": [
+      {
+        "check": "Foreign farms update/delete",
+        "passed": true,
+        "observed": {
+          "actual": [
+            404,
+            404
+          ],
+          "expected": [
+            404,
+            404
+          ]
+        }
+      },
+      {
+        "check": "Original farms preserved",
+        "passed": true,
+        "observed": null
+      },
+      {
+        "check": "Foreign fields update/delete",
+        "passed": true,
+        "observed": {
+          "actual": [
+            404,
+            404
+          ],
+          "expected": [
+            404,
+            404
+          ]
+        }
+      },
+      {
+        "check": "Original fields preserved",
+        "passed": true,
+        "observed": null
+      },
+      {
+        "check": "Foreign conversations update/delete",
+        "passed": true,
+        "observed": {
+          "actual": [
+            404,
+            404
+          ],
+          "expected": [
+            404,
+            404
+          ]
+        }
+      },
+      {
+        "check": "Original conversations preserved",
+        "passed": true,
+        "observed": null
+      }
+    ],
+    "05": [
+      {
+        "check": "Guest, researcher, administrator",
+        "passed": true,
+        "observed": {
+          "actual": [
+            401,
+            403,
+            200
+          ],
+          "expected": [
+            401,
+            403,
+            200
+          ]
+        }
+      },
+      {
+        "check": "Account directory excludes credential fields",
+        "passed": true,
+        "observed": null
+      }
+    ],
+    "06": [
+      {
+        "check": "Guest/owner save",
+        "passed": true,
+        "observed": {
+          "actual": [
+            401,
+            200
+          ],
+          "expected": [
+            401,
+            200
+          ]
+        }
+      },
+      {
+        "check": "Per-account config isolation",
+        "passed": true,
+        "observed": null
+      },
+      {
+        "check": "Per-account config isolation",
+        "passed": true,
+        "observed": null
+      },
+      {
+        "check": "Generic config mutation forbidden; anonymous probe forbidden",
+        "passed": true,
+        "observed": {
+          "actual": [
+            403,
+            401
+          ],
+          "expected": [
+            403,
+            401
+          ]
+        }
+      }
+    ],
+    "07": [
+      {
+        "check": "Expired server-side session",
+        "passed": true,
+        "observed": {
+          "actual": [
+            401
+          ],
+          "expected": [
+            401
+          ]
+        }
+      }
+    ],
+    "08": [
+      {
+        "check": "Replay saved cookie after logout",
+        "passed": true,
+        "observed": {
+          "actual": [
+            401
+          ],
+          "expected": [
+            401
+          ]
+        }
+      }
+    ],
+    "09": [
+      {
+        "check": "Both previously valid sessions revoked",
+        "passed": true,
+        "observed": {
+          "actual": [
+            401,
+            401
+          ],
+          "expected": [
+            401,
+            401
+          ]
+        }
+      },
+      {
+        "check": "Old password rejected, new password accepted",
+        "passed": true,
+        "observed": {
+          "actual": [
+            401,
+            200
+          ],
+          "expected": [
+            401,
+            200
+          ]
+        }
+      }
+    ],
+    "10": [
+      {
+        "check": "Recovery key changed",
+        "passed": true,
+        "observed": null
+      },
+      {
+        "check": "Old key refused, replacement key usable once, replay refused",
+        "passed": true,
+        "observed": {
+          "actual": [
+            401,
+            200,
+            401
+          ],
+          "expected": [
+            401,
+            200,
+            401
+          ]
+        }
+      }
+    ],
+    "11": [
+      {
+        "check": "Bucket boundary 40",
+        "passed": true,
+        "observed": {
+          "actual": [
+            401,
+            429
+          ],
+          "expected": [
+            401,
+            429
+          ]
+        }
+      },
+      {
+        "check": "Expired window admits request",
+        "passed": true,
+        "observed": {
+          "actual": [
+            401
+          ],
+          "expected": [
+            401
+          ]
+        }
+      },
+      {
+        "check": "Bucket boundary 400",
+        "passed": true,
+        "observed": {
+          "actual": [
+            200,
+            429
+          ],
+          "expected": [
+            200,
+            429
+          ]
+        }
+      },
+      {
+        "check": "Expired window admits request",
+        "passed": true,
+        "observed": {
+          "actual": [
+            200
+          ],
+          "expected": [
+            200
+          ]
+        }
+      }
+    ],
+    "12": [
+      {
+        "check": "Registration conceals account existence",
+        "passed": true,
+        "observed": [
+          200,
+          200
+        ]
+      },
+      {
+        "check": "login failure response parity",
+        "passed": true,
+        "observed": null
+      },
+      {
+        "check": "recover failure response parity",
+        "passed": true,
+        "observed": null
+      }
+    ],
+    "13": [
+      {
+        "check": "Failed login median gap below 5 ms (local screening threshold)",
+        "passed": true,
+        "observed": {
+          "known_ms": [
+            47.728,
+            45.715,
+            43.65,
+            44.317,
+            44.68,
+            43.623,
+            41.591,
+            38.277
+          ],
+          "unknown_ms": [
+            50.007,
+            48.53,
+            40.758,
+            44.551,
+            45.327,
+            44.522,
+            44.193,
+            39.698
+          ],
+          "median_gap_ms": -0.553
+        }
+      }
+    ],
+    "14": [
+      {
+        "check": "Matching and unrelated origins",
+        "passed": true,
+        "observed": {
+          "actual": [
+            200,
+            403
+          ],
+          "expected": [
+            200,
+            403
+          ]
+        }
+      },
+      {
+        "check": "Different scheme is a different origin",
+        "passed": true,
+        "observed": {
+          "actual": [
+            403
+          ],
+          "expected": [
+            403
+          ]
+        }
+      },
+      {
+        "check": "Session cookie HttpOnly and SameSite Strict",
+        "passed": true,
+        "observed": null
+      }
+    ],
+    "15": [
+      {
+        "check": "Quoted title and literal crop filter use separate bound values",
+        "passed": true,
+        "observed": {
+          "captured_statements": 2
+        }
+      }
+    ],
+    "16": [
+      {
+        "check": "Valid decode, invalid bytes, low resolution, invalid crop, over-size",
+        "passed": true,
+        "observed": {
+          "actual": [
+            200,
+            422,
+            422,
+            422,
+            413
+          ],
+          "expected": [
+            200,
+            422,
+            422,
+            422,
+            413
+          ]
+        }
+      }
+    ],
+    "17": [
+      {
+        "check": "Defensive response headers /api/me",
+        "passed": true,
+        "observed": null
+      },
+      {
+        "check": "Defensive response headers /dashboard/",
+        "passed": true,
+        "observed": null
+      },
+      {
+        "check": "HTML has a frame embedding policy",
+        "passed": true,
+        "observed": {
+          "CSP": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+          "XFO": "DENY"
+        }
+      },
+      {
+        "check": "Policy headers on middleware-generated denial",
+        "passed": true,
+        "observed": {
+          "content-length": "40",
+          "content-type": "application/json",
+          "x-content-type-options": "nosniff",
+          "referrer-policy": "same-origin",
+          "x-frame-options": "DENY",
+          "content-security-policy": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+          "cache-control": "no-store"
+        }
+      }
+    ],
+    "18": [
+      {
+        "check": "Anonymous response excludes fixture identifiers and secrets: health",
+        "passed": true,
+        "observed": 200
+      },
+      {
+        "check": "Anonymous response excludes fixture identifiers and secrets: catalog",
+        "passed": true,
+        "observed": 200
+      },
+      {
+        "check": "Anonymous response excludes fixture identifiers and secrets: contracts",
+        "passed": true,
+        "observed": 200
+      },
+      {
+        "check": "Anonymous response excludes fixture identifiers and secrets: schemas",
+        "passed": true,
+        "observed": 200
+      },
+      {
+        "check": "Anonymous response excludes fixture identifiers and secrets: research",
+        "passed": true,
+        "observed": 200
+      },
+      {
+        "check": "Anonymous response excludes fixture identifiers and secrets: studies",
+        "passed": true,
+        "observed": 200
+      },
+      {
+        "check": "Anonymous response excludes fixture identifiers and secrets: ../openapi.json",
+        "passed": true,
+        "observed": 200
+      },
+      {
+        "check": "Anonymous response excludes fixture identifiers and secrets: ../docs",
+        "passed": true,
+        "observed": 200
+      },
+      {
+        "check": "Anonymous response excludes fixture identifiers and secrets: ../redoc",
+        "passed": true,
+        "observed": 200
+      },
+      {
+        "check": "Private inventory requires login",
+        "passed": true,
+        "observed": {
+          "actual": [
+            401,
+            401
+          ],
+          "expected": [
+            401,
+            401
+          ]
+        }
+      }
+    ],
+    "19": [
+      {
+        "check": "Completed job contains only owner's farm",
+        "passed": true,
+        "observed": null
+      },
+      {
+        "check": "Interactive export excludes other owner",
+        "passed": true,
+        "observed": null
+      },
+      {
+        "check": "Foreign and anonymous job download, anonymous export",
+        "passed": true,
+        "observed": {
+          "actual": [
+            404,
+            401,
+            401
+          ],
+          "expected": [
+            404,
+            401,
+            401
+          ]
+        }
+      }
+    ],
+    "20": [
+      {
+        "check": "Owned request uses disabled adapter: CVDDM",
+        "passed": true,
+        "observed": null
+      },
+      {
+        "check": "Unauthenticated CVDDM",
+        "passed": true,
+        "observed": {
+          "actual": [
+            401
+          ],
+          "expected": [
+            401
+          ]
+        }
+      },
+      {
+        "check": "Foreign image CVDDM",
+        "passed": true,
+        "observed": {
+          "actual": [
+            404
+          ],
+          "expected": [
+            404
+          ]
+        }
+      },
+      {
+        "check": "Owned request uses disabled adapter: MCCE",
+        "passed": true,
+        "observed": null
+      },
+      {
+        "check": "Unauthenticated MCCE",
+        "passed": true,
+        "observed": {
+          "actual": [
+            401
+          ],
+          "expected": [
+            401
+          ]
+        }
+      },
+      {
+        "check": "Foreign image MCCE",
+        "passed": true,
+        "observed": {
+          "actual": [
+            404
+          ],
+          "expected": [
+            404
+          ]
+        }
+      },
+      {
+        "check": "Owned request uses disabled adapter: AKM",
+        "passed": true,
+        "observed": null
+      },
+      {
+        "check": "Unauthenticated AKM",
+        "passed": true,
+        "observed": {
+          "actual": [
+            401
+          ],
+          "expected": [
+            401
+          ]
+        }
+      },
+      {
+        "check": "Owned request uses disabled adapter: DPSM",
+        "passed": true,
+        "observed": null
+      },
+      {
+        "check": "Unauthenticated DPSM",
+        "passed": true,
+        "observed": {
+          "actual": [
+            401
+          ],
+          "expected": [
+            401
+          ]
+        }
+      }
+    ],
+    "21": [
+      {
+        "check": "Per-account brute-force throttling across IPs",
+        "passed": true,
+        "observed": 429
+      }
+    ]
+  },
+  "checks": 66,
+  "failed": 0
+}

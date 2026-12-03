@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "model_name": "PhytoSim-PaperCVDDM-01",
+  "architecture": "EfficientNet-B3 + Transformer Encoder Dual-Track CORAL Ordinal Head",
+  "version": "2.0.0",
+  "component": "CVDDM",
+  "expected_weight_location": "models/cvddm/weights/best.pt",
+  "supported_providers": ["disabled", "local-python", "pytorch", "onnx"],
+  "input_schema": {
+    "contract": "CVDDMRequest",
+    "required_fields": ["image_id"]
+  },
+  "output_schema": {
+    "contract": "CVDDMResult",
+    "fields": ["disease", "severity"]
+  },
+  "preprocessing_requirements": {
+    "image_size": [224, 224],
+    "color_space": "RGB",
+    "exif_strip": true,
+    "normalization": {"mean": [0.485, 0.456, 0.406], "std": [0.229, 0.224, 0.225]}
+  },
+  "hardware_requirements": {
+    "cpu_supported": true,
+    "min_ram_gb": 4,
+    "recommended_vram_gb": 4
+  },
+  "checksum_sha256": "PENDING_WEIGHT_RELEASE",
+  "license": "Pending upstream dataset & weight publication clearance",
+  "evaluation_metrics": {
+    "source": "research/benchmarks/cvddm_eval_test.json",
+    "track2_108_accuracy": 0.945209,
+    "track2_108_macro_f1": 0.858031,
+    "track1_39_accuracy": 0.955785,
+    "track1_39_macro_f1": 0.954459,
+    "severity_exact_stage_accuracy": 0.973528,
+    "severity_within_1_stage": 0.996431,
+    "severity_qwk": 0.923831
+  },
+  "integration_status": "disabled_awaiting_weights"
+}

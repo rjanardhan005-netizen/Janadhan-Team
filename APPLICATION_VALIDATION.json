@@ -1,0 +1,105 @@
+{
+  "verified_utc": "2026-12-03T02:07:48.635072+00:00",
+  "deployment": "Windows loopback / SQLite / served Next.js static export",
+  "health": {
+    "service": "phytosim-fieldwork",
+    "database": "sqlite",
+    "status": "ready",
+    "inference": "disabled",
+    "time": "2026-12-03T02:07:48+00:00"
+  },
+  "backend_tests": {
+    "name": "pytest",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0",
+    "tests": "11",
+    "time": "9.124",
+    "timestamp": "2026-12-03T07:35:10.840374+05:30",
+    "hostname": "JANARDHAN\u21aaPredator"
+  },
+  "browser_tests": {
+    "startTime": "2026-12-03T02:06:28.445Z",
+    "duration": 9472.328,
+    "expected": 3,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "browser_evidence": [
+    "validation/browser.json",
+    "validation/dashboard.png",
+    "validation/mobile.png"
+  ],
+  "browser": "Microsoft Edge desktop and 390 x 844 mobile emulation",
+  "accessibility": "Authenticated dark dashboard with axe WCAG 2 A, AA and 2.1 AA rules",
+  "routes": [
+    "admin",
+    "assistant",
+    "crops",
+    "dashboard",
+    "diagnosis",
+    "diagnostics",
+    "diseases",
+    "environment",
+    "farms",
+    "fields",
+    "help",
+    "history",
+    "home",
+    "knowledge",
+    "lab",
+    "login",
+    "map",
+    "models",
+    "notifications",
+    "prevention",
+    "recover",
+    "register",
+    "reports",
+    "results",
+    "risk",
+    "scanner",
+    "scans",
+    "settings",
+    "severity",
+    "simulator",
+    "soil",
+    "treatment",
+    "/"
+  ],
+  "dependencies_found": {
+    "torch": false,
+    "tensorflow": false,
+    "ollama": false
+  },
+  "contracts": [
+    "CVDDM",
+    "MCCE",
+    "AKM",
+    "DPSM"
+  ],
+  "knowledge": {
+    "references": 646,
+    "crops": 13,
+    "crop_disease_index_pairs": 114
+  },
+  "archived_sources_sha256": {
+    "runs/received/DINO/PhytoSim-PaperCVDDM-01/vision-run/eval-test.json": "0315954faec6801db43bb34ec4d1e09473294420984165a522a1245169430cae",
+    "runs/study-evaluation/dpsm_v2_held_site_season.json": "a1cbc36e0b1e3b3ae193e86c61596208f11a18bebdb4c976d8d04a279ba82b88"
+  },
+  "weather_checks": [
+    {
+      "source": "Open-Meteo",
+      "origin": "Forecast",
+      "retrieved": "2026-12-03T01:59:02+00:00",
+      "hourly_samples": 72
+    }
+  ],
+  "unverified": [
+    "PostgreSQL live deployment",
+    "Docker runtime deployment",
+    "physical mobile camera",
+    "authenticated external inference"
+  ]
+}

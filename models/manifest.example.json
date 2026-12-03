@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "model_name": "Example-Model-Name",
+  "architecture": "Architecture-Identifier",
+  "version": "1.0.0",
+  "component": "CVDDM",
+  "expected_weight_location": "models/cvddm/weights/best.pt",
+  "supported_providers": ["disabled", "local-python", "pytorch", "onnx"],
+  "input_schema": {
+    "contract": "CVDDMRequest",
+    "fields": ["image_id"]
+  },
+  "output_schema": {
+    "contract": "CVDDMResult",
+    "fields": ["disease", "severity"]
+  },
+  "preprocessing_requirements": {
+    "image_size": [224, 224],
+    "color_space": "RGB",
+    "normalization": "ImageNet mean/std"
+  },
+  "hardware_requirements": {
+    "cpu_supported": true,
+    "min_ram_gb": 4,
+    "recommended_vram_gb": 4
+  },
+  "checksum_sha256": "PENDING_RELEASE_WEIGHT_CHECKSUM",
+  "license": "TBD — verify upstream weights & dataset provenance before publication",
+  "evaluation_metrics": {},
+  "integration_status": "disabled_awaiting_weights"
+}

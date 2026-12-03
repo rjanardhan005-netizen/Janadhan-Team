@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "model_name": "PhytoSim-BayesianMCCE",
+  "architecture": "Bayesian Multimodal Causal Cause Estimator (108-class priors + 8-feature missing-modality mask + region/season)",
+  "version": "2.0.0",
+  "component": "MCCE",
+  "expected_weight_location": "models/mcce/weights/mcce.pt",
+  "supported_providers": ["disabled", "local-python", "pytorch"],
+  "input_schema": {
+    "contract": "MCCERequest",
+    "required_fields": ["image_id", "measurements", "observed_mask"]
+  },
+  "output_schema": {
+    "contract": "MCCEResult",
+    "fields": ["hypotheses"]
+  },
+  "preprocessing_requirements": {
+    "env_features": ["temperature_c", "humidity_pct", "rainfall_mm_24h", "soil_moisture_vwc_pct", "ph", "n_mg_kg", "p_mg_kg", "k_mg_kg"],
+    "missing_modality_handling": "Binary observed_mask disables unobserved sensor likelihood terms"
+  },
+  "hardware_requirements": {
+    "cpu_supported": true,
+    "min_ram_gb": 2,
+    "recommended_vram_gb": 0
+  },
+  "checksum_sha256": "PENDING_WEIGHT_RELEASE",
+  "license": "Pending paired environmental validation & publication clearance",
+  "evaluation_metrics": {
+    "note": "Paired image + lab soil/microclimate telemetry validation pending field collection"
+  },
+  "integration_status": "disabled_awaiting_weights"
+}

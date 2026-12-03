@@ -1,0 +1,1 @@
+import Client from '../client';import {names} from '../views';export function generateStaticParams(){return Object.keys(names).map(view=>({view}))}export default async function Page({params}:{params:Promise<{view:string}>}){return <Client view={(await params).view}/>}

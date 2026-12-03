@@ -1,0 +1,14 @@
+PhytoSim AI Application Software
+Copyright (c) 2026 Janardhan-Team
+
+This application repository is dual-licensed under your choice of either:
+
+- Apache License, Version 2.0 (see LICENSE-APACHE or http://www.apache.org/licenses/LICENSE-2.0)
+- MIT License (see LICENSE-MIT or http://opensource.org/licenses/MIT)
+
+SPDX-License-Identifier: MIT OR Apache-2.0
+
+Notes:
+- This dual license covers the PhytoSim AI application source code, scripts, tests, and documentation in this repository.
+- Bibliographic metadata in `resources/references.json` and archived benchmark summaries in `research/` retain their respective source attributions; full external publications remain at their attributed URLs.
+- Future trained AI model weights and datasets distributed separately remain subject to their respective upstream model and dataset licenses.
