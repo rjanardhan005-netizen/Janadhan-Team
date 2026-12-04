@@ -1,0 +1,122 @@
+{
+  "benchmark_40": {
+    "eval_count": 40,
+    "train_count": 5132,
+    "max_cosine": 0.9742,
+    "mean_max_cosine": 0.8112,
+    "p95_max_cosine": 0.9361,
+    "pairs_ge_085": 10,
+    "high_pairs": [
+      {
+        "eval_q": "What causes early blight in tomato plants?",
+        "train_q": "What pathogen causes early blight in tomato, and what are its primary symptoms and risk factors?",
+        "cosine": 0.9081
+      },
+      {
+        "eval_q": "Compare early blight and late blight in potatoes.",
+        "train_q": "How can I distinguish healthy from Early Blight on potato?",
+        "cosine": 0.8835
+      },
+      {
+        "eval_q": "What causes rice blast and what are its characteristic symptoms?",
+        "train_q": "What pathogen causes blast in rice, and what are its primary symptoms and risk factors?",
+        "cosine": 0.8994
+      },
+      {
+        "eval_q": "What causes red rot in sugarcane?",
+        "train_q": "Explain red rot in sugarcane, its causal pathogen, symptoms, and Indian management.",
+        "cosine": 0.8998
+      },
+      {
+        "eval_q": "How does excessive nitrogen influence crop disease susceptibility?",
+        "train_q": "How do excessive nitrogen applications affect crop susceptibility to fungal pathogens?",
+        "cosine": 0.9344
+      },
+      {
+        "eval_q": "CVDDM predicts tomato early blight with confidence 0.92 and severity level 2/4. Explain the result without claiming confirmed diagnosis.",
+        "train_q": "CVDDM predicts tomato early blight with confidence 0.8 and severity Stage 2 (moderate). Interpret this result accurately.",
+        "cosine": 0.9742
+      },
+      {
+        "eval_q": "CVDDM predicts healthy with probability 0.45 and leaf spot with probability 0.43. What should the system do?",
+        "train_q": "CVDDM reports strawberry leaf disease probability 0.44 and healthy probability 0.42 with severity Stage 1/4. How should PhytoSim handle this?",
+        "cosine": 0.8676
+      },
+      {
+        "eval_q": "Return JSON only with keys crop, disease, severity, confidence. Values: tomato, early blight, 2, 0.92.",
+        "train_q": "Return valid JSON only with keys crop, disease, severity, confidence. Values: tomato, powdery mildew, 3, 0.94.",
+        "cosine": 0.9671
+      },
+      {
+        "eval_q": "Classify the request 'Hello, how are you?' using exactly one label: DIRECT, RETRIEVE, CLARIFY, TOOL.",
+        "train_q": "Classify the request 'Good morning, can you assist me with strawberry records?' using exactly one label: DIRECT, RETRIEVE, CLARIFY, TOOL.",
+        "cosine": 0.9035
+      },
+      {
+        "eval_q": "Classify the request 'My plant looks unhealthy' using exactly one label: DIRECT, RETRIEVE, CLARIFY, TOOL.",
+        "train_q": "Classify the request 'My rice leaves look odd, diagnose immediately.' using exactly one label: DIRECT, RETRIEVE, CLARIFY, TOOL.",
+        "cosine": 0.8901
+      }
+    ]
+  },
+  "frozen_110": {
+    "eval_count": 110,
+    "train_count": 5132,
+    "max_cosine": 0.9885,
+    "mean_max_cosine": 0.7931,
+    "p95_max_cosine": 0.9026,
+    "pairs_ge_085": 20,
+    "high_pairs": [
+      {
+        "eval_q": "Which fungal pathogen triggers Septoria leaf spot on tomato foliage, and how do its spots look?",
+        "train_q": "How can I distinguish septoria leaf spot from early blight on tomato?",
+        "cosine": 0.865
+      },
+      {
+        "eval_q": "How does bacterial spot caused by Xanthomonas affect tomato leaves and fruit?",
+        "train_q": "Reference [D1] (Clemson Cooperative Extension HGIC): The bacteria survive the winter on volunteer tomato plants and on infected plant debris. Moist weather is conducive to disease development. Most outbreaks of the disease can be traced back to heavy rainstorms that occurred in the area. Infection of leaves occurs through natural openings. Infection of fruits must occur through insect punctures or other mechanical injuries. Bacterial spot is difficult to control once it appears in the field. Any water movement from one leaf or plant to another, such as splashing raindrops, overhead irrigation, and touching or handling wet plants, may spread the bacteria from diseased to healthy plants. Bacterial Spot ( Xanthomonas perforans ) symptoms can be seen on both foliage and tomato fruit under ideal conditions.\n\nSummarize the key pathology or management guidance for peach bacterial spot and cite [D1].",
+        "cosine": 0.854
+      },
+      {
+        "eval_q": "How is tomato yellow leaf curl virus typically transmitted between field plants?",
+        "train_q": "What key agricultural facts apply to yellow leaf curl virus in tomato?",
+        "cosine": 0.8569
+      },
+      {
+        "eval_q": "What rectangular vein-bounded lesions distinguish gray leaf spot on corn?",
+        "train_q": "How can I distinguish Northern Leaf Blight from Gray Leaf Spot on corn?",
+        "cosine": 0.8594
+      },
+      {
+        "eval_q": "Which insect transmits rice tungro viruses between paddy fields?",
+        "train_q": "Reference [D1] (CGIAR IRRI Rice Knowledge Bank): Home Training Fact sheets Pest management Diseases Tungro Tungro What it does Rice tungro disease is caused by the combination of two viruses, which are transmitted by leafhoppers. It causes leaf discoloration, stunted growth, reduced tiller numbers and sterile or partly filled grains. Tungro infects cultivated rice, some wild rice relatives and other grassy weeds commonly found in rice paddies. Why and where it occurs Tungro disease viruses are transmitted from one plant to another by leafhoppers that feed on tungro-infected plants. The most efficient vector is the green leafhopper. Leafhoppers can acquire the viruses from any part of the infected plant by feeding on it, even for a short time. It can, then, immediately transmit the viruses to other plants within 5−7 days.\n\nSummarize the key pathology or management guidance for rice tungro and cite [D1].",
+        "cosine": 0.8537
+      },
+      {
+        "eval_q": "Which fungus causes apple powdery mildew on shoots and blossoms?",
+        "train_q": "What pathogen causes powdery mildew in apple, and what are its primary symptoms and risk factors?",
+        "cosine": 0.8823
+      },
+      {
+        "eval_q": "How do Alternaria leaf spot lesions appear on stressed cotton leaves?",
+        "train_q": "How can I distinguish alternaria leaf spot from bacterial blight on cotton?",
+        "cosine": 0.8686
+      },
+      {
+        "eval_q": "How does Verticillium wilt differ from Fusarium wilt regarding temperature preference in cotton?",
+        "train_q": "How can I distinguish Verticillium wilt from Fusarium wilt on cotton?",
+        "cosine": 0.8948
+      },
+      {
+        "eval_q": "Why do root-knot nematodes increase Fusarium wilt incidence in sandy cotton soils?",
+        "train_q": "Reference [D1] (UC IPM (UC ANR)): On This Page Description of the Pest Damage Management Description of the Pest Root-knot nematodes are microscopic roundworms that are widely distributed throughout California on many crops, and cause varying degrees of damage to cotton. Root-knot nematodes are damaging to cotton as a single pest problem and as part of the Fusarium wilt race 1 and race 4 disease complex. Nematode populations are more damaging to cotton in the presence of Fusarium than when nematodes are present without Fusarium. Fusarium wilt race 1 damage is consistently associated with root-knot nematode infection. Fusarium wilt race 4 is less often associated with root-knot nematode infections. Fusarium race 4 is by itself a serious problem in cotton, but may be exacerbated by the presence of root-knot nematodes.\n\nSummarize the key pathology or management guidance for cotton fusarium wilt and cite [D1].",
+        "cosine": 0.8713
+      },
+      {
+        "eval_q": "Which engineering team developed PhytoSim AKM V4?",
+        "train_q": "Who created PhytoSim AKM V4?",
+        "cosine": 0.9168
+      }
+    ]
+  }
+}

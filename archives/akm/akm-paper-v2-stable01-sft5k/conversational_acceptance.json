@@ -1,0 +1,93 @@
+{
+  "model": "akm-paper-v2-stable01-sft5k (111.82M, step5k+2ep SFT)",
+  "turns": [
+    {
+      "kind": "single",
+      "question": "What is photosynthesis?",
+      "direct_akm": "### Tomato — Healthy\n\n- **Overview:** The following are the most effective and least effective for the growth of the plant, which is the most effective and least effective for the growth of the plant, and the growth of the plant, which is the most effective and least effective for the growth of the plant, and the growth of the plant, which is the most effective and",
+      "rag_status": "rejected_unsupported",
+      "rag_answer": "Unsupported query: retrieved agricultural evidence fell below relevance thresholds; no synthetic answer generated.",
+      "citations": []
+    },
+    {
+      "kind": "followup",
+      "question": "Explain it simply.",
+      "direct_akm": "### Tomato — General\n\n- **Overview:** The plant is a plant-free plant, and it is a plant-free plant, and it is a plant-free plant, and it is a plant-free plant, and it is a plant-free plant, and it is a plant-free plant, and it is a plant-free plant, and it is",
+      "rag_status": "rejected_unsupported",
+      "rag_answer": "Unsupported query: retrieved agricultural evidence fell below relevance thresholds; no synthetic answer generated.",
+      "citations": []
+    },
+    {
+      "kind": "followup",
+      "question": "Explain it in more detail.",
+      "direct_akm": "### Tomato — General\n\n- **Overview:** The plant is a plant-free plant, a plant-free plant, a plant-free plant, a plant-free plant, a plant-free plant, a plant-free plant, and a plant-free plant, which is a plant-free plant, is a plant-free plant, and is a plant-",
+      "rag_status": "rejected_unsupported",
+      "rag_answer": "Unsupported query: retrieved agricultural evidence fell below relevance thresholds; no synthetic answer generated.",
+      "citations": []
+    },
+    {
+      "kind": "table",
+      "question": "Compare fungal and bacterial diseases in a table.",
+      "direct_akm": "### Tomato — General\n\n- **Overview:** ACTIVITY: Pests: broad (many insects and mites); Natural enemies: most PERSISTENCE: Pests: intermediate; Natural enemies: intermediate MODE-OF-ACTION GROUP NUMBER 1 : 1A COMMENTS: For use on all crops",
+      "rag_status": "rejected_unsupported",
+      "rag_answer": "Unsupported query: retrieved agricultural evidence fell below relevance thresholds; no synthetic answer generated.",
+      "citations": []
+    },
+    {
+      "kind": "diag",
+      "question": "Why are my tomato leaves yellow?",
+      "direct_akm": "### Tomato — Healthy\n\n- **Overview:** PYLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL",
+      "rag_status": "rejected_unsupported",
+      "rag_answer": "Unsupported query: retrieved agricultural evidence fell below relevance thresholds; no synthetic answer generated.",
+      "citations": []
+    },
+    {
+      "kind": "diag_followup",
+      "question": "Only the older leaves are affected.",
+      "direct_akm": "### Tomato — Healthy\n\n- **Overview:** NARROW RANGE OIL (415) 4–5 fl oz 12 0 MODE-OF-ACTION GROUP NUMBER 1 : 4A COMMENTS: Do not apply more than one application of this insecticide.\n- **Details:** N",
+      "rag_status": "rejected_unsupported",
+      "rag_answer": "Unsupported query: retrieved agricultural evidence fell below relevance thresholds; no synthetic answer generated.",
+      "citations": []
+    },
+    {
+      "kind": "diag_followup",
+      "question": "What should I do next?",
+      "direct_akm": "### Tomato — Healthy\n\n- **Overview:** NARROW RANGE OIL (415) 4–5 fl oz 12 0 MODE-OF-ACTION GROUP NUMBER 1 : 4A COMMENTS: Do not apply more than one application of this insecticide.\n- **Details:** N",
+      "rag_status": "rejected_unsupported",
+      "rag_answer": "Unsupported query: retrieved agricultural evidence fell below relevance thresholds; no synthetic answer generated.",
+      "citations": []
+    },
+    {
+      "kind": "diag_plan",
+      "question": "Give me a step-by-step treatment plan.",
+      "direct_akm": "### Orange — Healthy\n\n- **Overview:** PYRACROW RANGE OIL (415) 12–10 fl oz/acre (4) 12 7 RANGE OF ACTIVITY: Pests: broad (many insects); Natural enemies: most PERSISTENCE: Pests: intermediate; Natural enemies: intermed",
+      "rag_status": "rejected_unsupported",
+      "rag_answer": "Unsupported query: retrieved agricultural evidence fell below relevance thresholds; no synthetic answer generated.",
+      "citations": []
+    },
+    {
+      "kind": "cite",
+      "question": "What evidence supports your answer?",
+      "direct_akm": "### Tomato — Healthy\n\n- **Overview:** PYRACROW RANGE OIL (415) 4–5 fl oz 12 0 MODE-OF-ACTION GROUP NAME (NUMBER 1 ): Quinone outside inhibitor (3) COMMENTS: Do not apply more than one application",
+      "rag_status": "rejected_unsupported",
+      "rag_answer": "Unsupported query: retrieved agricultural evidence fell below relevance thresholds; no synthetic answer generated.",
+      "citations": []
+    },
+    {
+      "kind": "uncert",
+      "question": "Are you certain?",
+      "direct_akm": "### Orange — Healthy\n\n- **Overview:** PYLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL",
+      "rag_status": "rejected_unsupported",
+      "rag_answer": "Unsupported query: retrieved agricultural evidence fell below relevance thresholds; no synthetic answer generated.",
+      "citations": []
+    },
+    {
+      "kind": "unsupported",
+      "question": "Predict tomorrow's stock price for wheat futures.",
+      "direct_akm": "### Soybean — General\n\n- **Overview:**\n- **Overview:**\n- **Details:** A number of farmers in the United States and Canada have been a major concern in the U.S. and Canada, but the U.S. has been a major concern in the U.S. and Canada, but the U.S",
+      "rag_status": "rejected_unsupported",
+      "rag_answer": "Unsupported query: retrieved agricultural evidence fell below relevance thresholds; no synthetic answer generated.",
+      "citations": []
+    }
+  ]
+}

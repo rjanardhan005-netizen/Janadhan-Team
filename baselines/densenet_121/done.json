@@ -1,0 +1,18 @@
+{
+  "model_key": "densenet_121",
+  "paper_name": "DenseNet-121",
+  "epochs_trained": 5,
+  "params_m": 7.065,
+  "trainable_parameters": 7064556,
+  "micro_batch": 32,
+  "accumulation": 1,
+  "t1_39_acc_pct": 96.669,
+  "t1_39_macro_f1_pct": 96.322,
+  "t2_108_acc_pct": 95.216,
+  "t2_108_macro_prec_pct": 85.787,
+  "t2_108_macro_rec_pct": 86.703,
+  "t2_108_macro_f1_pct": 85.68,
+  "latency_ms": 16.397,
+  "peak_gpu_mib": 2712.0,
+  "duration_s": 2360.4
+}

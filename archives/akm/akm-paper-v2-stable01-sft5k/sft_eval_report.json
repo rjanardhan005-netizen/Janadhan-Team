@@ -1,0 +1,11 @@
+{
+  "checkpoint": "runs\\akm-paper-v2-stable01-sft5k\\best.pt",
+  "metrics": {
+    "count": 100.0,
+    "bleu_4": 0.041954303799148066,
+    "rouge_l": 0.11917111669088291,
+    "bertscore_precision": 0.5374031245708466,
+    "bertscore_recall": 0.5409584903717041,
+    "bertscore_f1": 0.5387319129144125
+  }
+}

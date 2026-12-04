@@ -1,0 +1,48 @@
+{
+  "vocab_16384": [
+    {
+      "variant": "12_enc_12_dec_768_rope",
+      "vocab_size": 16384,
+      "trainable_parameters": 211061760,
+      "adamw_static_gib_fp32_state": 3.145,
+      "fits_6gb_vram_standard_adamw": true
+    },
+    {
+      "variant": "6_enc_6_dec_768_rope",
+      "vocab_size": 16384,
+      "trainable_parameters": 111823872,
+      "adamw_static_gib_fp32_state": 1.666,
+      "fits_6gb_vram_standard_adamw": true
+    },
+    {
+      "variant": "12_dec_only_768_rope",
+      "vocab_size": 16384,
+      "trainable_parameters": 97638912,
+      "adamw_static_gib_fp32_state": 1.455,
+      "fits_6gb_vram_standard_adamw": true
+    }
+  ],
+  "vocab_8192": [
+    {
+      "variant": "12_enc_12_dec_768_rope",
+      "vocab_size": 8192,
+      "trainable_parameters": 204770304,
+      "adamw_static_gib_fp32_state": 3.051,
+      "fits_6gb_vram_standard_adamw": true
+    },
+    {
+      "variant": "6_enc_6_dec_768_rope",
+      "vocab_size": 8192,
+      "trainable_parameters": 105532416,
+      "adamw_static_gib_fp32_state": 1.573,
+      "fits_6gb_vram_standard_adamw": true
+    },
+    {
+      "variant": "12_dec_only_768_rope",
+      "vocab_size": 8192,
+      "trainable_parameters": 91347456,
+      "adamw_static_gib_fp32_state": 1.361,
+      "fits_6gb_vram_standard_adamw": true
+    }
+  ]
+}

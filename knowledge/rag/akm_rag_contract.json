@@ -1,0 +1,24 @@
+{
+  "pipeline_order": [
+    "Plant image + ENV observations -> Vision CVDDM + MCCE",
+    "Predicted (crop, disease, severity) + User Query -> PhytoSimRetriever.retrieve()",
+    "Concatenate concise top-k evidence <=120 words -> build_akm_rag_prompt() (fits AKM context=256)",
+    "Custom 52,732,800-param AKM -> Predictor.complete()",
+    "Evidence Verification (grounding token overlap + unsupported threshold rejection)",
+    "DPSM scenario projection (phytosim.simulation.simulate) -> Final Cited Recommendations"
+  ],
+  "embedding_model": "BAAI/bge-small-en-v1.5 (CPU pure-PyTorch, L2-normalized CLS, 384-d)",
+  "vector_index": "data/rag/index/faiss_bge_small.index (FAISS IndexFlatIP)",
+  "lexical_index": "data/rag/index/bm25_index.json.gz (Okapi BM25 k1=1.5 b=0.75)",
+  "retrieval_module": "scripts/data/phytosim_rag.py (PhytoSimRetriever, answer_with_akm_and_rag)",
+  "akm_constraint_note": "Codex AKM context=256 tokens; pack <=120 evidence words or fallback directly to retrieved evidence when AKM fails grounding check.",
+  "eval_benchmark": {
+    "positive_queries": 65,
+    "recall_at_1": 0.1692,
+    "recall_at_3": 0.6,
+    "class_recall_at_1": 0.9846,
+    "class_recall_at_3": 0.9846,
+    "unsupported_queries": 5,
+    "unsupported_rejection_rate": 1.0
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "model": "C:\\Users\\Janardhan\\Desktop\\Project\\models\\Qwen3-0.6B",
+  "dtype": "bfloat16",
+  "decoding": "deterministic (do_sample=False, enable_thinking=False)",
+  "questions": 40,
+  "avg_tok_s": 24.95,
+  "peak_vram_mib": 1207.3
+}

@@ -1,0 +1,2949 @@
+{
+  "github": {
+    "spMohanty/PlantVillage-Dataset": {
+      "full_name": "spMohanty/PlantVillage-Dataset",
+      "default_branch": "master",
+      "size_kb": 2100984,
+      "license": null,
+      "clone_url": "https://github.com/spMohanty/PlantVillage-Dataset.git",
+      "stars": 1046
+    },
+    "pratikkayal/PlantDoc-Dataset": {
+      "full_name": "pratikkayal/PlantDoc-Dataset",
+      "default_branch": "master",
+      "size_kb": 955318,
+      "license": "CC-BY-4.0",
+      "clone_url": "https://github.com/pratikkayal/PlantDoc-Dataset.git",
+      "stars": 472
+    }
+  },
+  "zenodo": {
+    "rice leaf disease": [
+      {
+        "id": 15817084,
+        "doi": "10.5281/zenodo.15817084",
+        "title": "Rice Leaf Disease",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 443.19,
+        "num_files": 1,
+        "files": [
+          {
+            "key": "Rice Leaf Disease Dataset.zip",
+            "size_mb": 443.19,
+            "url": "https://zenodo.org/api/records/15817084/files/Rice%20Leaf%20Disease%20Dataset.zip/content"
+          }
+        ]
+      },
+      {
+        "id": 15465369,
+        "doi": "10.5281/zenodo.15465369",
+        "title": "Paddy Disease w/ Non Rice Feature",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 1159.32,
+        "num_files": 1,
+        "files": [
+          {
+            "key": "PaddyDataset.zip",
+            "size_mb": 1159.32,
+            "url": "https://zenodo.org/api/records/15465369/files/PaddyDataset.zip/content"
+          }
+        ]
+      },
+      {
+        "id": 10805462,
+        "doi": "10.5281/zenodo.10805462",
+        "title": "Bacterial Grain Rot Dataset",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 939.74,
+        "num_files": 2,
+        "files": [
+          {
+            "key": "SD-YOLO-Ano-2-20240311T152840Z-001.zip",
+            "size_mb": 101.39,
+            "url": "https://zenodo.org/api/records/10805462/files/SD-YOLO-Ano-2-20240311T152840Z-001.zip/content"
+          },
+          {
+            "key": "Original Dataset.zip",
+            "size_mb": 838.35,
+            "url": "https://zenodo.org/api/records/10805462/files/Original%20Dataset.zip/content"
+          }
+        ]
+      },
+      {
+        "id": 18492695,
+        "doi": "10.5281/zenodo.18492695",
+        "title": "RiceLeafDisease-RSOD Selfbuilt Dataset and RDD-DETR Model for Rice Leaf Disease Detection",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 24477.94,
+        "num_files": 1,
+        "files": [
+          {
+            "key": "datasets.zip",
+            "size_mb": 24477.94,
+            "url": "https://zenodo.org/api/records/18492695/files/datasets.zip/content"
+          }
+        ]
+      },
+      {
+        "id": 17307846,
+        "doi": "10.5281/zenodo.17307846",
+        "title": "FieldVitis",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 192.46,
+        "num_files": 1,
+        "files": [
+          {
+            "key": "fieldvitis.zip",
+            "size_mb": 192.46,
+            "url": "https://zenodo.org/api/records/17307846/files/fieldvitis.zip/content"
+          }
+        ]
+      },
+      {
+        "id": 1204914,
+        "doi": "10.5281/zenodo.1204914",
+        "title": "PlantVillage Disease Classification Challenge - Color Images",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 785.99,
+        "num_files": 1,
+        "files": [
+          {
+            "key": "plantvillage_deeplearning_paper_dataset.7z",
+            "size_mb": 785.99,
+            "url": "https://zenodo.org/api/records/1204914/files/plantvillage_deeplearning_paper_dataset.7z/content"
+          }
+        ]
+      },
+      {
+        "id": 4946587,
+        "doi": "10.5061/dryad.6060q21",
+        "title": "Data from: Leaf economics spectrum in rice: Leaf anatomical, biochemical and physiological trait trade-offs",
+        "access_right": "open",
+        "license": "cc-zero",
+        "total_mb": 0.06,
+        "num_files": 1,
+        "files": [
+          {
+            "key": "Xiong and Flexas dataset 2018_final.csv",
+            "size_mb": 0.06,
+            "url": "https://zenodo.org/api/records/4946587/files/Xiong%20and%20Flexas%20dataset%202018_final.csv/content"
+          }
+        ]
+      },
+      {
+        "id": 4973085,
+        "doi": "10.5061/dryad.4gt710v",
+        "title": "Data from: Analysing the effect of paddy rice variety on fluorescence characteristics for nitrogen application monitoring",
+        "access_right": "open",
+        "license": "cc-zero",
+        "total_mb": 1.86,
+        "num_files": 1,
+        "files": [
+          {
+            "key": "fluore_spectra.txt",
+            "size_mb": 1.86,
+            "url": "https://zenodo.org/api/records/4973085/files/fluore_spectra.txt/content"
+          }
+        ]
+      }
+    ],
+    "cotton leaf disease": [
+      {
+        "id": 23023474,
+        "doi": "10.5281/zenodo.23023474",
+        "title": "G'O'ZA KASALLIKLARINI TASNIFLASHDA TRANSFER O'QITISH MODELLARI SAMARADORLIGI VA ULARNING UMUMLASHTIRISH QOBILIYATI",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 0.23,
+        "num_files": 1,
+        "files": [
+          {
+            "key": "833-835.pdf",
+            "size_mb": 0.23,
+            "url": "https://zenodo.org/api/records/23023474/files/833-835.pdf/content"
+          }
+        ]
+      },
+      {
+        "id": 22973274,
+        "doi": "10.5281/zenodo.22973274",
+        "title": "O'SIMLIK KASALLIKLARI VA ULARNING OG'IRLIK DARAJASINI CHUQUR O'QITISH ASOSIDA ANIQLASH USULLARI: G'O'ZA MISOLIDA QIYOSIY TAHLIL",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 0.32,
+        "num_files": 1,
+        "files": [
+          {
+            "key": "1080-1084.pdf",
+            "size_mb": 0.32,
+            "url": "https://zenodo.org/api/records/22973274/files/1080-1084.pdf/content"
+          }
+        ]
+      },
+      {
+        "id": 19655940,
+        "doi": "10.5281/zenodo.19655940",
+        "title": "Cotton leaf scans",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 24811.95,
+        "num_files": 2,
+        "files": [
+          {
+            "key": "Cotton_1.zip",
+            "size_mb": 12550.05,
+            "url": "https://zenodo.org/api/records/19655940/files/Cotton_1.zip/content"
+          },
+          {
+            "key": "Cotton_2.zip",
+            "size_mb": 12261.91,
+            "url": "https://zenodo.org/api/records/19655940/files/Cotton_2.zip/content"
+          }
+        ]
+      },
+      {
+        "id": 7144780,
+        "doi": "10.5061/dryad.tdz08kq2n",
+        "title": "Data from: Leaf litter breakdown along an elevational gradient in Australian alpine streams",
+        "access_right": "open",
+        "license": "cc-zero",
+        "total_mb": 0.02,
+        "num_files": 6,
+        "files": [
+          {
+            "key": "cotton_tensile_loss.csv",
+            "size_mb": 0.0,
+            "url": "https://zenodo.org/api/records/7144780/files/cotton_tensile_loss.csv/content"
+          },
+          {
+            "key": "leaf_bugs.csv",
+            "size_mb": 0.0,
+            "url": "https://zenodo.org/api/records/7144780/files/leaf_bugs.csv/content"
+          },
+          {
+            "key": "README.md",
+            "size_mb": 0.01,
+            "url": "https://zenodo.org/api/records/7144780/files/README.md/content"
+          },
+          {
+            "key": "README_file.txt",
+            "size_mb": 0.01,
+            "url": "https://zenodo.org/api/records/7144780/files/README_file.txt/content"
+          },
+          {
+            "key": "ergosterol_levels.csv",
+            "size_mb": 0.0,
+            "url": "https://zenodo.org/api/records/7144780/files/ergosterol_levels.csv/content"
+          },
+          {
+            "key": "leaf_breakdown.csv",
+            "size_mb": 0.0,
+            "url": "https://zenodo.org/api/records/7144780/files/leaf_breakdown.csv/content"
+          }
+        ]
+      },
+      {
+        "id": 17307846,
+        "doi": "10.5281/zenodo.17307846",
+        "title": "FieldVitis",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 192.46,
+        "num_files": 1,
+        "files": [
+          {
+            "key": "fieldvitis.zip",
+            "size_mb": 192.46,
+            "url": "https://zenodo.org/api/records/17307846/files/fieldvitis.zip/content"
+          }
+        ]
+      },
+      {
+        "id": 1204914,
+        "doi": "10.5281/zenodo.1204914",
+        "title": "PlantVillage Disease Classification Challenge - Color Images",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 785.99,
+        "num_files": 1,
+        "files": [
+          {
+            "key": "plantvillage_deeplearning_paper_dataset.7z",
+            "size_mb": 785.99,
+            "url": "https://zenodo.org/api/records/1204914/files/plantvillage_deeplearning_paper_dataset.7z/content"
+          }
+        ]
+      },
+      {
+        "id": 5975696,
+        "doi": "10.5061/dryad.41ns1rndk",
+        "title": "Resveratrol loaded chitosan-pectin core-shell nanoparticles as novel drug delivery vehicle for sustained release and improved antioxidant activities",
+        "access_right": "open",
+        "license": "cc-zero",
+        "total_mb": 0.06,
+        "num_files": 5,
+        "files": [
+          {
+            "key": "Absorbance_values_for_release_study.xlsx",
+            "size_mb": 0.01,
+            "url": "https://zenodo.org/api/records/5975696/files/Absorbance_values_for_release_study.xlsx/content"
+          },
+          {
+            "key": "Authors__README.txt",
+            "size_mb": 0.0,
+            "url": "https://zenodo.org/api/records/5975696/files/Authors__README.txt/content"
+          },
+          {
+            "key": "FTIR_RCP1.dpt",
+            "size_mb": 0.03,
+            "url": "https://zenodo.org/api/records/5975696/files/FTIR_RCP1.dpt/content"
+          },
+          {
+            "key": "Release_data_for_RCP1.xlsx",
+            "size_mb": 0.01,
+            "url": "https://zenodo.org/api/records/5975696/files/Release_data_for_RCP1.xlsx/content"
+          },
+          {
+            "key": "Absorbance_for_DPPH_sacvenging_activity_of_the_samples.xlsx",
+            "size_mb": 0.01,
+            "url": "https://zenodo.org/api/records/5975696/files/Absorbance_for_DPPH_sacvenging_activity_of_the_samples.xlsx/content"
+          }
+        ]
+      },
+      {
+        "id": 23556143,
+        "doi": "10.5281/zenodo.23556143",
+        "title": "EVALUATION OF THE AGROCHEMICAL EFFICACY OF MULTICOMPONENT DEFOLIANTS BASED ON CHLORATES AND PHYSIOLOGICALLY ACTIVE SUBSTANCES THROUGH THE STUDY OF THEIR PHYSICOCHEMICAL PROPERTIES",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 0.19,
+        "num_files": 1,
+        "files": [
+          {
+            "key": "996-1001.pdf",
+            "size_mb": 0.19,
+            "url": "https://zenodo.org/api/records/23556143/files/996-1001.pdf/content"
+          }
+        ]
+      }
+    ],
+    "groundnut leaf disease": [
+      {
+        "id": 23651187,
+        "doi": "10.5281/zenodo.23651187",
+        "title": "CSSL Groundnut Raw Data",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 0.09,
+        "num_files": 1,
+        "files": [
+          {
+            "key": "CSSL Groundnut Raw Data_2026.xls",
+            "size_mb": 0.09,
+            "url": "https://zenodo.org/api/records/23651187/files/CSSL%20Groundnut%20Raw%20Data_2026.xls/content"
+          }
+        ]
+      },
+      {
+        "id": 17307846,
+        "doi": "10.5281/zenodo.17307846",
+        "title": "FieldVitis",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 192.46,
+        "num_files": 1,
+        "files": [
+          {
+            "key": "fieldvitis.zip",
+            "size_mb": 192.46,
+            "url": "https://zenodo.org/api/records/17307846/files/fieldvitis.zip/content"
+          }
+        ]
+      },
+      {
+        "id": 1204914,
+        "doi": "10.5281/zenodo.1204914",
+        "title": "PlantVillage Disease Classification Challenge - Color Images",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 785.99,
+        "num_files": 1,
+        "files": [
+          {
+            "key": "plantvillage_deeplearning_paper_dataset.7z",
+            "size_mb": 785.99,
+            "url": "https://zenodo.org/api/records/1204914/files/plantvillage_deeplearning_paper_dataset.7z/content"
+          }
+        ]
+      },
+      {
+        "id": 14964141,
+        "doi": "10.5281/zenodo.14964141",
+        "title": "Sugarcane Disease Classification Dataset",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 215.78,
+        "num_files": 1,
+        "files": [
+          {
+            "key": "SugarcaneDiseases.zip",
+            "size_mb": 215.78,
+            "url": "https://zenodo.org/api/records/14964141/files/SugarcaneDiseases.zip/content"
+          }
+        ]
+      },
+      {
+        "id": 15817084,
+        "doi": "10.5281/zenodo.15817084",
+        "title": "Rice Leaf Disease",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 443.19,
+        "num_files": 1,
+        "files": [
+          {
+            "key": "Rice Leaf Disease Dataset.zip",
+            "size_mb": 443.19,
+            "url": "https://zenodo.org/api/records/15817084/files/Rice%20Leaf%20Disease%20Dataset.zip/content"
+          }
+        ]
+      },
+      {
+        "id": 10894110,
+        "doi": "10.5281/zenodo.10894110",
+        "title": "Apple leaf disease",
+        "access_right": "restricted",
+        "license": "cc-by-4.0",
+        "total_mb": 0.0,
+        "num_files": 0,
+        "files": []
+      },
+      {
+        "id": 13272039,
+        "doi": "10.5281/zenodo.13272039",
+        "title": "Cercospora Leaf Spot in Chili Pepper Leaves Image Dataset",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 268.56,
+        "num_files": 1,
+        "files": [
+          {
+            "key": "FINAL DATASET.zip",
+            "size_mb": 268.56,
+            "url": "https://zenodo.org/api/records/13272039/files/FINAL%20DATASET.zip/content"
+          }
+        ]
+      },
+      {
+        "id": 14898047,
+        "doi": "10.5281/zenodo.14898047",
+        "title": "Perception For automatic annotation of plant leaf and disease.",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 390.54,
+        "num_files": 2,
+        "files": [
+          {
+            "key": "M_P_New_leaf-20241220T113444Z-001 (1).zip",
+            "size_mb": 193.59,
+            "url": "https://zenodo.org/api/records/14898047/files/M_P_New_leaf-20241220T113444Z-001%20(1).zip/content"
+          },
+          {
+            "key": "M_P_new-20241225T234343Z-001 (1).zip",
+            "size_mb": 196.95,
+            "url": "https://zenodo.org/api/records/14898047/files/M_P_new-20241225T234343Z-001%20(1).zip/content"
+          }
+        ]
+      }
+    ],
+    "chili leaf disease": [
+      {
+        "id": 23322122,
+        "doi": "10.5281/zenodo.23322122",
+        "title": "Chili leaf image dataset for yellow leaf symptom classification constructed from field video",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 152.88,
+        "num_files": 2,
+        "files": [
+          {
+            "key": "Yellow_Leaf_3283.zip",
+            "size_mb": 66.99,
+            "url": "https://zenodo.org/api/records/23322122/files/Yellow_Leaf_3283.zip/content"
+          },
+          {
+            "key": "Health_Leaf_3283.zip",
+            "size_mb": 85.89,
+            "url": "https://zenodo.org/api/records/23322122/files/Health_Leaf_3283.zip/content"
+          }
+        ]
+      },
+      {
+        "id": 18605918,
+        "doi": "10.5281/zenodo.18605918",
+        "title": "Supplementary Material. Characterization of bacteria isolated from Sumaterana crassiovis (endemic Indonesian frog) and their potential as biocontrol agents against chili anthracnose",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 0.32,
+        "num_files": 1,
+        "files": [
+          {
+            "key": "Supplementary Materials.pdf",
+            "size_mb": 0.32,
+            "url": "https://zenodo.org/api/records/18605918/files/Supplementary%20Materials.pdf/content"
+          }
+        ]
+      },
+      {
+        "id": 16515,
+        "doi": "10.5281/zenodo.16515",
+        "title": "JDC2014 - An eyetracking dataset from facilitating a semi-authentic multi-tabletop lesson",
+        "access_right": "open",
+        "license": "cc-by-sa-4.0",
+        "total_mb": 11.39,
+        "num_files": 3,
+        "files": [
+          {
+            "key": "JDC2014-EyetrackingData.zip",
+            "size_mb": 11.37,
+            "url": "https://zenodo.org/api/records/16515/files/JDC2014-EyetrackingData.zip/content"
+          },
+          {
+            "key": "JDC2014-VideoCodingData.zip",
+            "size_mb": 0.01,
+            "url": "https://zenodo.org/api/records/16515/files/JDC2014-VideoCodingData.zip/content"
+          },
+          {
+            "key": "README.md",
+            "size_mb": 0.01,
+            "url": "https://zenodo.org/api/records/16515/files/README.md/content"
+          }
+        ]
+      },
+      {
+        "id": 16514,
+        "doi": "10.5281/zenodo.16514",
+        "title": "DELANA - An eyetracking dataset from facilitating a series of laptop-based lessons",
+        "access_right": "open",
+        "license": "cc-by-sa-4.0",
+        "total_mb": 14.88,
+        "num_files": 3,
+        "files": [
+          {
+            "key": "DELANA-VideoCodingData.zip",
+            "size_mb": 0.01,
+            "url": "https://zenodo.org/api/records/16514/files/DELANA-VideoCodingData.zip/content"
+          },
+          {
+            "key": "DELANA-EyetrackingData.zip",
+            "size_mb": 14.86,
+            "url": "https://zenodo.org/api/records/16514/files/DELANA-EyetrackingData.zip/content"
+          },
+          {
+            "key": "README.md",
+            "size_mb": 0.01,
+            "url": "https://zenodo.org/api/records/16514/files/README.md/content"
+          }
+        ]
+      },
+      {
+        "id": 198709,
+        "doi": "10.5281/zenodo.198709",
+        "title": "JDC2015 - A multimodal dataset from facilitating multi-tabletop lessons in an open-doors day",
+        "access_right": "open",
+        "license": "cc-by-sa-4.0",
+        "total_mb": 58.0,
+        "num_files": 7,
+        "files": [
+          {
+            "key": "JDC2015-IndoorLocationSetup.jpg",
+            "size_mb": 0.29,
+            "url": "https://zenodo.org/api/records/198709/files/JDC2015-IndoorLocationSetup.jpg/content"
+          },
+          {
+            "key": "JDC2015-EyetrackingData.zip",
+            "size_mb": 17.88,
+            "url": "https://zenodo.org/api/records/198709/files/JDC2015-EyetrackingData.zip/content"
+          },
+          {
+            "key": "JDC2015-MovementData.zip",
+            "size_mb": 3.33,
+            "url": "https://zenodo.org/api/records/198709/files/JDC2015-MovementData.zip/content"
+          },
+          {
+            "key": "JDC2015-InitEnd-Alignment.csv",
+            "size_mb": 0.0,
+            "url": "https://zenodo.org/api/records/198709/files/JDC2015-InitEnd-Alignment.csv/content"
+          },
+          {
+            "key": "README.md",
+            "size_mb": 0.01,
+            "url": "https://zenodo.org/api/records/198709/files/README.md/content"
+          },
+          {
+            "key": "JDC2015-CodingData.zip",
+            "size_mb": 0.02,
+            "url": "https://zenodo.org/api/records/198709/files/JDC2015-CodingData.zip/content"
+          },
+          {
+            "key": "JDC2015-EEGData.zip",
+            "size_mb": 36.46,
+            "url": "https://zenodo.org/api/records/198709/files/JDC2015-EEGData.zip/content"
+          }
+        ]
+      },
+      {
+        "id": 16516,
+        "doi": "10.5281/zenodo.16516",
+        "title": "Jetris - An eyetracking dataset from a Tetris-like task",
+        "access_right": "open",
+        "license": "cc-by-sa-4.0",
+        "total_mb": 114.89,
+        "num_files": 3,
+        "files": [
+          {
+            "key": "README.md",
+            "size_mb": 0.0,
+            "url": "https://zenodo.org/api/records/16516/files/README.md/content"
+          },
+          {
+            "key": "ALLCombinedVariables_timeseriesPupilEvolution.csv.zip",
+            "size_mb": 113.63,
+            "url": "https://zenodo.org/api/records/16516/files/ALLCombinedVariables_timeseriesPupilEvolution.csv.zip/content"
+          },
+          {
+            "key": "FixationDetails.zip",
+            "size_mb": 1.26,
+            "url": "https://zenodo.org/api/records/16516/files/FixationDetails.zip/content"
+          }
+        ]
+      },
+      {
+        "id": 13272039,
+        "doi": "10.5281/zenodo.13272039",
+        "title": "Cercospora Leaf Spot in Chili Pepper Leaves Image Dataset",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 268.56,
+        "num_files": 1,
+        "files": [
+          {
+            "key": "FINAL DATASET.zip",
+            "size_mb": 268.56,
+            "url": "https://zenodo.org/api/records/13272039/files/FINAL%20DATASET.zip/content"
+          }
+        ]
+      },
+      {
+        "id": 16551,
+        "doi": "10.5281/zenodo.16551",
+        "title": "ISL2014BASELINE - An eyetracking dataset from facilitating secondary geometry lessons",
+        "access_right": "open",
+        "license": "cc-by-sa-4.0",
+        "total_mb": 12.2,
+        "num_files": 4,
+        "files": [
+          {
+            "key": "ISL2014BASELINE-QuestionnaireData.zip",
+            "size_mb": 0.0,
+            "url": "https://zenodo.org/api/records/16551/files/ISL2014BASELINE-QuestionnaireData.zip/content"
+          },
+          {
+            "key": "README.md",
+            "size_mb": 0.02,
+            "url": "https://zenodo.org/api/records/16551/files/README.md/content"
+          },
+          {
+            "key": "ISL2014BASELINE-EyetrackingData.zip",
+            "size_mb": 12.18,
+            "url": "https://zenodo.org/api/records/16551/files/ISL2014BASELINE-EyetrackingData.zip/content"
+          },
+          {
+            "key": "ISL2015BASELINE-CodingData.zip",
+            "size_mb": 0.01,
+            "url": "https://zenodo.org/api/records/16551/files/ISL2015BASELINE-CodingData.zip/content"
+          }
+        ]
+      }
+    ],
+    "chilli leaf disease": [
+      {
+        "id": 17307846,
+        "doi": "10.5281/zenodo.17307846",
+        "title": "FieldVitis",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 192.46,
+        "num_files": 1,
+        "files": [
+          {
+            "key": "fieldvitis.zip",
+            "size_mb": 192.46,
+            "url": "https://zenodo.org/api/records/17307846/files/fieldvitis.zip/content"
+          }
+        ]
+      },
+      {
+        "id": 1204914,
+        "doi": "10.5281/zenodo.1204914",
+        "title": "PlantVillage Disease Classification Challenge - Color Images",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 785.99,
+        "num_files": 1,
+        "files": [
+          {
+            "key": "plantvillage_deeplearning_paper_dataset.7z",
+            "size_mb": 785.99,
+            "url": "https://zenodo.org/api/records/1204914/files/plantvillage_deeplearning_paper_dataset.7z/content"
+          }
+        ]
+      },
+      {
+        "id": 4931386,
+        "doi": "10.5061/dryad.jk111",
+        "title": "Data from: Sweat bees on hot chillies: provision of pollination services by native bees in traditional slash-and-burn agriculture in the Yucat\u00e1n Peninsula of tropical Mexico",
+        "access_right": "open",
+        "license": "cc-zero",
+        "total_mb": 0.01,
+        "num_files": 4,
+        "files": [
+          {
+            "key": "ccascriptPlandaverde.txt",
+            "size_mb": 0.0,
+            "url": "https://zenodo.org/api/records/4931386/files/ccascriptPlandaverde.txt/content"
+          },
+          {
+            "key": "Species.txt",
+            "size_mb": 0.01,
+            "url": "https://zenodo.org/api/records/4931386/files/Species.txt/content"
+          },
+          {
+            "key": "dataforsemallb.txt",
+            "size_mb": 0.0,
+            "url": "https://zenodo.org/api/records/4931386/files/dataforsemallb.txt/content"
+          },
+          {
+            "key": "environment300.txt",
+            "size_mb": 0.0,
+            "url": "https://zenodo.org/api/records/4931386/files/environment300.txt/content"
+          }
+        ]
+      },
+      {
+        "id": 21258225,
+        "doi": "10.5281/zenodo.21258225",
+        "title": "Dataset for: Tetragonula-mediated pollination improves seed vigour and subsequent agronomic performance in chilli pepper (Capsicum frutescens L.)",
+        "access_right": "open",
+        "license": null,
+        "total_mb": 0.06,
+        "num_files": 1,
+        "files": [
+          {
+            "key": "data cabai rawit.xlsx",
+            "size_mb": 0.06,
+            "url": "https://zenodo.org/api/records/21258225/files/data%20cabai%20rawit.xlsx/content"
+          }
+        ]
+      },
+      {
+        "id": 14964141,
+        "doi": "10.5281/zenodo.14964141",
+        "title": "Sugarcane Disease Classification Dataset",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 215.78,
+        "num_files": 1,
+        "files": [
+          {
+            "key": "SugarcaneDiseases.zip",
+            "size_mb": 215.78,
+            "url": "https://zenodo.org/api/records/14964141/files/SugarcaneDiseases.zip/content"
+          }
+        ]
+      },
+      {
+        "id": 15817084,
+        "doi": "10.5281/zenodo.15817084",
+        "title": "Rice Leaf Disease",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 443.19,
+        "num_files": 1,
+        "files": [
+          {
+            "key": "Rice Leaf Disease Dataset.zip",
+            "size_mb": 443.19,
+            "url": "https://zenodo.org/api/records/15817084/files/Rice%20Leaf%20Disease%20Dataset.zip/content"
+          }
+        ]
+      },
+      {
+        "id": 10894110,
+        "doi": "10.5281/zenodo.10894110",
+        "title": "Apple leaf disease",
+        "access_right": "restricted",
+        "license": "cc-by-4.0",
+        "total_mb": 0.0,
+        "num_files": 0,
+        "files": []
+      },
+      {
+        "id": 13272039,
+        "doi": "10.5281/zenodo.13272039",
+        "title": "Cercospora Leaf Spot in Chili Pepper Leaves Image Dataset",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 268.56,
+        "num_files": 1,
+        "files": [
+          {
+            "key": "FINAL DATASET.zip",
+            "size_mb": 268.56,
+            "url": "https://zenodo.org/api/records/13272039/files/FINAL%20DATASET.zip/content"
+          }
+        ]
+      }
+    ],
+    "citrus orange leaf disease": [
+      {
+        "id": 11148332,
+        "doi": "10.5281/zenodo.11148332",
+        "title": "Citrus Leaf Disease Dataset",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 252.93,
+        "num_files": 2,
+        "files": [
+          {
+            "key": "citrus.rar",
+            "size_mb": 186.62,
+            "url": "https://zenodo.org/api/records/11148332/files/citrus.rar/content"
+          },
+          {
+            "key": "orange_detection_COCO.rar",
+            "size_mb": 66.31,
+            "url": "https://zenodo.org/api/records/11148332/files/orange_detection_COCO.rar/content"
+          }
+        ]
+      },
+      {
+        "id": 8294078,
+        "doi": "10.5281/zenodo.8294078",
+        "title": "CitrusUAT: A Dataset of Orange Citrus sinensis Leaves for Abnormality Detection Using Image Analysis Techniques",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 1803.2,
+        "num_files": 1,
+        "files": [
+          {
+            "key": "CitrusUAT_dataset.zip",
+            "size_mb": 1803.2,
+            "url": "https://zenodo.org/api/records/8294078/files/CitrusUAT_dataset.zip/content"
+          }
+        ]
+      },
+      {
+        "id": 13373288,
+        "doi": "10.11591/eei.v13i4.4521",
+        "title": "Citrus leaf disease detection through deep learning approach",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 0.36,
+        "num_files": 1,
+        "files": [
+          {
+            "key": "44 4521.pdf",
+            "size_mb": 0.36,
+            "url": "https://zenodo.org/api/records/13373288/files/44%204521.pdf/content"
+          }
+        ]
+      },
+      {
+        "id": 17424614,
+        "doi": "10.5281/zenodo.17424614",
+        "title": "Data from manuscript: Analysis of plant and environmental samples for the quarantine fungus Phyllosticta citricarpa in four European citrus-growing areas",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 0.09,
+        "num_files": 2,
+        "files": [
+          {
+            "key": "Analysis of environmental samples EU citrus areas_Supplemental TABLES 1 & 2.xlsx",
+            "size_mb": 0.09,
+            "url": "https://zenodo.org/api/records/17424614/files/Analysis%20of%20environmental%20samples%20EU%20citrus%20areas_Supplemental%20TABLES%201%20&%202.xlsx/content"
+          },
+          {
+            "key": "DATASET_README.txt",
+            "size_mb": 0.01,
+            "url": "https://zenodo.org/api/records/17424614/files/DATASET_README.txt/content"
+          }
+        ]
+      },
+      {
+        "id": 24527664,
+        "doi": "10.5281/zenodo.24527664",
+        "title": "Sweet Orange and Citrus Nutrition Benchmarks and Cultivar\u2013Rootstock Profiles (Structured Annexes A and C)",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 0.09,
+        "num_files": 11,
+        "files": [
+          {
+            "key": "anexoA_rangos_HLB_sugeridos.csv",
+            "size_mb": 0.0,
+            "url": "https://zenodo.org/api/records/24527664/files/anexoA_rangos_HLB_sugeridos.csv/content"
+          },
+          {
+            "key": "anexoA_niveles_foliares.csv",
+            "size_mb": 0.02,
+            "url": "https://zenodo.org/api/records/24527664/files/anexoA_niveles_foliares.csv/content"
+          },
+          {
+            "key": "anexoA_potasio_y_metodos.csv",
+            "size_mb": 0.01,
+            "url": "https://zenodo.org/api/records/24527664/files/anexoA_potasio_y_metodos.csv/content"
+          },
+          {
+            "key": "anexoC_fichas_variedades_patrones.csv",
+            "size_mb": 0.03,
+            "url": "https://zenodo.org/api/records/24527664/files/anexoC_fichas_variedades_patrones.csv/content"
+          },
+          {
+            "key": "anexoA_protocolos_muestreo.csv",
+            "size_mb": 0.0,
+            "url": "https://zenodo.org/api/records/24527664/files/anexoA_protocolos_muestreo.csv/content"
+          },
+          {
+            "key": "anexoA_estandares_margarita.csv",
+            "size_mb": 0.01,
+            "url": "https://zenodo.org/api/records/24527664/files/anexoA_estandares_margarita.csv/content"
+          },
+          {
+            "key": "anexoA_programas_produccion.csv",
+            "size_mb": 0.0,
+            "url": "https://zenodo.org/api/records/24527664/files/anexoA_programas_produccion.csv/content"
+          },
+          {
+            "key": "anexoA_equivalencias_conversiones.csv",
+            "size_mb": 0.0,
+            "url": "https://zenodo.org/api/records/24527664/files/anexoA_equivalencias_conversiones.csv/content"
+          },
+          {
+            "key": "anexoA_extraccion_y_requerimiento.csv",
+            "size_mb": 0.01,
+            "url": "https://zenodo.org/api/records/24527664/files/anexoA_extraccion_y_requerimiento.csv/content"
+          },
+          {
+            "key": "README.md",
+            "size_mb": 0.01,
+            "url": "https://zenodo.org/api/records/24527664/files/README.md/content"
+          }
+        ]
+      },
+      {
+        "id": 5146438,
+        "doi": "10.5281/zenodo.5146438",
+        "title": "Temperature-based phenology model of African citrus triozid (Trioza erytreae Del Guercio): Vector of citrus greening disease.",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 0.01,
+        "num_files": 1,
+        "files": [
+          {
+            "key": "Table S1.xlsx",
+            "size_mb": 0.01,
+            "url": "https://zenodo.org/api/records/5146438/files/Table%20S1.xlsx/content"
+          }
+        ]
+      },
+      {
+        "id": 14393119,
+        "doi": "10.5281/zenodo.14393119",
+        "title": "Code for the study of origin and de novo domestication of sweet orange",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 0.02,
+        "num_files": 1,
+        "files": [
+          {
+            "key": "code for the study of origin and de novo domestication of sweet orange.zip",
+            "size_mb": 0.02,
+            "url": "https://zenodo.org/api/records/14393119/files/code%20for%20the%20study%20of%20origin%20and%20de%20novo%20domestication%20of%20sweet%20orange.zip/content"
+          }
+        ]
+      },
+      {
+        "id": 16423047,
+        "doi": "10.5281/zenodo.16423047",
+        "title": "Dataset for the publication entitled \"Carnauba Wax Coatings Enriched with Essential Oils or Fruit By-Products Reduce Decay and Preserve Postharvest Quality in Organic Citrus\"",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 0.02,
+        "num_files": 4,
+        "files": [
+          {
+            "key": "in vivo data.csv",
+            "size_mb": 0.0,
+            "url": "https://zenodo.org/api/records/16423047/files/in%20vivo%20data.csv/content"
+          },
+          {
+            "key": "README.txt",
+            "size_mb": 0.0,
+            "url": "https://zenodo.org/api/records/16423047/files/README.txt/content"
+          },
+          {
+            "key": "Quality Data.csv",
+            "size_mb": 0.01,
+            "url": "https://zenodo.org/api/records/16423047/files/Quality%20Data.csv/content"
+          },
+          {
+            "key": "in vitro data.csv",
+            "size_mb": 0.01,
+            "url": "https://zenodo.org/api/records/16423047/files/in%20vitro%20data.csv/content"
+          }
+        ]
+      }
+    ],
+    "soybean leaf disease": [
+      {
+        "id": 7304859,
+        "doi": "10.5061/dryad.41ns1rnj3",
+        "title": "Pictures of diseased soybean leaves by category captured in field and with controlled backgrounds: Auburn soybean disease image dataset (ASDID)",
+        "access_right": "open",
+        "license": "cc-zero",
+        "total_mb": 41348.91,
+        "num_files": 12,
+        "files": [
+          {
+            "key": "soybean_rust.zip",
+            "size_mb": 7987.65,
+            "url": "https://zenodo.org/api/records/7304859/files/soybean_rust.zip/content"
+          },
+          {
+            "key": "README.md",
+            "size_mb": 0.0,
+            "url": "https://zenodo.org/api/records/7304859/files/README.md/content"
+          },
+          {
+            "key": "healthy.zip",
+            "size_mb": 6775.65,
+            "url": "https://zenodo.org/api/records/7304859/files/healthy.zip/content"
+          },
+          {
+            "key": "bacterial_blight.zip",
+            "size_mb": 2715.72,
+            "url": "https://zenodo.org/api/records/7304859/files/bacterial_blight.zip/content"
+          },
+          {
+            "key": "cercospora_leaf_blight.zip",
+            "size_mb": 6763.32,
+            "url": "https://zenodo.org/api/records/7304859/files/cercospora_leaf_blight.zip/content"
+          },
+          {
+            "key": "downey_mildew.zip",
+            "size_mb": 2793.42,
+            "url": "https://zenodo.org/api/records/7304859/files/downey_mildew.zip/content"
+          },
+          {
+            "key": "frogeye.zip",
+            "size_mb": 5625.41,
+            "url": "https://zenodo.org/api/records/7304859/files/frogeye.zip/content"
+          },
+          {
+            "key": "unused_soybean_rust.zip",
+            "size_mb": 584.29,
+            "url": "https://zenodo.org/api/records/7304859/files/unused_soybean_rust.zip/content"
+          },
+          {
+            "key": "unused_healthy.zip",
+            "size_mb": 433.73,
+            "url": "https://zenodo.org/api/records/7304859/files/unused_healthy.zip/content"
+          },
+          {
+            "key": "unused_cercospora_leaf_blight.zip",
+            "size_mb": 376.3,
+            "url": "https://zenodo.org/api/records/7304859/files/unused_cercospora_leaf_blight.zip/content"
+          }
+        ]
+      },
+      {
+        "id": 15081264,
+        "doi": "10.5281/zenodo.15081264",
+        "title": "Raw Data for the Integrative Morphophysiological Assessment of Soybean Lines in Evaluating Leaf Rust Resistance",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 0.06,
+        "num_files": 1,
+        "files": [
+          {
+            "key": "Raw Data.xlsx",
+            "size_mb": 0.06,
+            "url": "https://zenodo.org/api/records/15081264/files/Raw%20Data.xlsx/content"
+          }
+        ]
+      },
+      {
+        "id": 11098592,
+        "doi": "10.5281/zenodo.11098592",
+        "title": "Complete telomere-to-telomere genomes uncover virulence evolution conferred by chromosome fusion in oomycete plant pathogens",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 6091.36,
+        "num_files": 6,
+        "files": [
+          {
+            "key": "Fig.2_38_Species_GFF.tar",
+            "size_mb": 1319.81,
+            "url": "https://zenodo.org/api/records/11098592/files/Fig.2_38_Species_GFF.tar/content"
+          },
+          {
+            "key": "Source Data.zip",
+            "size_mb": 333.36,
+            "url": "https://zenodo.org/api/records/11098592/files/Source%20Data.zip/content"
+          },
+          {
+            "key": "Fig.2_38_Species_CDS.tar",
+            "size_mb": 959.38,
+            "url": "https://zenodo.org/api/records/11098592/files/Fig.2_38_Species_CDS.tar/content"
+          },
+          {
+            "key": "Fig.2_38_Species_Genome.tar",
+            "size_mb": 2946.27,
+            "url": "https://zenodo.org/api/records/11098592/files/Fig.2_38_Species_Genome.tar/content"
+          },
+          {
+            "key": "Fig.2_24_OGs.tar",
+            "size_mb": 3.12,
+            "url": "https://zenodo.org/api/records/11098592/files/Fig.2_24_OGs.tar/content"
+          },
+          {
+            "key": "Supplementary_Fig.7.tar",
+            "size_mb": 529.42,
+            "url": "https://zenodo.org/api/records/11098592/files/Supplementary_Fig.7.tar/content"
+          }
+        ]
+      },
+      {
+        "id": 17281030,
+        "doi": "10.5281/zenodo.17281030",
+        "title": "Laboratory and greenhouse evaluation of selected insecticides for the control of Crocidosema sp. (Lepidoptera: Tortricidae) in soybean",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 0.24,
+        "num_files": 1,
+        "files": [
+          {
+            "key": "Cargnin et al. 2025_Data supporting the article_Laboratory and greenhouse evaluation of selected insecticides for the control of Crocidosema sp. (Lepidoptera Tortricidae) in soybean.xlsx",
+            "size_mb": 0.24,
+            "url": "https://zenodo.org/api/records/17281030/files/Cargnin%20et%20al.%202025_Data%20supporting%20the%20article_Laboratory%20and%20greenhouse%20evaluation%20of%20selected%20insecticides%20for%20the%20control%20of%20Crocidosema%20sp.%20(Lepidoptera%20Tortricidae)%20in%20soybean.xlsx/content"
+          }
+        ]
+      },
+      {
+        "id": 7915225,
+        "doi": "10.5281/zenodo.7915225",
+        "title": "Dataset for \"On the variability of the leaf relative uptake rate of carbonyl sulfide compared to carbon dioxide: insights from a paired field study with two soybean varieties\"",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 0.29,
+        "num_files": 2,
+        "files": [
+          {
+            "key": "Data_description.txt",
+            "size_mb": 0.0,
+            "url": "https://zenodo.org/api/records/7915225/files/Data_description.txt/content"
+          },
+          {
+            "key": "Data.csv",
+            "size_mb": 0.29,
+            "url": "https://zenodo.org/api/records/7915225/files/Data.csv/content"
+          }
+        ]
+      },
+      {
+        "id": 24657468,
+        "doi": "10.5281/zenodo.24657468",
+        "title": "Leaf reflectance spectra provide limited information on mesophyll conductance beyond biochemical capacity",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 32.12,
+        "num_files": 1,
+        "files": [
+          {
+            "key": "C3_gm_PCE_Dataset_S1.zip",
+            "size_mb": 32.12,
+            "url": "https://zenodo.org/api/records/24657468/files/C3_gm_PCE_Dataset_S1.zip/content"
+          }
+        ]
+      },
+      {
+        "id": 4948854,
+        "doi": "10.5061/dryad.3tn78n2",
+        "title": "Data from: Meta-analytic and economic approaches for evaluation of pesticide impact on Sclerotinia stem rot control and soybean yield in the North Central U.S.",
+        "access_right": "open",
+        "license": "cc-zero",
+        "total_mb": 0.22,
+        "num_files": 2,
+        "files": [
+          {
+            "key": "2009-16 NETWORK Meta Analysis_Dataset_without Non-treated.xlsx",
+            "size_mb": 0.11,
+            "url": "https://zenodo.org/api/records/4948854/files/2009-16%20NETWORK%20Meta%20Analysis_Dataset_without%20Non-treated.xlsx/content"
+          },
+          {
+            "key": "Treatment Master List.xlsx",
+            "size_mb": 0.12,
+            "url": "https://zenodo.org/api/records/4948854/files/Treatment%20Master%20List.xlsx/content"
+          }
+        ]
+      },
+      {
+        "id": 5022524,
+        "doi": "10.5061/dryad.2gd3b",
+        "title": "Data from: Variable mesophyll conductance among soybean cultivars sets a tradeoff between photosynthesis and water-use-efficiency",
+        "access_right": "open",
+        "license": "cc-zero",
+        "total_mb": 0.1,
+        "num_files": 14,
+        "files": [
+          {
+            "key": "README_for_Soybean_Laisk_Curves.txt",
+            "size_mb": 0.0,
+            "url": "https://zenodo.org/api/records/5022524/files/README_for_Soybean_Laisk_Curves.txt/content"
+          },
+          {
+            "key": "README_for_Field_LV_absorptance.txt",
+            "size_mb": 0.0,
+            "url": "https://zenodo.org/api/records/5022524/files/README_for_Field_LV_absorptance.txt/content"
+          },
+          {
+            "key": "CE_absorptance.csv",
+            "size_mb": 0.0,
+            "url": "https://zenodo.org/api/records/5022524/files/CE_absorptance.csv/content"
+          },
+          {
+            "key": "CE_GasExchangeParameters.csv",
+            "size_mb": 0.01,
+            "url": "https://zenodo.org/api/records/5022524/files/CE_GasExchangeParameters.csv/content"
+          },
+          {
+            "key": "Field_ER_absorptance.csv",
+            "size_mb": 0.0,
+            "url": "https://zenodo.org/api/records/5022524/files/Field_ER_absorptance.csv/content"
+          },
+          {
+            "key": "Field_GasExchangeParameters.csv",
+            "size_mb": 0.03,
+            "url": "https://zenodo.org/api/records/5022524/files/Field_GasExchangeParameters.csv/content"
+          },
+          {
+            "key": "Field_LR_absorptance.csv",
+            "size_mb": 0.0,
+            "url": "https://zenodo.org/api/records/5022524/files/Field_LR_absorptance.csv/content"
+          },
+          {
+            "key": "Field_LV_absorptance.csv",
+            "size_mb": 0.0,
+            "url": "https://zenodo.org/api/records/5022524/files/Field_LV_absorptance.csv/content"
+          },
+          {
+            "key": "README_for_CE_absorptance.txt",
+            "size_mb": 0.0,
+            "url": "https://zenodo.org/api/records/5022524/files/README_for_CE_absorptance.txt/content"
+          },
+          {
+            "key": "README_for_CE_GasExchangeParameters.txt",
+            "size_mb": 0.0,
+            "url": "https://zenodo.org/api/records/5022524/files/README_for_CE_GasExchangeParameters.txt/content"
+          }
+        ]
+      }
+    ],
+    "strawberry leaf disease": [
+      {
+        "id": 22056372,
+        "doi": "10.5281/zenodo.22056372",
+        "title": "SmartBerry: Strawberry Field Image Dataset from Nigeria",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 543.39,
+        "num_files": 1,
+        "files": [
+          {
+            "key": "SmartBerry Dataset.zip",
+            "size_mb": 543.39,
+            "url": "https://zenodo.org/api/records/22056372/files/SmartBerry%20Dataset.zip/content"
+          }
+        ]
+      },
+      {
+        "id": 3897242,
+        "doi": "10.5281/zenodo.3897242",
+        "title": "High-resolution time series of leaf length and leaf thickness of strawberry and tomato measured in a growth chamber",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 1114.23,
+        "num_files": 6,
+        "files": [
+          {
+            "key": "raw-measurement-data.csv",
+            "size_mb": 584.01,
+            "url": "https://zenodo.org/api/records/3897242/files/raw-measurement-data.csv/content"
+          },
+          {
+            "key": "glogger.zip",
+            "size_mb": 0.02,
+            "url": "https://zenodo.org/api/records/3897242/files/glogger.zip/content"
+          },
+          {
+            "key": "processed-data.csv",
+            "size_mb": 530.2,
+            "url": "https://zenodo.org/api/records/3897242/files/processed-data.csv/content"
+          },
+          {
+            "key": "calibrate_data.py",
+            "size_mb": 0.0,
+            "url": "https://zenodo.org/api/records/3897242/files/calibrate_data.py/content"
+          },
+          {
+            "key": "requirements.txt",
+            "size_mb": 0.0,
+            "url": "https://zenodo.org/api/records/3897242/files/requirements.txt/content"
+          },
+          {
+            "key": "README.md",
+            "size_mb": 0.0,
+            "url": "https://zenodo.org/api/records/3897242/files/README.md/content"
+          }
+        ]
+      },
+      {
+        "id": 4937096,
+        "doi": "10.5061/dryad.5g39r",
+        "title": "Data from: Direct and pollinator-mediated effects of herbivory on strawberry and the potential for improved resistance",
+        "access_right": "open",
+        "license": "cc-zero",
+        "total_mb": 0.03,
+        "num_files": 1,
+        "files": [
+          {
+            "key": "Data.xlsx",
+            "size_mb": 0.03,
+            "url": "https://zenodo.org/api/records/4937096/files/Data.xlsx/content"
+          }
+        ]
+      },
+      {
+        "id": 10515134,
+        "doi": "10.5281/zenodo.10515134",
+        "title": "Supplementary Tables for Can leafhoppers help us trace the impact of climate change on agriculture?",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 0.12,
+        "num_files": 1,
+        "files": [
+          {
+            "key": "Supplementary Tables._R2.xlsx",
+            "size_mb": 0.12,
+            "url": "https://zenodo.org/api/records/10515134/files/Supplementary%20Tables._R2.xlsx/content"
+          }
+        ]
+      },
+      {
+        "id": 4982205,
+        "doi": "10.5061/dryad.69r593t",
+        "title": "Data from: Folivory has long-term effects on sexual but not on asexual reproduction in woodland strawberry",
+        "access_right": "open",
+        "license": "cc-zero",
+        "total_mb": 0.04,
+        "num_files": 1,
+        "files": [
+          {
+            "key": "Long-term effects of folivory on Fragaria vesca fitness.xlsx",
+            "size_mb": 0.04,
+            "url": "https://zenodo.org/api/records/4982205/files/Long-term%20effects%20of%20folivory%20on%20Fragaria%20vesca%20fitness.xlsx/content"
+          }
+        ]
+      },
+      {
+        "id": 3897289,
+        "doi": "10.5281/zenodo.3897289",
+        "title": "Close range hyperspectral camera dataset with high temporal resolution of strawberry with eco-physiological data of one leaf",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 801.14,
+        "num_files": 8,
+        "files": [
+          {
+            "key": "helpers.py",
+            "size_mb": 0.01,
+            "url": "https://zenodo.org/api/records/3897289/files/helpers.py/content"
+          },
+          {
+            "key": "exp-1-wood.csv",
+            "size_mb": 134.74,
+            "url": "https://zenodo.org/api/records/3897289/files/exp-1-wood.csv/content"
+          },
+          {
+            "key": "exp-2-cotton.csv",
+            "size_mb": 132.78,
+            "url": "https://zenodo.org/api/records/3897289/files/exp-2-cotton.csv/content"
+          },
+          {
+            "key": "exp-1-pvc.csv",
+            "size_mb": 135.28,
+            "url": "https://zenodo.org/api/records/3897289/files/exp-1-pvc.csv/content"
+          },
+          {
+            "key": "exp-1-plant.csv",
+            "size_mb": 136.12,
+            "url": "https://zenodo.org/api/records/3897289/files/exp-1-plant.csv/content"
+          },
+          {
+            "key": "example_analysis.ipynb",
+            "size_mb": 0.01,
+            "url": "https://zenodo.org/api/records/3897289/files/example_analysis.ipynb/content"
+          },
+          {
+            "key": "exp-2-plant.csv",
+            "size_mb": 131.87,
+            "url": "https://zenodo.org/api/records/3897289/files/exp-2-plant.csv/content"
+          },
+          {
+            "key": "exp-2-ytong.csv",
+            "size_mb": 130.32,
+            "url": "https://zenodo.org/api/records/3897289/files/exp-2-ytong.csv/content"
+          }
+        ]
+      },
+      {
+        "id": 7542934,
+        "doi": "10.5061/dryad.cvdncjt7k",
+        "title": "Data for: Combined effects of GBH residues and phosphate fertilizers on endophytic microbiota and plant performance of garden strawberry",
+        "access_right": "open",
+        "license": "cc-zero",
+        "total_mb": 0.5,
+        "num_files": 4,
+        "files": [
+          {
+            "key": "Fungal_OTU.xlsx",
+            "size_mb": 0.16,
+            "url": "https://zenodo.org/api/records/7542934/files/Fungal_OTU.xlsx/content"
+          },
+          {
+            "key": "README_DRYAD_cvdncjt7k.md",
+            "size_mb": 0.0,
+            "url": "https://zenodo.org/api/records/7542934/files/README_DRYAD_cvdncjt7k.md/content"
+          },
+          {
+            "key": "Bacterial_OTU.xlsx",
+            "size_mb": 0.32,
+            "url": "https://zenodo.org/api/records/7542934/files/Bacterial_OTU.xlsx/content"
+          },
+          {
+            "key": "raw_data_on_growth_and_runner_production.xlsx",
+            "size_mb": 0.02,
+            "url": "https://zenodo.org/api/records/7542934/files/raw_data_on_growth_and_runner_production.xlsx/content"
+          }
+        ]
+      },
+      {
+        "id": 17307846,
+        "doi": "10.5281/zenodo.17307846",
+        "title": "FieldVitis",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 192.46,
+        "num_files": 1,
+        "files": [
+          {
+            "key": "fieldvitis.zip",
+            "size_mb": 192.46,
+            "url": "https://zenodo.org/api/records/17307846/files/fieldvitis.zip/content"
+          }
+        ]
+      }
+    ],
+    "plant leaf disease dataset": [
+      {
+        "id": 14898047,
+        "doi": "10.5281/zenodo.14898047",
+        "title": "Perception For automatic annotation of plant leaf and disease.",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 390.54,
+        "num_files": 2,
+        "files": [
+          {
+            "key": "M_P_New_leaf-20241220T113444Z-001 (1).zip",
+            "size_mb": 193.59,
+            "url": "https://zenodo.org/api/records/14898047/files/M_P_New_leaf-20241220T113444Z-001%20(1).zip/content"
+          },
+          {
+            "key": "M_P_new-20241225T234343Z-001 (1).zip",
+            "size_mb": 196.95,
+            "url": "https://zenodo.org/api/records/14898047/files/M_P_new-20241225T234343Z-001%20(1).zip/content"
+          }
+        ]
+      },
+      {
+        "id": 18097801,
+        "doi": "10.5281/zenodo.18097801",
+        "title": "Synthetic Co-Infection Plant Leaf Dataset for Multi-Disease Classification",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 1399.2,
+        "num_files": 6,
+        "files": [
+          {
+            "key": "Apple.zip",
+            "size_mb": 111.68,
+            "url": "https://zenodo.org/api/records/18097801/files/Apple.zip/content"
+          },
+          {
+            "key": "Corn.zip",
+            "size_mb": 259.52,
+            "url": "https://zenodo.org/api/records/18097801/files/Corn.zip/content"
+          },
+          {
+            "key": "Grape.zip",
+            "size_mb": 257.11,
+            "url": "https://zenodo.org/api/records/18097801/files/Grape.zip/content"
+          },
+          {
+            "key": "Tomato1.zip",
+            "size_mb": 287.98,
+            "url": "https://zenodo.org/api/records/18097801/files/Tomato1.zip/content"
+          },
+          {
+            "key": "Potato.zip",
+            "size_mb": 245.71,
+            "url": "https://zenodo.org/api/records/18097801/files/Potato.zip/content"
+          },
+          {
+            "key": "Tomato2.zip",
+            "size_mb": 237.21,
+            "url": "https://zenodo.org/api/records/18097801/files/Tomato2.zip/content"
+          }
+        ]
+      },
+      {
+        "id": 5557313,
+        "doi": "10.5281/zenodo.5557313",
+        "title": "DiaMOS Plant Dataset: A Dataset for Diagnosis and Monitoring Plant Disease",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 12516.69,
+        "num_files": 2,
+        "files": [
+          {
+            "key": "Pear.zip",
+            "size_mb": 12514.5,
+            "url": "https://zenodo.org/api/records/5557313/files/Pear.zip/content"
+          },
+          {
+            "key": "Description_DIaMOS_Plant_dataset.pdf",
+            "size_mb": 2.19,
+            "url": "https://zenodo.org/api/records/5557313/files/Description_DIaMOS_Plant_dataset.pdf/content"
+          }
+        ]
+      },
+      {
+        "id": 23941775,
+        "doi": "10.5281/zenodo.23941775",
+        "title": "Annotated Plant Leaf and Disease Image Dataset for Deep Learning-Based Segmentation and Classification",
+        "access_right": "embargoed",
+        "license": "cc-by-sa-4.0",
+        "total_mb": 0.0,
+        "num_files": 0,
+        "files": []
+      },
+      {
+        "id": 1204914,
+        "doi": "10.5281/zenodo.1204914",
+        "title": "PlantVillage Disease Classification Challenge - Color Images",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 785.99,
+        "num_files": 1,
+        "files": [
+          {
+            "key": "plantvillage_deeplearning_paper_dataset.7z",
+            "size_mb": 785.99,
+            "url": "https://zenodo.org/api/records/1204914/files/plantvillage_deeplearning_paper_dataset.7z/content"
+          }
+        ]
+      },
+      {
+        "id": 14051480,
+        "doi": "10.5281/zenodo.14051480",
+        "title": "Web sourced dataset for plant disease detection",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 538.77,
+        "num_files": 1,
+        "files": [
+          {
+            "key": "Plant Leaf Disease Detection Using Deep Learning - A Multi-Dataset Approach (Web sourced Dataset).zip",
+            "size_mb": 538.77,
+            "url": "https://zenodo.org/api/records/14051480/files/Plant%20Leaf%20Disease%20Detection%20Using%20Deep%20Learning%20-%20A%20Multi-Dataset%20Approach%20(Web%20sourced%20Dataset).zip/content"
+          }
+        ]
+      },
+      {
+        "id": 15114160,
+        "doi": "10.5281/zenodo.15114160",
+        "title": "SegPPD-101",
+        "access_right": "open",
+        "license": "mit-license",
+        "total_mb": 235.77,
+        "num_files": 1,
+        "files": [
+          {
+            "key": "SegPPD-101.rar",
+            "size_mb": 235.77,
+            "url": "https://zenodo.org/api/records/15114160/files/SegPPD-101.rar/content"
+          }
+        ]
+      },
+      {
+        "id": 18214758,
+        "doi": "10.5281/zenodo.18214758",
+        "title": "Agri-Foundation-145k: A Unified Large-Scale Dataset for Agricultural Disease Detection",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 9927.36,
+        "num_files": 1,
+        "files": [
+          {
+            "key": "agri_foundation_v1.zip",
+            "size_mb": 9927.36,
+            "url": "https://zenodo.org/api/records/18214758/files/agri_foundation_v1.zip/content"
+          }
+        ]
+      }
+    ],
+    "agriculture crop disease text": [
+      {
+        "id": 7575495,
+        "doi": "10.5281/zenodo.7575495",
+        "title": "Supplementary data and material, Global strategy for the conservation and use of eggplants.",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 7.22,
+        "num_files": 5,
+        "files": [
+          {
+            "key": "Scarlett_eggplant_Sampstat300andUnknown.html",
+            "size_mb": 3.5,
+            "url": "https://zenodo.org/api/records/7575495/files/Scarlett_eggplant_Sampstat300andUnknown.html/content"
+          },
+          {
+            "key": "Read_me.docx",
+            "size_mb": 0.01,
+            "url": "https://zenodo.org/api/records/7575495/files/Read_me.docx/content"
+          },
+          {
+            "key": "S_melongena_Sampstat300andUnknown.html",
+            "size_mb": 3.51,
+            "url": "https://zenodo.org/api/records/7575495/files/S_melongena_Sampstat300andUnknown.html/content"
+          },
+          {
+            "key": "eggplant_genepool_acc_by_taxa_institute.csv",
+            "size_mb": 0.02,
+            "url": "https://zenodo.org/api/records/7575495/files/eggplant_genepool_acc_by_taxa_institute.csv/content"
+          },
+          {
+            "key": "Global_production_chart.jpg",
+            "size_mb": 0.17,
+            "url": "https://zenodo.org/api/records/7575495/files/Global_production_chart.jpg/content"
+          }
+        ]
+      },
+      {
+        "id": 8335323,
+        "doi": "10.5281/zenodo.8335323",
+        "title": "Supplementary material and data, Global strategy for the conservation and use of Vigna",
+        "access_right": "open",
+        "license": "cc-by-nc-sa-4.0",
+        "total_mb": 14.03,
+        "num_files": 5,
+        "files": [
+          {
+            "key": "bambara_groundut_landraces_and_unknown_biological_type_origin_map.html",
+            "size_mb": 3.5,
+            "url": "https://zenodo.org/api/records/8335323/files/bambara_groundut_landraces_and_unknown_biological_type_origin_map.html/content"
+          },
+          {
+            "key": "bambara_groundut_landraces_origin_map.html",
+            "size_mb": 3.5,
+            "url": "https://zenodo.org/api/records/8335323/files/bambara_groundut_landraces_origin_map.html/content"
+          },
+          {
+            "key": "Cowpea_landraces_and_unknown_biological_type_origin_map.html",
+            "size_mb": 3.5,
+            "url": "https://zenodo.org/api/records/8335323/files/Cowpea_landraces_and_unknown_biological_type_origin_map.html/content"
+          },
+          {
+            "key": "Cowpea_landraces_origin_map.html",
+            "size_mb": 3.5,
+            "url": "https://zenodo.org/api/records/8335323/files/Cowpea_landraces_origin_map.html/content"
+          },
+          {
+            "key": "Read_me.docx",
+            "size_mb": 0.01,
+            "url": "https://zenodo.org/api/records/8335323/files/Read_me.docx/content"
+          }
+        ]
+      },
+      {
+        "id": 7422506,
+        "doi": "10.5281/zenodo.7422506",
+        "title": "MIRCA2000",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 1012.27,
+        "num_files": 11,
+        "files": [
+          {
+            "key": "maximum_monthly_growing_area_grids.zip",
+            "size_mb": 169.44,
+            "url": "https://zenodo.org/api/records/7422506/files/maximum_monthly_growing_area_grids.zip/content"
+          },
+          {
+            "key": "monthly_growing_area_grids_additional.zip",
+            "size_mb": 284.07,
+            "url": "https://zenodo.org/api/records/7422506/files/monthly_growing_area_grids_additional.zip/content"
+          },
+          {
+            "key": "conversion_flt2asc.zip",
+            "size_mb": 0.02,
+            "url": "https://zenodo.org/api/records/7422506/files/conversion_flt2asc.zip/content"
+          },
+          {
+            "key": "monthly_growing_area_grids.zip",
+            "size_mb": 200.21,
+            "url": "https://zenodo.org/api/records/7422506/files/monthly_growing_area_grids.zip/content"
+          },
+          {
+            "key": "maximum_cropped_area_grid.zip",
+            "size_mb": 14.75,
+            "url": "https://zenodo.org/api/records/7422506/files/maximum_cropped_area_grid.zip/content"
+          },
+          {
+            "key": "cell_area_grid.zip",
+            "size_mb": 0.02,
+            "url": "https://zenodo.org/api/records/7422506/files/cell_area_grid.zip/content"
+          },
+          {
+            "key": "growing_periods_listed.zip",
+            "size_mb": 164.26,
+            "url": "https://zenodo.org/api/records/7422506/files/growing_periods_listed.zip/content"
+          },
+          {
+            "key": "figures.zip",
+            "size_mb": 1.22,
+            "url": "https://zenodo.org/api/records/7422506/files/figures.zip/content"
+          },
+          {
+            "key": "harvested_area_grids.zip",
+            "size_mb": 177.95,
+            "url": "https://zenodo.org/api/records/7422506/files/harvested_area_grids.zip/content"
+          },
+          {
+            "key": "condensed_cropping_calendars.zip",
+            "size_mb": 0.1,
+            "url": "https://zenodo.org/api/records/7422506/files/condensed_cropping_calendars.zip/content"
+          }
+        ]
+      },
+      {
+        "id": 7893938,
+        "doi": "10.5281/zenodo.7893938",
+        "title": "The YEESI Lab Dataset",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 18437.06,
+        "num_files": 16,
+        "files": [
+          {
+            "key": "bell_pepper_healthy.zip",
+            "size_mb": 1963.73,
+            "url": "https://zenodo.org/api/records/7893938/files/bell_pepper_healthy.zip/content"
+          },
+          {
+            "key": "bell_pepper_fusarium_wilt.zip",
+            "size_mb": 323.22,
+            "url": "https://zenodo.org/api/records/7893938/files/bell_pepper_fusarium_wilt.zip/content"
+          },
+          {
+            "key": "onions_healthy.zip",
+            "size_mb": 1834.29,
+            "url": "https://zenodo.org/api/records/7893938/files/onions_healthy.zip/content"
+          },
+          {
+            "key": "maize_streak_virus.zip",
+            "size_mb": 434.36,
+            "url": "https://zenodo.org/api/records/7893938/files/maize_streak_virus.zip/content"
+          },
+          {
+            "key": "cabbage_CP_deficiency.zip",
+            "size_mb": 228.84,
+            "url": "https://zenodo.org/api/records/7893938/files/cabbage_CP_deficiency.zip/content"
+          },
+          {
+            "key": "maize_leaf_aphid.zip",
+            "size_mb": 301.05,
+            "url": "https://zenodo.org/api/records/7893938/files/maize_leaf_aphid.zip/content"
+          },
+          {
+            "key": "chinese_botanicalLeafSpot.zip",
+            "size_mb": 791.13,
+            "url": "https://zenodo.org/api/records/7893938/files/chinese_botanicalLeafSpot.zip/content"
+          },
+          {
+            "key": "chinese_healthy.zip",
+            "size_mb": 1639.37,
+            "url": "https://zenodo.org/api/records/7893938/files/chinese_healthy.zip/content"
+          },
+          {
+            "key": "cabbage_healthy.zip",
+            "size_mb": 832.82,
+            "url": "https://zenodo.org/api/records/7893938/files/cabbage_healthy.zip/content"
+          },
+          {
+            "key": "onions_powderly.zip",
+            "size_mb": 863.77,
+            "url": "https://zenodo.org/api/records/7893938/files/onions_powderly.zip/content"
+          }
+        ]
+      },
+      {
+        "id": 22950741,
+        "doi": "10.5281/zenodo.22950741",
+        "title": "AI-DRIVEN FARMING: MACHINE VISION, PREDICTIVE AGRICULTURE, AUTONOMOUS FARMING, AND SMART HARVESTING",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 0.24,
+        "num_files": 1,
+        "files": [
+          {
+            "key": "939-944.pdf",
+            "size_mb": 0.24,
+            "url": "https://zenodo.org/api/records/22950741/files/939-944.pdf/content"
+          }
+        ]
+      },
+      {
+        "id": 14954715,
+        "doi": "10.5281/zenodo.14954715",
+        "title": "R-script and data: Sustainable food security assessment of crop production dynamics in Indonesia",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 252.36,
+        "num_files": 8,
+        "files": [
+          {
+            "key": "SocioEcological_SulawesiData.txt",
+            "size_mb": 9.12,
+            "url": "https://zenodo.org/api/records/14954715/files/SocioEcological_SulawesiData.txt/content"
+          },
+          {
+            "key": "SocioEcological_SumatraData.txt",
+            "size_mb": 22.71,
+            "url": "https://zenodo.org/api/records/14954715/files/SocioEcological_SumatraData.txt/content"
+          },
+          {
+            "key": "VillagePolygons_Sumatra.zip",
+            "size_mb": 96.59,
+            "url": "https://zenodo.org/api/records/14954715/files/VillagePolygons_Sumatra.zip/content"
+          },
+          {
+            "key": "R-script.txt",
+            "size_mb": 0.02,
+            "url": "https://zenodo.org/api/records/14954715/files/R-script.txt/content"
+          },
+          {
+            "key": "AgriCrop_Data.txt",
+            "size_mb": 0.22,
+            "url": "https://zenodo.org/api/records/14954715/files/AgriCrop_Data.txt/content"
+          },
+          {
+            "key": "VillagePolygons_Kalimantan.zip",
+            "size_mb": 39.17,
+            "url": "https://zenodo.org/api/records/14954715/files/VillagePolygons_Kalimantan.zip/content"
+          },
+          {
+            "key": "VillagePolygons_Sulawesi.zip",
+            "size_mb": 77.47,
+            "url": "https://zenodo.org/api/records/14954715/files/VillagePolygons_Sulawesi.zip/content"
+          },
+          {
+            "key": "SocioEcological_KalimantanData.txt",
+            "size_mb": 7.06,
+            "url": "https://zenodo.org/api/records/14954715/files/SocioEcological_KalimantanData.txt/content"
+          }
+        ]
+      },
+      {
+        "id": 15501444,
+        "doi": "10.5065/q6br-jr78",
+        "title": "CESM2 Atmospheric CO2 without agricultural management",
+        "access_right": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 2871.79,
+        "num_files": 3,
+        "files": [
+          {
+            "key": "b.e21.BHIST_BPRP.f09_g17.CMIP6-esm-hist.002_NoFert_Transient1970-2014.cam.h0.CO2.197001-201412.nc",
+            "size_mb": 1436.41,
+            "url": "https://zenodo.org/api/records/15501444/files/b.e21.BHIST_BPRP.f09_g17.CMIP6-esm-hist.002_NoFert_Transient1970-2014.cam.h0.CO2.197001-201412.nc/content"
+          },
+          {
+            "key": "b.e21.BHIST_BPRP.f09_g17.CMIP6-esm-hist.002_NoCropSpin_Transient1970-2014.cam.h0.CO2.197001-201412.nc",
+            "size_mb": 1435.35,
+            "url": "https://zenodo.org/api/records/15501444/files/b.e21.BHIST_BPRP.f09_g17.CMIP6-esm-hist.002_NoCropSpin_Transient1970-2014.cam.h0.CO2.197001-201412.nc/content"
+          },
+          {
+            "key": "283_dll.xml",
+            "size_mb": 0.02,
+            "url": "https://zenodo.org/api/records/15501444/files/283_dll.xml/content"
+          }
+        ]
+      },
+      {
+        "id": 16735751,
+        "doi": "10.5281/zenodo.16735751",
+        "title": "Life Cycle Assessment data for Environmental Impact Assessment in COMMECT living labs",
+        "access_right": "open",
+        "license": "cc-by-sa-4.0",
+        "total_mb": 1.71,
+        "num_files": 4,
+        "files": [
+          {
+            "key": "LL5_Serbia_EIA_data.xlsx",
+            "size_mb": 1.01,
+            "url": "https://zenodo.org/api/records/16735751/files/LL5_Serbia_EIA_data.xlsx/content"
+          },
+          {
+            "key": "LL3_Denmark_EIA_data.xlsm",
+            "size_mb": 0.1,
+            "url": "https://zenodo.org/api/records/16735751/files/LL3_Denmark_EIA_data.xlsm/content"
+          },
+          {
+            "key": "LL4_T\u00fcrkey_EIA_data.xlsx",
+            "size_mb": 0.28,
+            "url": "https://zenodo.org/api/records/16735751/files/LL4_T%C3%BCrkey_EIA_data.xlsx/content"
+          },
+          {
+            "key": "LL1_Luxembourg_EIA_data.xlsx",
+            "size_mb": 0.32,
+            "url": "https://zenodo.org/api/records/16735751/files/LL1_Luxembourg_EIA_data.xlsx/content"
+          }
+        ]
+      }
+    ]
+  },
+  "mendeley": {
+    "by_id": {
+      "groundnut_sasmal": {
+        "id": "x6x5jkk873",
+        "name": "A novel groundnut leaf dataset for detection and classification of groundnut leaf diseases",
+        "version": 2,
+        "license": null,
+        "num_files": 1720,
+        "files": [
+          {
+            "filename": "Alternaria Leaf Spot (1).jpg",
+            "size_mb": 0.27,
+            "download_url": "https://data.mendeley.com/public-files/datasets/x6x5jkk873/files/9d9114fb-c5a9-4a48-8477-e6ab487094d4/file_downloaded"
+          },
+          {
+            "filename": "Alternaria Leaf Spot (10).jpg",
+            "size_mb": 0.27,
+            "download_url": "https://data.mendeley.com/public-files/datasets/x6x5jkk873/files/a8ac0990-fc45-4227-a94c-1ea523e1ff18/file_downloaded"
+          },
+          {
+            "filename": "Alternaria Leaf Spot (100).jpg",
+            "size_mb": 0.28,
+            "download_url": "https://data.mendeley.com/public-files/datasets/x6x5jkk873/files/5d6d3a2b-7795-4e9c-8c77-6e13a8feb785/file_downloaded"
+          },
+          {
+            "filename": "Alternaria Leaf Spot (101).jpg",
+            "size_mb": 0.28,
+            "download_url": "https://data.mendeley.com/public-files/datasets/x6x5jkk873/files/0c45e1cd-6225-45b0-8d9e-e84204fd982e/file_downloaded"
+          },
+          {
+            "filename": "Alternaria Leaf Spot (102).jpg",
+            "size_mb": 0.28,
+            "download_url": "https://data.mendeley.com/public-files/datasets/x6x5jkk873/files/5dab6b8a-2152-4f94-b172-d4dc95f9e002/file_downloaded"
+          },
+          {
+            "filename": "Alternaria Leaf Spot (103).jpg",
+            "size_mb": 0.28,
+            "download_url": "https://data.mendeley.com/public-files/datasets/x6x5jkk873/files/669cd62d-38f9-4634-aa61-34ad0e30cea2/file_downloaded"
+          },
+          {
+            "filename": "Alternaria Leaf Spot (104).jpg",
+            "size_mb": 0.29,
+            "download_url": "https://data.mendeley.com/public-files/datasets/x6x5jkk873/files/426d8aa1-290c-4e79-aa32-5ea10e6ed591/file_downloaded"
+          },
+          {
+            "filename": "Alternaria Leaf Spot (105).jpg",
+            "size_mb": 0.28,
+            "download_url": "https://data.mendeley.com/public-files/datasets/x6x5jkk873/files/30843221-1773-47c4-ae25-4c534aaa6087/file_downloaded"
+          },
+          {
+            "filename": "Alternaria Leaf Spot (106).jpg",
+            "size_mb": 0.28,
+            "download_url": "https://data.mendeley.com/public-files/datasets/x6x5jkk873/files/4e858925-aef1-4857-8dd4-277f26f4ccf5/file_downloaded"
+          },
+          {
+            "filename": "Alternaria Leaf Spot (107).jpg",
+            "size_mb": 0.28,
+            "download_url": "https://data.mendeley.com/public-files/datasets/x6x5jkk873/files/578a8f18-c935-4ef5-ac46-40c0dc18ee43/file_downloaded"
+          },
+          {
+            "filename": "Alternaria Leaf Spot (108).jpg",
+            "size_mb": 0.27,
+            "download_url": "https://data.mendeley.com/public-files/datasets/x6x5jkk873/files/f89c91c7-d363-45e0-819a-6b1a9eda7a15/file_downloaded"
+          },
+          {
+            "filename": "Alternaria Leaf Spot (109).jpg",
+            "size_mb": 0.28,
+            "download_url": "https://data.mendeley.com/public-files/datasets/x6x5jkk873/files/f0d5a21a-cb69-4cd1-bc3b-a175bbffd2ea/file_downloaded"
+          },
+          {
+            "filename": "Alternaria Leaf Spot (11).jpg",
+            "size_mb": 0.28,
+            "download_url": "https://data.mendeley.com/public-files/datasets/x6x5jkk873/files/3c812a5a-f219-488f-9079-00f1e1cc6965/file_downloaded"
+          },
+          {
+            "filename": "Alternaria Leaf Spot (110).jpg",
+            "size_mb": 0.28,
+            "download_url": "https://data.mendeley.com/public-files/datasets/x6x5jkk873/files/d584a780-9467-4cf4-97ff-fc4761d7c546/file_downloaded"
+          },
+          {
+            "filename": "Alternaria Leaf Spot (111).jpg",
+            "size_mb": 0.29,
+            "download_url": "https://data.mendeley.com/public-files/datasets/x6x5jkk873/files/01a04ce3-ad15-4fa6-81c2-975020ec555c/file_downloaded"
+          }
+        ]
+      },
+      "groundnut_aishwarya": {
+        "id": "22p2vcbxfk",
+        "name": "Dataset of groundnut plant leaf images for classification and detection",
+        "version": 3,
+        "license": null,
+        "num_files": 3060,
+        "files": [
+          {
+            "filename": "100.JPG",
+            "size_mb": 0.51,
+            "download_url": "https://data.mendeley.com/public-files/datasets/22p2vcbxfk/files/7939fe33-b6e1-4212-88a3-5767f47b9a56/file_downloaded"
+          },
+          {
+            "filename": "101.JPG",
+            "size_mb": 0.49,
+            "download_url": "https://data.mendeley.com/public-files/datasets/22p2vcbxfk/files/72981f37-4316-46a9-bac3-7853b7c1d8de/file_downloaded"
+          },
+          {
+            "filename": "102.JPG",
+            "size_mb": 0.47,
+            "download_url": "https://data.mendeley.com/public-files/datasets/22p2vcbxfk/files/a782b916-cb9f-406f-9ac9-7845ab63cc0d/file_downloaded"
+          },
+          {
+            "filename": "21.JPG",
+            "size_mb": 0.23,
+            "download_url": "https://data.mendeley.com/public-files/datasets/22p2vcbxfk/files/e4578e4a-0837-446c-9549-6a216e0f9afa/file_downloaded"
+          },
+          {
+            "filename": "22.JPG",
+            "size_mb": 0.24,
+            "download_url": "https://data.mendeley.com/public-files/datasets/22p2vcbxfk/files/172ab836-3bba-4583-bf04-648f8b38695c/file_downloaded"
+          },
+          {
+            "filename": "23.JPG",
+            "size_mb": 0.23,
+            "download_url": "https://data.mendeley.com/public-files/datasets/22p2vcbxfk/files/082ed55b-38d4-44e3-9ce3-65d06d4beb66/file_downloaded"
+          },
+          {
+            "filename": "24.JPG",
+            "size_mb": 0.27,
+            "download_url": "https://data.mendeley.com/public-files/datasets/22p2vcbxfk/files/80dce265-2fcd-48ae-b531-16d00e4af13c/file_downloaded"
+          },
+          {
+            "filename": "25.JPG",
+            "size_mb": 0.27,
+            "download_url": "https://data.mendeley.com/public-files/datasets/22p2vcbxfk/files/9201d0bd-e481-4a0f-bfd6-b2ad0982148a/file_downloaded"
+          },
+          {
+            "filename": "26.JPG",
+            "size_mb": 0.28,
+            "download_url": "https://data.mendeley.com/public-files/datasets/22p2vcbxfk/files/7db9f985-6ea9-4a3f-ae50-955728517314/file_downloaded"
+          },
+          {
+            "filename": "27.JPG",
+            "size_mb": 0.28,
+            "download_url": "https://data.mendeley.com/public-files/datasets/22p2vcbxfk/files/dd91dc26-4dec-4a93-a4da-97f2d3697780/file_downloaded"
+          },
+          {
+            "filename": "28.JPG",
+            "size_mb": 0.29,
+            "download_url": "https://data.mendeley.com/public-files/datasets/22p2vcbxfk/files/d6acfffd-b464-4386-9a7f-0f35c702b338/file_downloaded"
+          },
+          {
+            "filename": "29.JPG",
+            "size_mb": 0.3,
+            "download_url": "https://data.mendeley.com/public-files/datasets/22p2vcbxfk/files/f1ed91cf-4d80-4b7b-ba3d-24f58b3f3ee3/file_downloaded"
+          },
+          {
+            "filename": "30.JPG",
+            "size_mb": 0.21,
+            "download_url": "https://data.mendeley.com/public-files/datasets/22p2vcbxfk/files/263d765b-6839-4d15-a89f-e33e80b6fc1c/file_downloaded"
+          },
+          {
+            "filename": "31.JPG",
+            "size_mb": 0.27,
+            "download_url": "https://data.mendeley.com/public-files/datasets/22p2vcbxfk/files/1cb1ddcb-4052-4d7a-8f2a-65819b4e7e0c/file_downloaded"
+          },
+          {
+            "filename": "32.JPG",
+            "size_mb": 0.28,
+            "download_url": "https://data.mendeley.com/public-files/datasets/22p2vcbxfk/files/ebc9c301-5a3d-4632-9d82-aaad9a5eed54/file_downloaded"
+          }
+        ]
+      },
+      "chilli_tf9dtfz9m6": {
+        "id": "tf9dtfz9m6",
+        "name": "chilli dataset",
+        "version": 2,
+        "license": null,
+        "num_files": 3,
+        "files": [
+          {
+            "filename": "cropped_resized.rar",
+            "size_mb": 108.28,
+            "download_url": "https://data.mendeley.com/public-files/datasets/tf9dtfz9m6/files/0a4c2dad-6523-4180-b2b9-e8174af4f42b/file_downloaded"
+          },
+          {
+            "filename": "cropped.rar",
+            "size_mb": 349.86,
+            "download_url": "https://data.mendeley.com/public-files/datasets/tf9dtfz9m6/files/71452a49-947d-4b1f-a898-d51c8e351a53/file_downloaded"
+          },
+          {
+            "filename": "resized_raw images.rar",
+            "size_mb": 60.68,
+            "download_url": "https://data.mendeley.com/public-files/datasets/tf9dtfz9m6/files/4253f2c0-82b7-4bd3-b84b-1f702755b31e/file_downloaded"
+          }
+        ]
+      }
+    },
+    "search": {
+      "rice leaf disease": {
+        "status": 404,
+        "detail": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /public-api/datasets</pre>\n</body>\n</html>\n"
+      },
+      "cotton leaf disease": {
+        "status": 404,
+        "detail": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /public-api/datasets</pre>\n</body>\n</html>\n"
+      },
+      "chilli leaf disease": {
+        "status": 404,
+        "detail": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /public-api/datasets</pre>\n</body>\n</html>\n"
+      },
+      "groundnut leaf": {
+        "status": 404,
+        "detail": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /public-api/datasets</pre>\n</body>\n</html>\n"
+      },
+      "tomato leaf disease": {
+        "status": 404,
+        "detail": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /public-api/datasets</pre>\n</body>\n</html>\n"
+      },
+      "potato leaf disease": {
+        "status": 404,
+        "detail": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /public-api/datasets</pre>\n</body>\n</html>\n"
+      },
+      "corn leaf disease": {
+        "status": 404,
+        "detail": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /public-api/datasets</pre>\n</body>\n</html>\n"
+      },
+      "soybean leaf disease": {
+        "status": 404,
+        "detail": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /public-api/datasets</pre>\n</body>\n</html>\n"
+      },
+      "citrus leaf disease": {
+        "status": 404,
+        "detail": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"utf-8\">\n<title>Error</title>\n</head>\n<body>\n<pre>Cannot GET /public-api/datasets</pre>\n</body>\n</html>\n"
+      }
+    }
+  },
+  "huggingface": {
+    "PlantVillage": [
+      {
+        "id": "mohanty/PlantVillage",
+        "downloads": 15905,
+        "likes": 25,
+        "license": [
+          "license:cc-by-sa-3.0"
+        ],
+        "gated": false,
+        "private": false,
+        "tags": [
+          "task_categories:image-classification",
+          "language:en",
+          "license:cc-by-sa-3.0",
+          "size_categories:100K<n<1M",
+          "format:text",
+          "modality:image",
+          "modality:text",
+          "library:datasets",
+          "library:mlcroissant",
+          "agriculture"
+        ]
+      },
+      {
+        "id": "leoho36/plant_village_dataset",
+        "downloads": 12134,
+        "likes": 1,
+        "license": [],
+        "gated": false,
+        "private": false,
+        "tags": [
+          "modality:image"
+        ]
+      },
+      {
+        "id": "Omarrs11/PlantVillage-Original",
+        "downloads": 3182,
+        "likes": 0,
+        "license": [
+          "license:cc-by-4.0"
+        ],
+        "gated": false,
+        "private": false,
+        "tags": [
+          "task_categories:image-classification",
+          "license:cc-by-4.0",
+          "size_categories:10K<n<100K",
+          "modality:image",
+          "arxiv:1511.08060",
+          "agricultural",
+          "plant-disease",
+          "plantvillage",
+          "computer-vision",
+          "yemen-agri-project"
+        ]
+      },
+      {
+        "id": "geraldmc/plantvillage-full",
+        "downloads": 1532,
+        "likes": 2,
+        "license": [
+          "license:cc0-1.0"
+        ],
+        "gated": false,
+        "private": false,
+        "tags": [
+          "task_categories:image-classification",
+          "language:en",
+          "license:cc0-1.0",
+          "size_categories:10K<n<100K",
+          "format:parquet",
+          "format:optimized-parquet",
+          "modality:image",
+          "modality:text",
+          "library:datasets",
+          "library:dask"
+        ]
+      },
+      {
+        "id": "DScomp380/plant_village",
+        "downloads": 1304,
+        "likes": 2,
+        "license": [
+          "license:cc0-1.0"
+        ],
+        "gated": false,
+        "private": false,
+        "tags": [
+          "license:cc0-1.0",
+          "size_categories:10K<n<100K",
+          "format:parquet",
+          "modality:image",
+          "library:datasets",
+          "library:dask",
+          "library:mlcroissant",
+          "library:polars"
+        ]
+      },
+      {
+        "id": "BrandonFors/Plant-Diseases-PlantVillage-Dataset",
+        "downloads": 982,
+        "likes": 2,
+        "license": [
+          "license:cc0-1.0"
+        ],
+        "gated": false,
+        "private": false,
+        "tags": [
+          "task_categories:image-classification",
+          "license:cc0-1.0",
+          "size_categories:10K<n<100K",
+          "format:parquet",
+          "modality:image",
+          "library:datasets",
+          "library:dask",
+          "library:mlcroissant",
+          "library:polars",
+          "PlantVillage"
+        ]
+      },
+      {
+        "id": "GVJahnavi/PlantVillage_dataset",
+        "downloads": 584,
+        "likes": 3,
+        "license": [],
+        "gated": false,
+        "private": false,
+        "tags": [
+          "task_categories:image-classification",
+          "task_categories:image-to-text",
+          "task_categories:image-to-image",
+          "size_categories:10K<n<100K",
+          "format:parquet",
+          "modality:image",
+          "library:datasets",
+          "library:dask",
+          "library:mlcroissant",
+          "library:polars"
+        ]
+      },
+      {
+        "id": "dpdl-benchmark/plant_village",
+        "downloads": 497,
+        "likes": 0,
+        "license": [],
+        "gated": false,
+        "private": false,
+        "tags": [
+          "size_categories:10K<n<100K",
+          "format:parquet",
+          "modality:image",
+          "modality:text",
+          "library:datasets",
+          "library:dask",
+          "library:mlcroissant",
+          "library:polars"
+        ]
+      },
+      {
+        "id": "LamTNguyen/PlantVillage",
+        "downloads": 392,
+        "likes": 0,
+        "license": [],
+        "gated": false,
+        "private": false,
+        "tags": [
+          "size_categories:10K<n<100K",
+          "format:imagefolder",
+          "modality:image",
+          "library:datasets",
+          "library:mlcroissant"
+        ]
+      },
+      {
+        "id": "gholamrosul/PlantVillage",
+        "downloads": 383,
+        "likes": 1,
+        "license": [
+          "license:cc-by-sa-3.0"
+        ],
+        "gated": false,
+        "private": false,
+        "tags": [
+          "task_categories:image-classification",
+          "language:en",
+          "license:cc-by-sa-3.0",
+          "agriculture",
+          "plant-disease",
+          "biology"
+        ]
+      },
+      {
+        "id": "GVJahnavi/Plant_village_subset",
+        "downloads": 352,
+        "likes": 1,
+        "license": [],
+        "gated": false,
+        "private": false,
+        "tags": [
+          "size_categories:10K<n<100K",
+          "format:parquet",
+          "modality:image",
+          "library:datasets",
+          "library:pandas",
+          "library:mlcroissant",
+          "library:polars"
+        ]
+      },
+      {
+        "id": "Rajakannan09/PlantVillage",
+        "downloads": 271,
+        "likes": 0,
+        "license": [
+          "license:cc-by-sa-3.0"
+        ],
+        "gated": false,
+        "private": false,
+        "tags": [
+          "task_categories:image-classification",
+          "language:en",
+          "license:cc-by-sa-3.0",
+          "size_categories:100K<n<1M",
+          "format:text",
+          "modality:image",
+          "modality:text",
+          "library:datasets",
+          "library:mlcroissant",
+          "agriculture"
+        ]
+      }
+    ],
+    "plant disease": [
+      {
+        "id": "EGOISTyrh/mvpdr-plant-disease",
+        "downloads": 14708,
+        "likes": 0,
+        "license": [],
+        "gated": false,
+        "private": false,
+        "tags": [
+          "size_categories:10K<n<100K",
+          "format:imagefolder",
+          "modality:image",
+          "library:datasets",
+          "library:mlcroissant",
+          "arxiv:2408.03120"
+        ]
+      },
+      {
+        "id": "buildxsomnath/plantDiseaseDataset",
+        "downloads": 3658,
+        "likes": 0,
+        "license": [
+          "license:mit"
+        ],
+        "gated": false,
+        "private": false,
+        "tags": [
+          "license:mit",
+          "size_categories:10K<n<100K",
+          "modality:image"
+        ]
+      },
+      {
+        "id": "LibreYOLO/cotton-plant-disease",
+        "downloads": 1800,
+        "likes": 0,
+        "license": [
+          "license:cc-by-4.0"
+        ],
+        "gated": false,
+        "private": false,
+        "tags": [
+          "task_categories:object-detection",
+          "license:cc-by-4.0",
+          "size_categories:1K<n<10K",
+          "arxiv:2211.13523",
+          "roboflow",
+          "roboflow-100",
+          "rf100",
+          "yolo",
+          "libreyolo",
+          "microscopic"
+        ]
+      },
+      {
+        "id": "BrandonFors/Plant-Diseases-PlantVillage-Dataset",
+        "downloads": 982,
+        "likes": 2,
+        "license": [
+          "license:cc0-1.0"
+        ],
+        "gated": false,
+        "private": false,
+        "tags": [
+          "task_categories:image-classification",
+          "license:cc0-1.0",
+          "size_categories:10K<n<100K",
+          "format:parquet",
+          "modality:image",
+          "library:datasets",
+          "library:dask",
+          "library:mlcroissant",
+          "library:polars",
+          "PlantVillage"
+        ]
+      },
+      {
+        "id": "MuzammilMax/PlantDisease_E2_Dataset",
+        "downloads": 819,
+        "likes": 0,
+        "license": [],
+        "gated": false,
+        "private": false,
+        "tags": [
+          "task_categories:image-classification",
+          "size_categories:10K<n<100K",
+          "format:imagefolder",
+          "modality:image",
+          "library:datasets",
+          "library:mlcroissant",
+          "plant-disease",
+          "plantvillage",
+          "plantdoc",
+          "cross-domain"
+        ]
+      },
+      {
+        "id": "Project-AgML/blackgram_plant_leaf_disease_classification",
+        "downloads": 347,
+        "likes": 0,
+        "license": [
+          "license:cc-by-4.0"
+        ],
+        "gated": false,
+        "private": false,
+        "tags": [
+          "task_categories:image-classification",
+          "license:cc-by-4.0",
+          "size_categories:1K<n<10K",
+          "format:parquet",
+          "format:optimized-parquet",
+          "modality:image",
+          "library:datasets",
+          "library:pandas",
+          "library:polars",
+          "library:mlcroissant"
+        ]
+      },
+      {
+        "id": "ayerr/plant-disease-classification",
+        "downloads": 344,
+        "likes": 1,
+        "license": [],
+        "gated": false,
+        "private": false,
+        "tags": [
+          "size_categories:n<1K",
+          "format:imagefolder",
+          "modality:image",
+          "library:datasets",
+          "library:mlcroissant"
+        ]
+      },
+      {
+        "id": "SWEETHA0711/plant-disease-dataset",
+        "downloads": 317,
+        "likes": 0,
+        "license": [],
+        "gated": false,
+        "private": false,
+        "tags": [
+          "size_categories:10K<n<100K",
+          "format:imagefolder",
+          "modality:image",
+          "library:datasets",
+          "library:mlcroissant"
+        ]
+      },
+      {
+        "id": "ROHAN767/plant-disease-recognition-dataset",
+        "downloads": 298,
+        "likes": 1,
+        "license": [
+          "license:mit"
+        ],
+        "gated": false,
+        "private": false,
+        "tags": [
+          "license:mit",
+          "size_categories:1K<n<10K",
+          "format:parquet",
+          "modality:image",
+          "library:datasets",
+          "library:dask",
+          "library:polars",
+          "library:mlcroissant"
+        ]
+      },
+      {
+        "id": "susnato/plant_disease_detection_processed",
+        "downloads": 273,
+        "likes": 9,
+        "license": [
+          "license:cc-by-4.0"
+        ],
+        "gated": false,
+        "private": false,
+        "tags": [
+          "task_categories:object-detection",
+          "license:cc-by-4.0",
+          "size_categories:1K<n<10K",
+          "format:parquet",
+          "modality:image",
+          "library:datasets",
+          "library:dask",
+          "library:polars",
+          "library:mlcroissant"
+        ]
+      },
+      {
+        "id": "virajwirle/Plant-disease-datasets",
+        "downloads": 261,
+        "likes": 1,
+        "license": [],
+        "gated": false,
+        "private": false,
+        "tags": [
+          "size_categories:1K<n<10K",
+          "format:imagefolder",
+          "modality:image",
+          "library:datasets",
+          "library:mlcroissant"
+        ]
+      },
+      {
+        "id": "Project-AgML/plant_leaf_disease_classification",
+        "downloads": 243,
+        "likes": 0,
+        "license": [
+          "license:cc-by-4.0"
+        ],
+        "gated": false,
+        "private": false,
+        "tags": [
+          "task_categories:image-classification",
+          "license:cc-by-4.0",
+          "size_categories:10K<n<100K",
+          "format:parquet",
+          "format:optimized-parquet",
+          "modality:image",
+          "library:datasets",
+          "library:dask",
+          "library:polars",
+          "library:mlcroissant"
+        ]
+      }
+    ],
+    "agriculture": [],
+    "crop disease": [],
+    "agronomy": [],
+    "cotton leaf": [
+      {
+        "id": "Project-AgML/cotton_leaf_disease_classification",
+        "downloads": 173,
+        "likes": 0,
+        "license": [
+          "license:cc-by-nc-4.0"
+        ],
+        "gated": false,
+        "private": false,
+        "tags": [
+          "task_categories:image-classification",
+          "license:cc-by-nc-4.0",
+          "size_categories:1K<n<10K",
+          "format:parquet",
+          "format:optimized-parquet",
+          "modality:image",
+          "library:datasets",
+          "library:dask",
+          "library:polars",
+          "library:mlcroissant"
+        ]
+      },
+      {
+        "id": "Project-AgML/cotton_leaf_disease_classification_bangladesh_2",
+        "downloads": 152,
+        "likes": 0,
+        "license": [
+          "license:cc-by-4.0"
+        ],
+        "gated": false,
+        "private": false,
+        "tags": [
+          "task_categories:image-classification",
+          "license:cc-by-4.0",
+          "size_categories:1K<n<10K",
+          "format:parquet",
+          "format:optimized-parquet",
+          "modality:image",
+          "library:datasets",
+          "library:dask",
+          "library:polars",
+          "library:mlcroissant"
+        ]
+      },
+      {
+        "id": "YaswanthReddy23/Cotton_leaf",
+        "downloads": 50,
+        "likes": 1,
+        "license": [],
+        "gated": false,
+        "private": false,
+        "tags": [
+          "size_categories:1K<n<10K",
+          "format:parquet",
+          "modality:image",
+          "library:datasets",
+          "library:pandas",
+          "library:mlcroissant",
+          "library:polars"
+        ]
+      }
+    ],
+    "rice leaf": [
+      {
+        "id": "Project-AgML/rice_leaf_disease_classification_india",
+        "downloads": 524,
+        "likes": 1,
+        "license": [
+          "license:cc-by-4.0"
+        ],
+        "gated": false,
+        "private": false,
+        "tags": [
+          "task_categories:image-classification",
+          "license:cc-by-4.0",
+          "size_categories:1K<n<10K",
+          "format:parquet",
+          "format:optimized-parquet",
+          "modality:image",
+          "library:datasets",
+          "library:pandas",
+          "library:polars",
+          "library:mlcroissant"
+        ]
+      },
+      {
+        "id": "Project-AgML/rice_leaf_disease_classification",
+        "downloads": 378,
+        "likes": 0,
+        "license": [],
+        "gated": false,
+        "private": false,
+        "tags": [
+          "task_categories:image-classification",
+          "size_categories:1K<n<10K",
+          "format:parquet",
+          "format:optimized-parquet",
+          "modality:image",
+          "library:datasets",
+          "library:dask",
+          "library:polars",
+          "library:mlcroissant"
+        ]
+      },
+      {
+        "id": "Project-AgML/Dhan-Shomadhan_rice_leaf_disease_classification",
+        "downloads": 218,
+        "likes": 0,
+        "license": [
+          "license:cc-by-4.0"
+        ],
+        "gated": false,
+        "private": false,
+        "tags": [
+          "task_categories:image-classification",
+          "license:cc-by-4.0",
+          "size_categories:1K<n<10K",
+          "format:parquet",
+          "modality:image",
+          "modality:text",
+          "library:datasets",
+          "library:dask",
+          "library:polars",
+          "library:mlcroissant"
+        ]
+      },
+      {
+        "id": "notnova/Rice_Leaf_Dataset",
+        "downloads": 205,
+        "likes": 1,
+        "license": [
+          "license:mit"
+        ],
+        "gated": false,
+        "private": false,
+        "tags": [
+          "license:mit",
+          "size_categories:1K<n<10K",
+          "format:imagefolder",
+          "modality:image",
+          "library:datasets",
+          "library:mlcroissant"
+        ]
+      },
+      {
+        "id": "Project-AgML/rice_leaf_disease_classification_bd",
+        "downloads": 159,
+        "likes": 1,
+        "license": [
+          "license:cc-by-4.0"
+        ],
+        "gated": false,
+        "private": false,
+        "tags": [
+          "task_categories:image-classification",
+          "license:cc-by-4.0",
+          "size_categories:n<1K",
+          "format:parquet",
+          "modality:image",
+          "library:datasets",
+          "library:pandas",
+          "library:polars",
+          "library:mlcroissant"
+        ]
+      },
+      {
+        "id": "LeafNet75/Rice-Disease-Classification-Dataset",
+        "downloads": 158,
+        "likes": 6,
+        "license": [
+          "license:apache-2.0"
+        ],
+        "gated": false,
+        "private": false,
+        "tags": [
+          "task_categories:image-classification",
+          "language:en",
+          "license:apache-2.0",
+          "size_categories:1K<n<10K",
+          "biology"
+        ]
+      },
+      {
+        "id": "Project-AgML/rice_leaf_disease_classification_2",
+        "downloads": 149,
+        "likes": 0,
+        "license": [
+          "license:cc-by-4.0"
+        ],
+        "gated": false,
+        "private": false,
+        "tags": [
+          "task_categories:image-classification",
+          "license:cc-by-4.0",
+          "size_categories:1K<n<10K",
+          "format:parquet",
+          "modality:image",
+          "modality:text",
+          "library:datasets",
+          "library:dask",
+          "library:polars",
+          "library:mlcroissant"
+        ]
+      },
+      {
+        "id": "sharmin3/Rice-Leaf-Disease",
+        "downloads": 136,
+        "likes": 2,
+        "license": [],
+        "gated": false,
+        "private": false,
+        "tags": [
+          "size_categories:1K<n<10K",
+          "format:imagefolder",
+          "modality:image",
+          "library:datasets",
+          "library:mlcroissant"
+        ]
+      },
+      {
+        "id": "Solshine/Rice_Diagnosis_Leaf_Images_FromKaggle",
+        "downloads": 129,
+        "likes": 0,
+        "license": [],
+        "gated": false,
+        "private": false,
+        "tags": [
+          "task_categories:image-classification",
+          "modality:image"
+        ]
+      },
+      {
+        "id": "Project-AgML/rice_leaf_bacterial_fungal",
+        "downloads": 121,
+        "likes": 0,
+        "license": [
+          "license:cc-by-4.0"
+        ],
+        "gated": false,
+        "private": false,
+        "tags": [
+          "task_categories:image-classification",
+          "license:cc-by-4.0",
+          "size_categories:1K<n<10K",
+          "format:parquet",
+          "modality:image",
+          "library:datasets",
+          "library:dask",
+          "library:polars",
+          "library:mlcroissant"
+        ]
+      },
+      {
+        "id": "Project-AgML/uci_rice_leaf_diseases_classification",
+        "downloads": 110,
+        "likes": 0,
+        "license": [
+          "license:cc-by-4.0"
+        ],
+        "gated": false,
+        "private": false,
+        "tags": [
+          "task_categories:image-classification",
+          "license:cc-by-4.0",
+          "size_categories:n<1K",
+          "format:parquet",
+          "format:optimized-parquet",
+          "modality:image",
+          "library:datasets",
+          "library:pandas",
+          "library:polars",
+          "library:mlcroissant"
+        ]
+      },
+      {
+        "id": "jason0303/rice_leaf_disease_classification_india",
+        "downloads": 80,
+        "likes": 0,
+        "license": [
+          "license:cc-by-4.0"
+        ],
+        "gated": false,
+        "private": false,
+        "tags": [
+          "task_categories:image-classification",
+          "license:cc-by-4.0",
+          "size_categories:1K<n<10K",
+          "format:parquet",
+          "format:optimized-parquet",
+          "modality:image",
+          "library:datasets",
+          "library:pandas",
+          "library:polars",
+          "library:mlcroissant"
+        ]
+      }
+    ]
+  }
+}

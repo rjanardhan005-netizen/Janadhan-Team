@@ -1,0 +1,506 @@
+{
+  "summary": {
+    "elapsed_s": 107.79,
+    "greedy_avg_distinct1": 0.0208,
+    "greedy_avg_trigram_rep": 0.9783,
+    "greedy_avg_agri_hits": 0.0,
+    "sample_avg_distinct1": 0.8527,
+    "sample_avg_trigram_rep": 0.002,
+    "sample_avg_agri_hits": 0.0,
+    "sample_avg_prompt_overlap": 0.0
+  },
+  "decoding_comparison": [
+    {
+      "prompt": "What is photosynthesis?",
+      "greedy": " the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+      "sample_T0.8": "ag the theinE four invert theoram thew theorfieldE theis theinep)) theor ther now inanaging thedelmetw theup as",
+      "beam_3": " the theis the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the"
+    },
+    {
+      "prompt": "What causes late blight in potatoes?",
+      "greedy": " the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+      "sample_T0.8": "ag the theinE four invert theoram thew theorfieldE theis theinep)) theor ther now inanaging thedelmetw theup as",
+      "beam_3": " the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the"
+    },
+    {
+      "prompt": "Explain nitrogen deficiency in plants.",
+      "greedy": " the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+      "sample_T0.8": "ag the theinE four inverthoram thew theorfieldE theis theinep)) theor ther the inanaging thedelmetw theup as",
+      "beam_3": " the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the"
+    }
+  ],
+  "prompts_20": [
+    {
+      "id": 1,
+      "prompt": "What is photosynthesis?",
+      "greedy_output": " the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+      "sample_output": "isagfieldisimentind3ch the theisean alsoits now theesre inis now the infieldagingise now) alsoup nowan nowrmetes nowal hisup atup justmanvertis the",
+      "greedy_stats": {
+        "word_count": 48,
+        "distinct_1": 0.0208,
+        "trigram_rep": 0.9783,
+        "agri_term_hits": 0,
+        "prompt_keyword_overlap": 0.0
+      },
+      "sample_stats": {
+        "word_count": 19,
+        "distinct_1": 0.7895,
+        "trigram_rep": 0.0,
+        "agri_term_hits": 0,
+        "prompt_keyword_overlap": 0.0
+      }
+    },
+    {
+      "id": 2,
+      "prompt": "Why do tomato leaves turn yellow?",
+      "greedy_output": " the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+      "sample_output": " thei surelfieldr theisamep the asvertin sureup nowar theesATT ther the thel can) the thew surecin now overin thein their the)venfieldor the theth",
+      "greedy_stats": {
+        "word_count": 48,
+        "distinct_1": 0.0208,
+        "trigram_rep": 0.9783,
+        "agri_term_hits": 0,
+        "prompt_keyword_overlap": 0.0
+      },
+      "sample_stats": {
+        "word_count": 23,
+        "distinct_1": 0.8261,
+        "trigram_rep": 0.0,
+        "agri_term_hits": 0,
+        "prompt_keyword_overlap": 0.0
+      }
+    },
+    {
+      "id": 3,
+      "prompt": "What causes late blight in potatoes?",
+      "greedy_output": " the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+      "sample_output": "is theis theEanth the the the\"h theis nowth in thees fourfieldise andesNag can inamli © thep inw asep canar surew theise nowvenm asl",
+      "greedy_stats": {
+        "word_count": 48,
+        "distinct_1": 0.0208,
+        "trigram_rep": 0.9783,
+        "agri_term_hits": 0,
+        "prompt_keyword_overlap": 0.0
+      },
+      "sample_stats": {
+        "word_count": 23,
+        "distinct_1": 0.8696,
+        "trigram_rep": 0.0,
+        "agri_term_hits": 0,
+        "prompt_keyword_overlap": 0.0
+      }
+    },
+    {
+      "id": 4,
+      "prompt": "How does humidity affect fungal diseases?",
+      "greedy_output": " the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+      "sample_output": "isiseag thees inth have themetth thethand theagar nowis © the andup as over inin and theaging at asin thewth nowise as the now the the)amth theseup",
+      "greedy_stats": {
+        "word_count": 48,
+        "distinct_1": 0.0208,
+        "trigram_rep": 0.9783,
+        "agri_term_hits": 0,
+        "prompt_keyword_overlap": 0.0
+      },
+      "sample_stats": {
+        "word_count": 26,
+        "distinct_1": 0.8462,
+        "trigram_rep": 0.0,
+        "agri_term_hits": 0,
+        "prompt_keyword_overlap": 0.0
+      }
+    },
+    {
+      "id": 5,
+      "prompt": "What is bacterial leaf spot?",
+      "greedy_output": " the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+      "sample_output": "\" the thecis the theATTveniseth and nowinNisandNar overitmNise fourp the in the thees just the as inEand andmetvenis the sureise havevert theise",
+      "greedy_stats": {
+        "word_count": 48,
+        "distinct_1": 0.0208,
+        "trigram_rep": 0.9783,
+        "agri_term_hits": 0,
+        "prompt_keyword_overlap": 0.0
+      },
+      "sample_stats": {
+        "word_count": 21,
+        "distinct_1": 0.7619,
+        "trigram_rep": 0.0,
+        "agri_term_hits": 0,
+        "prompt_keyword_overlap": 0.0
+      }
+    },
+    {
+      "id": 6,
+      "prompt": "What causes rice blast?",
+      "greedy_output": " the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+      "sample_output": " theis theth theanonNE theupand the theronan over2aging thearise his thew asel ther therand thevertl nowis theesagingm justmetNNammup",
+      "greedy_stats": {
+        "word_count": 48,
+        "distinct_1": 0.0208,
+        "trigram_rep": 0.9783,
+        "agri_term_hits": 0,
+        "prompt_keyword_overlap": 0.0
+      },
+      "sample_stats": {
+        "word_count": 17,
+        "distinct_1": 1.0,
+        "trigram_rep": 0.0,
+        "agri_term_hits": 0,
+        "prompt_keyword_overlap": 0.0
+      }
+    },
+    {
+      "id": 7,
+      "prompt": "Explain nitrogen deficiency in plants.",
+      "greedy_output": " the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+      "sample_output": "or199 theitcitisis overcepchw thech the thearvertfieldise can theisE andfieldg the thevertepages theise sureise now in now over the theanchamis",
+      "greedy_stats": {
+        "word_count": 48,
+        "distinct_1": 0.0208,
+        "trigram_rep": 0.9783,
+        "agri_term_hits": 0,
+        "prompt_keyword_overlap": 0.0
+      },
+      "sample_stats": {
+        "word_count": 19,
+        "distinct_1": 0.7895,
+        "trigram_rep": 0.0,
+        "agri_term_hits": 0,
+        "prompt_keyword_overlap": 0.0
+      }
+    },
+    {
+      "id": 8,
+      "prompt": "How does soil moisture affect plant health?",
+      "greedy_output": " the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+      "sample_output": "6escan the theven the the track the theit2 many6damamNrdth fourN the over the as the thech thees atc theven asin stronglymetal overm fourman",
+      "greedy_stats": {
+        "word_count": 48,
+        "distinct_1": 0.0208,
+        "trigram_rep": 0.9783,
+        "agri_term_hits": 0,
+        "prompt_keyword_overlap": 0.0
+      },
+      "sample_stats": {
+        "word_count": 23,
+        "distinct_1": 0.6957,
+        "trigram_rep": 0.0,
+        "agri_term_hits": 0,
+        "prompt_keyword_overlap": 0.0
+      }
+    },
+    {
+      "id": 9,
+      "prompt": "What causes powdery mildew?",
+      "greedy_output": " the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+      "sample_output": "es3vise thevertanc theisec) theismetth asvenise these overN theag the the now the asaging fourit fouris surel nowit nowal themd)in ©caging",
+      "greedy_stats": {
+        "word_count": 48,
+        "distinct_1": 0.0208,
+        "trigram_rep": 0.9783,
+        "agri_term_hits": 0,
+        "prompt_keyword_overlap": 0.0
+      },
+      "sample_stats": {
+        "word_count": 21,
+        "distinct_1": 0.9048,
+        "trigram_rep": 0.0,
+        "agri_term_hits": 0,
+        "prompt_keyword_overlap": 0.0
+      }
+    },
+    {
+      "id": 10,
+      "prompt": "How can farmers prevent plant diseases?",
+      "greedy_output": " the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+      "sample_output": "allise asg\" theor theagvertlfieldg theis inw justchl theup them theup exclusivelyor notits justepvertfield thelamw thealise the) canagingmetthc",
+      "greedy_stats": {
+        "word_count": 48,
+        "distinct_1": 0.0208,
+        "trigram_rep": 0.9783,
+        "agri_term_hits": 0,
+        "prompt_keyword_overlap": 0.0
+      },
+      "sample_stats": {
+        "word_count": 17,
+        "distinct_1": 0.9412,
+        "trigram_rep": 0.0,
+        "agri_term_hits": 0,
+        "prompt_keyword_overlap": 0.0
+      }
+    },
+    {
+      "id": 11,
+      "prompt": "What is the difference between fungal and bacterial infections?",
+      "greedy_output": " the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+      "sample_output": "t thevi asl theis fouroron as asEfieldarin sureis theel thehaging nowm now asan)aml the inE thesein asesEm just)r the)epise",
+      "greedy_stats": {
+        "word_count": 48,
+        "distinct_1": 0.0208,
+        "trigram_rep": 0.9783,
+        "agri_term_hits": 0,
+        "prompt_keyword_overlap": 0.0
+      },
+      "sample_stats": {
+        "word_count": 22,
+        "distinct_1": 0.9545,
+        "trigram_rep": 0.0,
+        "agri_term_hits": 0,
+        "prompt_keyword_overlap": 0.0
+      }
+    },
+    {
+      "id": 12,
+      "prompt": "Why do plants wilt?",
+      "greedy_output": " the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+      "sample_output": "ustvin the in the nowth theNiseN theor the overeldin strongly nowEfieldis canNit thein now inl thelam inaging surean the in overch) aselN over",
+      "greedy_stats": {
+        "word_count": 48,
+        "distinct_1": 0.0208,
+        "trigram_rep": 0.9783,
+        "agri_term_hits": 0,
+        "prompt_keyword_overlap": 0.0
+      },
+      "sample_stats": {
+        "word_count": 23,
+        "distinct_1": 0.8261,
+        "trigram_rep": 0.0,
+        "agri_term_hits": 0,
+        "prompt_keyword_overlap": 0.0
+      }
+    },
+    {
+      "id": 13,
+      "prompt": "What causes citrus greening?",
+      "greedy_output": " the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+      "sample_output": "isag trackCopamode theN now theanes theth canitc thevert them now theis aiseamthdiseNepagep thel now overthd theam and thec sureth",
+      "greedy_stats": {
+        "word_count": 48,
+        "distinct_1": 0.0208,
+        "trigram_rep": 0.9783,
+        "agri_term_hits": 0,
+        "prompt_keyword_overlap": 0.0
+      },
+      "sample_stats": {
+        "word_count": 19,
+        "distinct_1": 0.8947,
+        "trigram_rep": 0.0,
+        "agri_term_hits": 0,
+        "prompt_keyword_overlap": 0.0
+      }
+    },
+    {
+      "id": 14,
+      "prompt": "Explain disease severity in plants.",
+      "greedy_output": " the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+      "sample_output": "visallupc promote the in the theE theamchinATTis thel surer theis theg theup as thein overar overise now asis sureN in in)agaging theN the the",
+      "greedy_stats": {
+        "word_count": 48,
+        "distinct_1": 0.0208,
+        "trigram_rep": 0.9783,
+        "agri_term_hits": 0,
+        "prompt_keyword_overlap": 0.0
+      },
+      "sample_stats": {
+        "word_count": 25,
+        "distinct_1": 0.8,
+        "trigram_rep": 0.0,
+        "agri_term_hits": 0,
+        "prompt_keyword_overlap": 0.0
+      }
+    },
+    {
+      "id": 15,
+      "prompt": "How does temperature influence disease progression?",
+      "greedy_output": " the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+      "sample_output": "vC theNis theEEesfield thefield inam nowor and thed theep thehthaging theseNm theep the in as now in the the inaging the thel the asor in the the",
+      "greedy_stats": {
+        "word_count": 48,
+        "distinct_1": 0.0208,
+        "trigram_rep": 0.9783,
+        "agri_term_hits": 0,
+        "prompt_keyword_overlap": 0.0
+      },
+      "sample_stats": {
+        "word_count": 27,
+        "distinct_1": 0.6667,
+        "trigram_rep": 0.04,
+        "agri_term_hits": 0,
+        "prompt_keyword_overlap": 0.0
+      }
+    },
+    {
+      "id": 16,
+      "prompt": "What is root rot?",
+      "greedy_output": " the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+      "sample_output": " the thecc6an the the theag theNronagag thehthE the theup theanvertin and the asE canelise the the sure nowin asel thevert them theesfieldfield",
+      "greedy_stats": {
+        "word_count": 48,
+        "distinct_1": 0.0208,
+        "trigram_rep": 0.9783,
+        "agri_term_hits": 0,
+        "prompt_keyword_overlap": 0.0
+      },
+      "sample_stats": {
+        "word_count": 22,
+        "distinct_1": 0.7273,
+        "trigram_rep": 0.0,
+        "agri_term_hits": 0,
+        "prompt_keyword_overlap": 0.0
+      }
+    },
+    {
+      "id": 17,
+      "prompt": "Why is crop rotation important?",
+      "greedy_output": " the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+      "sample_output": "an theiscl theven the theis theits asE thewth fourg as) inal can thel these as nowupan four inits have the thein sureames fourvertw the theld",
+      "greedy_stats": {
+        "word_count": 48,
+        "distinct_1": 0.0208,
+        "trigram_rep": 0.9783,
+        "agri_term_hits": 0,
+        "prompt_keyword_overlap": 0.0
+      },
+      "sample_stats": {
+        "word_count": 25,
+        "distinct_1": 0.88,
+        "trigram_rep": 0.0,
+        "agri_term_hits": 0,
+        "prompt_keyword_overlap": 0.0
+      }
+    },
+    {
+      "id": 18,
+      "prompt": "How does rainfall affect agricultural diseases?",
+      "greedy_output": " the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+      "sample_output": "a justw\" ther thec)",
+      "greedy_stats": {
+        "word_count": 48,
+        "distinct_1": 0.0208,
+        "trigram_rep": 0.9783,
+        "agri_term_hits": 0,
+        "prompt_keyword_overlap": 0.0
+      },
+      "sample_stats": {
+        "word_count": 4,
+        "distinct_1": 1.0,
+        "trigram_rep": 0.0,
+        "agri_term_hits": 0,
+        "prompt_keyword_overlap": 0.0
+      }
+    },
+    {
+      "id": 19,
+      "prompt": "Explain integrated pest management.",
+      "greedy_output": " the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+      "sample_output": "ativelyU trackvtitTheimentch\"vU2anis theamg now inepesise nowesdNr asanesrigr fouram theaging theNisediseepr the ther the",
+      "greedy_stats": {
+        "word_count": 48,
+        "distinct_1": 0.0208,
+        "trigram_rep": 0.9783,
+        "agri_term_hits": 0,
+        "prompt_keyword_overlap": 0.0
+      },
+      "sample_stats": {
+        "word_count": 14,
+        "distinct_1": 0.9286,
+        "trigram_rep": 0.0,
+        "agri_term_hits": 0,
+        "prompt_keyword_overlap": 0.0
+      }
+    },
+    {
+      "id": 20,
+      "prompt": "What information is required to diagnose an unknown plant disease?",
+      "greedy_output": " the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+      "sample_output": "cronisronin thees strongly the nowisan now asal asven nowagl asfield thevertit thewc as thein nowli thearN init nowm the asthENchar four",
+      "greedy_stats": {
+        "word_count": 48,
+        "distinct_1": 0.0208,
+        "trigram_rep": 0.9783,
+        "agri_term_hits": 0,
+        "prompt_keyword_overlap": 0.0
+      },
+      "sample_stats": {
+        "word_count": 21,
+        "distinct_1": 0.9524,
+        "trigram_rep": 0.0,
+        "agri_term_hits": 0,
+        "prompt_keyword_overlap": 0.0
+      }
+    }
+  ],
+  "pretraining_continuations": [
+    {
+      "val_idx": 0,
+      "prefix": "Mr. Potato Head is a toy produced by Hasbro since 1952. It consists of a plastic model of a potato \"head\" to which a variety of plastic parts can attach; typically ears, eyes, shoes, hat, nose, mustache, pipe (1952–1987), pants, glasses, and mouth. Mr. Potato",
+      "gold_continuation": "Head was invented and manufactured by toymaker George Lerner in 1949, but was first distributed by Hasbro in 1952. It was the first toy advertised on television and has remained in production since. In its original form, Mr. Potato Head was offered as separate plastic",
+      "greedy_continuation": " the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+      "sample_continuation": "v aise nowincl alsoNN inupth andarN overEon alsovertthaging thelseevertwor thefield alsowth thethanis hisd in) four and the overep over",
+      "sample_stats": {
+        "word_count": 19,
+        "distinct_1": 1.0,
+        "trigram_rep": 0.0,
+        "agri_term_hits": 0,
+        "prompt_keyword_overlap": 0.0
+      }
+    },
+    {
+      "val_idx": 1,
+      "prefix": "Creation In the early 1940s, Brooklyn-born toymaker George Lerner came up with the idea of inserting small, pronged body and face parts into fruits and vegetables to create a \"funny face man\"; however, the exact origin and inspiration for this idea are unknown. One theory",
+      "gold_continuation": "is that, as a child, Lerner often took potatoes from his mother's garden and, using various other fruits and vegetables as facial features, made dolls for his younger sisters. In a slight variation of this story, the items he attached to the potatoes were smaller",
+      "greedy_continuation": " the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+      "sample_continuation": " the the manyagisth theep over the\"ven the thec thechrreamiseisefield the theit overEthNes nowcE andarmetchfieldaman noww theorgw the",
+      "sample_stats": {
+        "word_count": 18,
+        "distinct_1": 0.7222,
+        "trigram_rep": 0.0,
+        "agri_term_hits": 0,
+        "prompt_keyword_overlap": 0.0
+      }
+    },
+    {
+      "val_idx": 2,
+      "prefix": "In 1951, Lerner completed a prototype for Funny Face Man. Finding a buyer was initially a challenge because companies thought consumers would be hesitant to waste food so soon after the rationing that was widespread during World War II. However, Post Cereals purchased the rights",
+      "gold_continuation": "to Funny Face Man that same year, with plans to include the kits in breakfast cereal boxes. Just a few months later, the toy company Hassenfeld Brothers (now known as Hasbro) and Lerner bought back the rights to Funny Face Man kits from Post. In",
+      "greedy_continuation": " the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+      "sample_continuation": "th trackv the the theth theron the theust as thegron the the theaging © theEth sure nowepup nowg thees often the thel thedinfieldmetor fourin canit fourfield",
+      "sample_stats": {
+        "word_count": 25,
+        "distinct_1": 0.8,
+        "trigram_rep": 0.0,
+        "agri_term_hits": 0,
+        "prompt_keyword_overlap": 0.0
+      }
+    },
+    {
+      "val_idx": 3,
+      "prefix": "In the 1960s, Hasbro also introduced the Tooty Frooty Friends kit, which came with over 60 pieces for building four additional characters: Katie the Carrot, Kooky the Cucumber, Oscar the Orange, and Pete the Pepper. Although the toys were originally produced as separate plastic parts",
+      "gold_continuation": "to be attached to a real potato or other vegetable, in 1964, Hasbro began to include a separate plastic head and body in each box and made the attachments less sharp, leaving them unable to puncture vegetables easily. These changes were due, in part, to",
+      "greedy_continuation": " the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+      "sample_continuation": "is3isindes fouropfieldonind theEthEandaging can in inges justin the) now) asin sure fourm andanamar thefieldesATT thein now asitsNwth",
+      "sample_stats": {
+        "word_count": 17,
+        "distinct_1": 0.9412,
+        "trigram_rep": 0.0,
+        "agri_term_hits": 0,
+        "prompt_keyword_overlap": 0.0
+      }
+    },
+    {
+      "val_idx": 4,
+      "prefix": "In the 1990s, the League of Women Voters used Mr. and Mrs. Potato Head to promote a \"Get Out the Vote\" campaign. Additionally, Mr. Potato Head received an award from the President's Council on Physical Fitness and Sports, presented by Arnold Schwarzenegger, who was chairman",
+      "gold_continuation": "of the organization at that time. In 1995, Mr. Potato Head was featured in a leading role in the Disney/Pixar animated feature Toy Story, with the voice provided by comedian Don Rickles. Mr. Potato Head later returned in Toy Story's four sequels — Toy Story",
+      "greedy_continuation": " the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+      "sample_continuation": "andpress3 a the theep the four the theiseE thew asep theal surevenitsfield nowfieldthrear theits nowagarthEE theiseATT ©rel theepvert thear over",
+      "sample_stats": {
+        "word_count": 20,
+        "distinct_1": 0.9,
+        "trigram_rep": 0.0,
+        "agri_term_hits": 0,
+        "prompt_keyword_overlap": 0.0
+      }
+    }
+  ]
+}

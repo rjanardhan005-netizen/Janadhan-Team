@@ -1,12 +1,6 @@
-# Model API contracts, version 1.0
+# PhytoSim AI — Model API Contracts (`schema_version: "1.0"`)
 
-The machine-readable input and output schemas for all four components are served at /api/schemas. The request envelope contains schema_version, component and inputs. Every response carries component, model_id, model_version, available, status, duration_ms, optional outputs and confidence, error_code and provenance. A disabled response returns null outputs and confidence with ADAPTER_NOT_INSTALLED.
-
-| Component | Input | Output on success |
-|---|---|---|
-| CVDDM | Opaque image_id belonging to a scan | Disease label and severity when supported |
-| MCCE | image_id, measurements and an equally keyed boolean observed_mask | Hypotheses with applicability established by the future adapter |
-| AKM | Ordered role/content messages | Text and citation identifiers |
-| DPSM | Numeric initial_state, event list, duration | Trajectory and interval pairs |
-
-The model center stores a provider choice, device, local path, model ID, version and optional loopback endpoint per account. No credentials belong in these fields. A health probe requires schema_version 1.0, the requested component and available=true. A successful health handshake is independent of an installed inference adapter.
+- **`GET /api/health`:** Reports real per-engine availability (`cvddm`, `mcce`, `dpsm`, `treatment`, `env`, `akm`), `inference: "enabled"|"disabled"`, `llm: "enabled"|"disabled"`, and `akm_available`.
+- **`POST /api/pipeline/diagnose`:** Unified non-LLM vision + MCCE + treatment + DPSM pipeline (`multipart/form-data` or JSON `scan_id`). Always sets `llm_used=false`.
+- **`POST /api/gateway`:** Component gateway (`CVDDM`, `MCCE`, `DPSM`, `AKM`). `AKM` returns `status="complete"` with `outputs.{text, citations, llm_used, profile, evidence_packet}` when enabled, or `status="unavailable"` when `PHYTOSIM_DISABLE_LLM=1` / CPU-only `.venv`.
+- **`POST /api/chat/{id}` & `POST /api/chat/{id}/stream`:** Hybrid KG + Evidence Packet + local SLM (`Qwen3.5-2B-Q4_K_M.gguf`) with automatic deterministic KG fallback and SSE token streaming.

@@ -1,0 +1,37 @@
+{
+  "device": "cuda",
+  "cvddm": [
+    {
+      "batch_size": 8,
+      "images_per_sec": 39.76,
+      "cuda_peak_allocated_mib": 1177.7,
+      "cuda_peak_reserved_mib": 1240.0
+    },
+    {
+      "batch_size": 16,
+      "images_per_sec": 52.98,
+      "cuda_peak_allocated_mib": 1910.2,
+      "cuda_peak_reserved_mib": 2040.0
+    }
+  ],
+  "akm_safe_concurrent": [
+    {
+      "variant": "6_enc_6_dec_768_rope",
+      "params": 111823872,
+      "batch_size": 2,
+      "seq_len": 256,
+      "tokens_per_sec": 1605.4,
+      "cuda_peak_allocated_mib": 2426.9,
+      "cuda_peak_reserved_mib": 2684.0
+    },
+    {
+      "variant": "12_dec_only_768_rope",
+      "params": 97638912,
+      "batch_size": 2,
+      "seq_len": 256,
+      "tokens_per_sec": 2108.7,
+      "cuda_peak_allocated_mib": 2153.4,
+      "cuda_peak_reserved_mib": 2412.0
+    }
+  ]
+}

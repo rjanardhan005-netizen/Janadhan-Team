@@ -1,0 +1,897 @@
+{
+  "mendeley": [
+    {
+      "id": "fhbvmpcyy2",
+      "doi": "10.17632/fhbvmpcyy2.4",
+      "name": "MultiFruit-6D: Comprehensive Real-Field Foliar and Fruit Pathology Dataset for Multi-Crop Agricultural Diagnostics",
+      "license": "CC BY 4.0",
+      "size_mb": 398.18,
+      "files": [
+        {
+          "filename": "6  indian Fruit crops Fruit and Leaf Disease Dataset (version 1).zip",
+          "size_mb": 201.09
+        },
+        {
+          "filename": "6  indian Fruit crops Fruit and Leaf Disease Dataset.zip",
+          "size_mb": 197.09
+        }
+      ],
+      "desc": "Contributors: Dr. Neeta Nain\nResearch Scholars: Anand Kumar Jain\nInstitute: Malaviya National Institute of Technology Jaipur\nAnadi Jain\nInstitute: Government women engineering College Ajmer ( Bikaner Technical University, Bikaner)\nDomain Expert: Kota Agriculture University, Kota and Rajsthan Government Agriculture Department\nCrops: Apple, Banana, Citrus, Guava, Mango, Papaya\nApple: Healthy Fruit, Disease Fruit, Healthy Leaf, Black Rot\nBanana: Healthy Fruit, Disease Fruit, Healthy Leaf, cordana\nCitrus: Healthy Fruit, Disease Fruit, Healthy Leaf, Cancker Leaf\nGuava: Healthy Fruit, Disease Fruit, Healthy Leaf, Red Rust\nMango: Healthy Fruit, Disease Fruit, Healthy Leaf, Bacterial Canker\nPapaya D"
+    },
+    {
+      "id": "hmkd6nbngr",
+      "doi": "10.17632/hmkd6nbngr.1",
+      "name": "Corn Leaf Disease Classification Dataset",
+      "license": "CC BY 4.0",
+      "size_mb": 1697.75,
+      "files": [
+        {
+          "filename": "Corn Leaf Disease.zip",
+          "size_mb": 1697.75
+        }
+      ],
+      "desc": "This dataset contains approximately 17,000 labeled images of corn (maize) leaves, collected for research purposes in plant disease detection and classification. The dataset is organized into five distinct classes: Common Rust, Corn Leaf Blight, Gray Leaf Spot, Healthy, and Insect Damage.\n\nEach image represents real-world field conditions, capturing variations in lighting, background, and disease severity. This diversity makes the dataset suitable for training and evaluating machine learning and deep learning models for agricultural disease diagnosis.\n\nThe dataset is well-structured and can be used for image classification tasks, particularly in computer vision applications related to precisi"
+    },
+    {
+      "id": "m4m6j2tjfj",
+      "doi": "10.17632/m4m6j2tjfj.5",
+      "name": "TriCrop-Field: Real-World Field Image Dataset of Fruit and Leaf Diseases in Tomato, Chilli, and Papaya.",
+      "license": "CC BY 4.0",
+      "size_mb": 2015.91,
+      "files": [
+        {
+          "filename": "TCP (Fruit and Leaf Crops-Disease) Dataset.zip",
+          "size_mb": 199.4
+        },
+        {
+          "filename": "Three Fruit and leaf crops disease dataset.zip",
+          "size_mb": 1816.52
+        }
+      ],
+      "desc": "Contributors: Dr. Neeta Nain\nResearch Scholars: Anand Kumar Jain\nInstitute: Malaviya National Institute of Technology Jaipur\nAnadi Jain\nInstitute: Government women engineering College Ajmer ( Bikaner Technical University, Bikaner)\nDomain Expert: Kota Agriculture University, Kota and Rajsthan Government Agriculture Department\nPublished: December 2025\nVersion: 1.0\nCrops: Chilli, Papaya & Tomato\nChilli Diseases: Leaf Curl, Cercospora, Bacterial Spot, White Spot, Nutrition Deficiency.\nHealthy., Healthy Chilli Fruit, Disease Chilli Fruit\nPapaya Disease: Anthracnose, Bacterial Spot, Curl, Ring Spot.\nHealthy. Healthy Papaya Fruit, Disease Papaya Fruit.\nTomato Disease: Healthy Tomato Fruit, Disease "
+    },
+    {
+      "id": "szsms728jf",
+      "doi": "10.17632/szsms728jf.4",
+      "name": "A Field-Based Dataset of Healthy and Damaged Citrus Leaves",
+      "license": "CC BY 4.0",
+      "size_mb": 495.82,
+      "files": [
+        {
+          "filename": "img_001.jpg",
+          "size_mb": 0.14
+        },
+        {
+          "filename": "img_001.jpg",
+          "size_mb": 0.08
+        },
+        {
+          "filename": "img_001.jpg",
+          "size_mb": 0.1
+        },
+        {
+          "filename": "img_002.jpg",
+          "size_mb": 0.1
+        },
+        {
+          "filename": "img_002.jpg",
+          "size_mb": 1.5
+        },
+        {
+          "filename": "img_002.jpg",
+          "size_mb": 0.07
+        },
+        {
+          "filename": "img_002.jpg",
+          "size_mb": 0.1
+        },
+        {
+          "filename": "img_003.jpg",
+          "size_mb": 0.08
+        },
+        {
+          "filename": "img_003.jpg",
+          "size_mb": 0.1
+        },
+        {
+          "filename": "img_003.jpg",
+          "size_mb": 0.2
+        }
+      ],
+      "desc": "Citrus is one of the most economically important fruit crops and an important source of nutrients, particularly vitamin C. However, various diseases, pests, and other health-related conditions can adversely affect citrus production, fruit quality, and orchard productivity. Computer vision and deep-learning techniques offer promising approaches for the image-based analysis and classification of plant health conditions, supporting research into automated agricultural monitoring.\n\nThis dataset provides a collection of citrus leaf images acquired from a citrus orchard in Fez, Morocco. It was developed to support research in agricultural computer vision, image processing, and deep-learning-based "
+    },
+    {
+      "id": "z6jp232g5j",
+      "doi": "10.17632/z6jp232g5j.1",
+      "name": "Multi-Crop Leaf Disease Dataset: Corn, Potato, Rice, Tomato, and Cashew",
+      "license": "CC BY 4.0",
+      "size_mb": 661.74,
+      "files": [
+        {
+          "filename": "Crops leafs.zip",
+          "size_mb": 661.74
+        }
+      ],
+      "desc": "This dataset contains images of multiple types of crop leafs with both healthy and diseased samples. The dataset is designed for plant disease detection, classification, and deep learning applications in agriculture.\n\nCrops Covered: Corn, Potato, Rice, Tomato, Cashew\nCategories: Healthy and diseased leafs\nData Format: JPG images, organized by crop and disease type\nTotal Images: 6895\nImage Resolution: 400\u200a\u00d7\u200a400"
+    }
+  ],
+  "zenodo": [
+    {
+      "query": "plant disease severity annotation",
+      "id": 5557313,
+      "doi": "10.5281/zenodo.5557313",
+      "title": "DiaMOS Plant Dataset: A Dataset for Diagnosis and Monitoring Plant Disease",
+      "license": "cc-by-4.0",
+      "total_mb": 13124.7,
+      "files": [
+        "Pear.zip",
+        "Description_DIaMOS_Plant_dataset.pdf"
+      ],
+      "desc": "<p>DiaMOS Plant, is a dataset for&nbsp;diagnosis and monitoring plant disease, collected in the field, consisting of 3505 images, depicting 4 leaf diseases with 4 level of severity and 4 fruit stages.</p>\n\n<p>&nbsp;</p>\n\n<p>Cite as:</p>\n\n<p>Fenu, G.; Malloci, F.M. DiaMOS Plant: A Dataset for Diagnos"
+    },
+    {
+      "query": "plant disease severity annotation",
+      "id": 18659728,
+      "doi": "10.5281/zenodo.18659728",
+      "title": "PlantVillage Apple Synthetic Segmentation Dataset",
+      "license": "cc-by-4.0",
+      "total_mb": 299.62,
+      "files": [
+        "Synthetic_Dataset.zip",
+        "Restricted_Plant_Village_Dataset.zip"
+      ],
+      "desc": "<p># Restricted PlantVillage Subset with Segmentation Masks</p>\n<p>This dataset is a **manually restricted subset of the [PlantVillage dataset](https://data.mendeley.com/datasets/tywbtsjrjv/1)** (Hughes &amp; Salath&eacute;, 2015).</p>\n<p>A balanced subset of apple leaf images was selected across th"
+    },
+    {
+      "query": "plant disease severity annotation",
+      "id": 13950185,
+      "doi": "10.5281/zenodo.13950185",
+      "title": "The conflict between hosts and non-hosts changes the severity of diseases in degraded grassland plant communities",
+      "license": "cc-by-4.0",
+      "total_mb": 0.01,
+      "files": [
+        "disease.csv"
+      ],
+      "desc": "<p>load: disease severity of plant community</p>\n<p>richnes:&nbsp;species richness</p>\n<p>Nonhost: Non-hosts richness</p>\n<p>coverage: relative coverage</p>\n<p>RHost: relative hosts richness</p>\n<p>PD: Faith's phylogenetic distance</p>\n<p>beta: beta diversity of plant community</p>\n<p>SLA: CWM SLA</"
+    },
+    {
+      "query": "plant disease severity annotation",
+      "id": 4937214,
+      "doi": "10.5061/dryad.7b410",
+      "title": "Data from: Local demographic and epidemiological patterns in the Linum marginale \u2013 Melampsora lini association \u2013 a multi-year study",
+      "license": "cc-zero",
+      "total_mb": 0.09,
+      "files": [
+        "Susi et al 2017.xlsx"
+      ],
+      "desc": "1.Many theoretical and empirical studies operate from an assumption that pathogens have a significant influence on the fecundity and lifespan of their host species. However, there is surprisingly little data investigating the long-term fitness impacts and genetic consequences that arise from pathoge"
+    },
+    {
+      "query": "plant disease severity annotation",
+      "id": 4970477,
+      "doi": "10.5061/dryad.5mh88",
+      "title": "Data from: Reduction of leaf area and symptom severity as proxies of disease-induced plant mortality:  the example of the Cauliflower mosaic virus infecting two Brassicaceae hosts",
+      "license": "cc-zero",
+      "total_mb": 0.32,
+      "files": [
+        "README_for_Doumayrou et al_Brassica_rapa_data.doc",
+        "README_for_Doumayrou et al_Arabidopsis_thaliana_data.doc",
+        "Doumayrou et al_Brassica_rapa_data.xls",
+        "Doumayrou et al_Arabidopsis_thaliana_data.xls"
+      ],
+      "desc": "Disease induced effects on host survival are important to understand the evolution of parasitic virulence and host resistance/tolerance. Unfortunately, experiments evaluating such effects are in most cases logistically demanding justifying the measurement of survival proxies. For plant hosts commonl"
+    },
+    {
+      "query": "plant disease severity annotation",
+      "id": 4987839,
+      "doi": "10.5061/dryad.9p8cz8wbs",
+      "title": "Phylogenetic relatedness among Cladosporium leaf endophytes predicts their ability to reduce the severity of a poplar leaf rust disease",
+      "license": "cc-zero",
+      "total_mb": 0.46,
+      "files": [
+        "Experiment2_data_for_analyses.txt",
+        "README",
+        "Multigene_tree.tre",
+        "Multigene_alignment.fasta",
+        "Gene_partitions",
+        "Experiment1_negative_control_data.txt"
+      ],
+      "desc": "<p>More closely related organisms are expected to function more similarly than distantly related organisms due to shared ancestry and functional trait heritability. However, there have been few tests of this hypothesis for fungal leaf endophytes, which can modify host plant disease severity by a var"
+    },
+    {
+      "query": "tomato leaf severity score",
+      "id": 8311631,
+      "doi": "10.5281/zenodo.8311631",
+      "title": "tomato-leaf-diseases-detection",
+      "license": "cc-by-4.0",
+      "total_mb": 192.14,
+      "files": [
+        "tomato-leaf-diseases-detection.zip"
+      ],
+      "desc": "<p>This dataset is collected from&nbsp;https://www.kaggle.com/datasets/kaustubhb999/tomatoleaf . we are saving this dataset for future use purpose. All copyright goes to this kaggel website link.&nbsp; There are tomato leaf diseases in this dataset. There are almost 9 classes of tomato leaf diseases"
+    },
+    {
+      "query": "tomato leaf severity score",
+      "id": 4069130,
+      "doi": "10.5061/dryad.46h5nc0",
+      "title": "Data from: In silico study of the role of cell growth factors in photosynthesis using a virtual leaf tissue generator coupled to a microscale photosynthesis gas exchange model",
+      "license": "cc-zero",
+      "total_mb": 0.44,
+      "files": [
+        "CODE_MOGES_RETTA.7z"
+      ],
+      "desc": "Computational tools that allow in silico analysis of the role of cell growth and division on photosynthesis are scarce. We present a freely available tool that combines a virtual leaf tissue generator and a two-dimensional microscale model of gas transport during C3 photosynthesis. A total of 270 me"
+    },
+    {
+      "query": "tomato leaf severity score",
+      "id": 20176021,
+      "doi": "10.5281/zenodo.20176021",
+      "title": "OpenField-BD-Tomato-Maturity-Detection Dataset",
+      "license": "cc-by-4.0",
+      "total_mb": 2391.17,
+      "files": [
+        "OF-Tomato-BD.rar"
+      ],
+      "desc": "<p><strong>OpenField-BD-Tomato-Maturity-Detection</strong> is an object detection dataset developed for tomato maturity identification under natural open-field conditions in Bangladesh. The dataset contains <strong>600 tomato field images</strong> with annotated tomato objects belonging to three mat"
+    },
+    {
+      "query": "tomato leaf severity score",
+      "id": 10081178,
+      "doi": "10.5281/zenodo.10081178",
+      "title": "Data and Code for \"10.1111/mpp.13469\"",
+      "license": "cc-by-4.0",
+      "total_mb": 0.03,
+      "files": [
+        "tomato_pstvd.zip"
+      ],
+      "desc": "<p>Data and code for \"Predicting symptom severity in PSTVd-infected tomato plants using the PSTVd genome sequence\" (Sun et al., Molecular Plant Pathology, 25(7):e13469, 2024, <a href=\"https://doi.org/10.1111/mpp.13469\">https://doi.org/10.1111/mpp.13469</a>).</p>"
+    },
+    {
+      "query": "tomato leaf severity score",
+      "id": 4934737,
+      "doi": "10.5061/dryad.rm5v5",
+      "title": "Data from: A quantitative genetic basis for leaf morphology in a set of precisely defined tomato introgression lines",
+      "license": "cc-zero",
+      "total_mb": 221.81,
+      "files": [
+        "tpc112391_Supplemental Dataset 8.xls",
+        "tpc112391_Supplemental Table 2.xls",
+        "tpc112391_Supplemental Table 1.xls",
+        "tpc112391_Supplemental Figure 9.pdf",
+        "tpc112391_Supplemental Figure 8.pdf",
+        "tpc112391_Supplemental Figure 7.pdf"
+      ],
+      "desc": "Introgression lines (ILs), in which genetic material from wild tomato species is introgressed into a domesticated background, have been used extensively in tomato (Solanum lycopersicum) improvement. Here, we genotype an IL population derived from the wild desert tomato Solanum pennellii at ultrahigh"
+    },
+    {
+      "query": "tomato leaf severity score",
+      "id": 19656245,
+      "doi": "10.5281/zenodo.19656245",
+      "title": "Tomato leaf scans",
+      "license": "cc-by-4.0",
+      "total_mb": 9306.91,
+      "files": [
+        "Tomato.zip"
+      ],
+      "desc": "<p>Scans of tomato and wild relative leaves and other data.</p>"
+    },
+    {
+      "query": "soybean rust bacterial blight dataset",
+      "id": 7304859,
+      "doi": "10.5061/dryad.41ns1rnj3",
+      "title": "Pictures of diseased soybean leaves by category captured in field and with controlled backgrounds: Auburn soybean disease image dataset (ASDID)",
+      "license": "cc-zero",
+      "total_mb": 43357.47,
+      "files": [
+        "soybean_rust.zip",
+        "README.md",
+        "healthy.zip",
+        "bacterial_blight.zip",
+        "cercospora_leaf_blight.zip",
+        "downey_mildew.zip"
+      ],
+      "desc": "<p>The dataset contains 2D images/photographs of diseased soybean leaves ideal for plant disease identification and visual object recognition research. Images were captured during the 2020 and 2021 soybean seasons using a Canon EOS 7D Mark II Digital SLR Camera and a Motorola Moto Z2 Play Smartphone"
+    },
+    {
+      "query": "soybean rust bacterial blight dataset",
+      "id": 15081264,
+      "doi": "10.5281/zenodo.15081264",
+      "title": "Raw Data for the Integrative Morphophysiological Assessment of Soybean Lines in Evaluating Leaf Rust Resistance",
+      "license": "cc-by-4.0",
+      "total_mb": 0.06,
+      "files": [
+        "Raw Data.xlsx"
+      ],
+      "desc": "<p>This dataset contains raw data from an experiment evaluating <strong>soybean genotypes for leaf rust resistance</strong> (<em>Phakopsora pachyrhizi</em>) through an integrative morphophysiological approach. The study assessed <strong>36 soybean genotypes</strong> (30 hybrid lines, 6 parental line"
+    },
+    {
+      "query": "soybean rust bacterial blight dataset",
+      "id": 4976364,
+      "doi": "10.5061/dryad.71qt7",
+      "title": "Data from: Molecular characterization of resistance to soybean rust (Phakopsora pachyrhizi Syd. & Syd.) in soybean cultivar DT 2000 (PI 635999)",
+      "license": "cc-zero",
+      "total_mb": 0.26,
+      "files": [
+        "Will82xDT2000-Soybean Rust-Phenotypic Data.txt",
+        "Will82xDT2000-Soybean Rust-Genotypic Data.txt"
+      ],
+      "desc": "Resistance to soybean rust (SBR), caused by Phakopsora pachyrhizi Syd. &amp; Syd., has been identified in many soybean germplasm accessions and is conferred by either dominant or recessive genes that have been mapped to six independent loci (Rpp1 \u2013Rpp6), but No U.S. cultivars are resistant to SBR. T"
+    },
+    {
+      "query": "soybean rust bacterial blight dataset",
+      "id": 4954451,
+      "doi": "10.5061/dryad.67jg8",
+      "title": "Data from: Maize leaf epiphytic bacteria diversity patterns are genetically correlated with resistance to fungal pathogen infection",
+      "license": "cc-zero",
+      "total_mb": 0.39,
+      "files": [
+        "README_for_Copy of MPMI-23-4-0473E3.txt",
+        "Copy of MPMI-23-4-0473E3.xls",
+        "MPMI-23-4-0473E4.pdf",
+        "README_for_Copy of MPMI-23-4-0473E1.txt",
+        "README_for_Copy of MPMI-23-4-0473E2.txt",
+        "README_for_MPMI-23-4-0473E4.txt"
+      ],
+      "desc": "Plant leaves host a specific set of microbial epiphytes. Plant genetic and solar UV-B radiation effects on the diversity of the phyllosphere were examined by measuring epiphytic bacterial ribosomal DNA diversity in a maize recombinant inbred (RI) mapping population. Several chromosomal quantitative "
+    },
+    {
+      "query": "soybean rust bacterial blight dataset",
+      "id": 5018038,
+      "doi": "10.5061/dryad.4851qq0",
+      "title": "Data from: Identification of resistance to bacterial leaf blight in the U.S. Department of Agriculture Collard Collection",
+      "license": "cc-zero",
+      "total_mb": 0.03,
+      "files": [
+        "stats_screenB.txt",
+        "stats_retestsFH.txt",
+        "stats_retestH.txt",
+        "stats_screenC.txt",
+        "accession_info.csv",
+        "stats_screenE.txt"
+      ],
+      "desc": "Bacterial leaf blight incited by Pseudomonas cannabina pv. alisalensis (Pca) is a devastating disease with incidence reports worldwide and a wide host range capable of infecting all commercially valuable Brassica crops. With no chemical control options available, the most effective form of disease c"
+    },
+    {
+      "query": "soybean rust bacterial blight dataset",
+      "id": 8393777,
+      "doi": "10.5061/dryad.15dv41p3c",
+      "title": "Genotype by sequencing SNP dataset for Malus domestica x Malus sieversii F1 populations GMAL4591 and GMAL4592",
+      "license": "cc-zero",
+      "total_mb": 151.07,
+      "files": [
+        "A1_SievQTL4591_Filt.vcf",
+        "README.md",
+        "A1_SievQTL4592_Filt.vcf"
+      ],
+      "desc": "<p>Fire blight, a bacterial disease caused by <em>Erwinia</em> <em>amylovora</em>, is the most devastating disease of apples and a major threat to apple production. Most commercial apple cultivars are susceptible to fire blight driving the need to develop fire blight resistant cultivars. Although se"
+    },
+    {
+      "query": "citrus nutrient deficiency leaf dataset",
+      "id": 8294078,
+      "doi": "10.5281/zenodo.8294078",
+      "title": "CitrusUAT: A Dataset of Orange Citrus sinensis Leaves for Abnormality Detection Using Image Analysis Techniques",
+      "license": "cc-by-4.0",
+      "total_mb": 1890.8,
+      "files": [
+        "CitrusUAT_dataset.zip"
+      ],
+      "desc": "<p>This dataset provides a collection of color images taken from the orange leaves of <em>Citrus sinensis</em> (L.) Osbeck species with diseases, nutritional deficiencies, and pest symptoms, which are suitable for developing abnormality detection algorithms based on digital image analysis techniques"
+    },
+    {
+      "query": "citrus nutrient deficiency leaf dataset",
+      "id": 11148332,
+      "doi": "10.5281/zenodo.11148332",
+      "title": "Citrus Leaf Disease Dataset",
+      "license": "cc-by-4.0",
+      "total_mb": 265.21,
+      "files": [
+        "citrus.rar",
+        "orange_detection_COCO.rar"
+      ],
+      "desc": "<p><span><span>\u538b\u7f29\u6587\u4ef6citrus.rar\u662f\u7b2c\u4e00\u4e2a\u6570\u636e\u96c6,\u538b\u7f29\u6587\u4ef6orange_detection-COCO.rar\u662f\u7b2c\u4e8c\u4e2a\u6570\u636e\u96c6</span></span></p>"
+    },
+    {
+      "query": "citrus nutrient deficiency leaf dataset",
+      "id": 7528856,
+      "doi": "10.5281/zenodo.7528856",
+      "title": "Litterfall production and litter decomposition experiments: in-situ datasets of nutrient fluxes in two Bornean lowland rain forests associated with Acacia invasion",
+      "license": "cc-by-4.0",
+      "total_mb": 0.09,
+      "files": [
+        "Litter pH & nutrient remaining.csv",
+        "Nutrient concentration.csv",
+        "ReadMe_Jaafar_et_al_2022_Data.docx",
+        "Nutrient addition.csv",
+        "Nutrient use efficiency.csv",
+        "Litterfall production.csv"
+      ],
+      "desc": "<p>This dataset contains the original data from which the figures and tables for the article &quot;Differential impacts of <em>Acacia</em> invasion on nutrient fluxes in two distinct Bornean lowland tropical rain forests&quot; were prepared. It documents parameters relevant to nutrient fluxes via li"
+    },
+    {
+      "query": "citrus nutrient deficiency leaf dataset",
+      "id": 24367549,
+      "doi": "10.5281/zenodo.24367549",
+      "title": "AgroNexus-Bench: A Curated Leaf Nitrogen Spectral Dataset with Provenance and Reproducible Evaluation Splits",
+      "license": "cc-by-4.0",
+      "total_mb": 7.66,
+      "files": [
+        "AgroNexus-Bench_v1.0.0_dataset.zip",
+        "README.md"
+      ],
+      "desc": "<p><strong>AgroNexus-Bench v1.0.0</strong> is a curated, provenance-aware leaf spectroscopy dataset designed to support reproducible research on leaf nitrogen estimation and the evaluation of spectral learning methods under biologically meaningful data partitions.</p>\n<p>The resource integrates thre"
+    },
+    {
+      "query": "citrus nutrient deficiency leaf dataset",
+      "id": 10041514,
+      "doi": "10.5281/zenodo.10041514",
+      "title": "Maize Phosphorus Leaf Deficiency (MPLD) Database 224x224",
+      "license": "cc-by-4.0",
+      "total_mb": 289.6,
+      "files": [
+        "MPLD_databse.zip"
+      ],
+      "desc": "<p>Monitoring the nutritional status of crops is crucial to assessing high productivity, optimizing cost, and minimizing environmental impact. Given that nutritional deficiencies primarily manifest through visual characteristics, artificial vision stands out as a competitive choice to assess the nut"
+    },
+    {
+      "query": "citrus nutrient deficiency leaf dataset",
+      "id": 5555052,
+      "doi": "10.5061/dryad.gf1vhhmqs",
+      "title": "Data from: Nutrient enrichment increases invertebrate herbivory and pathogen damage in grasslands",
+      "license": "cc-zero",
+      "total_mb": 0.62,
+      "files": [
+        "data_LeafDamage_NutNet.csv",
+        "Readme_LeafDamage_NutNet.txt"
+      ],
+      "desc": "<p>This dataset contains data on leaf damage by invertebrates and pathogens derived in a globally-distributed experiment manipulating nutrient addition (Nutrient Network). In total we estimated leaf damage on 153 plant taxa from twenty-seven grasslands worldwide, under ambient conditions and with ex"
+    },
+    {
+      "query": "groundnut rosette leaf spot dataset",
+      "id": 13272039,
+      "doi": "10.5281/zenodo.13272039",
+      "title": "Cercospora Leaf Spot in Chili Pepper Leaves Image Dataset",
+      "license": "cc-by-4.0",
+      "total_mb": 281.6,
+      "files": [
+        "FINAL DATASET.zip"
+      ],
+      "desc": "<p>A&nbsp; custom dataset consisting of 1,738 preprocessed images of chili pepper leaves affected by Cercospora leaf spot for research purposes related to lesion detection using artificial intelligence algorithms.</p>"
+    },
+    {
+      "query": "groundnut rosette leaf spot dataset",
+      "id": 4992868,
+      "doi": "10.5061/dryad.0p67v8g",
+      "title": "Data from: Climate change shifts natural selection and the adaptive potential of the perennial forb Boechera stricta in the Rocky Mountains",
+      "license": "cc-zero",
+      "total_mb": 6.66,
+      "files": [
+        "Rosette_traits.xlsx",
+        "Seedling_pedigree.txt",
+        "Gmat_rosette_leaf_traits.R",
+        "Gmat_rosette_flowering_traits.R",
+        "Vg_seedling_traits.R",
+        "Rosette_pedigree.txt"
+      ],
+      "desc": "Heritable genetic variation is necessary for populations to evolve in response to anthropogenic climate change. However, antagonistic genetic correlations among traits may constrain the rate of adaptation, even if substantial genetic variation exists. We examine potential genetic responses to select"
+    },
+    {
+      "query": "groundnut rosette leaf spot dataset",
+      "id": 4999424,
+      "doi": "10.5061/dryad.j5g76",
+      "title": "Data from: Arabidopsis hybrid speciation processes",
+      "license": "cc-zero",
+      "total_mb": 0.43,
+      "files": [
+        "TableS4.xls",
+        "TableS6.xls"
+      ],
+      "desc": "The genus Arabidopsis provides a unique opportunity to study fundamental biological questions in plant sciences utilizing the diploid model species A. thaliana and A. lyrata. However, only a few studies have focused on introgression and hybrid speciation in Arabidopsis, although polyploidy is a comm"
+    },
+    {
+      "query": "groundnut rosette leaf spot dataset",
+      "id": 17198054,
+      "doi": "10.5281/zenodo.17198054",
+      "title": "Apple Leaf Disease Small Object Detection dataset (ALDSOD)",
+      "license": "cc-by-4.0",
+      "total_mb": 920.94,
+      "files": [
+        "ALDSOD.zip"
+      ],
+      "desc": "<p>This dataset is an augmented version, primarily based on the AppleLeaf9 dataset and supplemented with high-quality images from the Ai Studio dataset. It contains a total of 6,412 images and covers four types of small-target apple leaf diseases: Alternaria leaf spot, Rust, Gray spot, and Frogeye l"
+    },
+    {
+      "query": "groundnut rosette leaf spot dataset",
+      "id": 17242190,
+      "doi": "10.5281/zenodo.17242190",
+      "title": "Data on Incidence of  insect pests in groundnut (Arachis hypogaea) faming in Western Kenya",
+      "license": "cc-by-4.0",
+      "total_mb": 0.04,
+      "files": [
+        "DS_UoN_Groundnut insect pests absolute counts from Karachuonyo and Nyakach_2021, 2022_EWA BELT_pb.xlsx"
+      ],
+      "desc": "<p>This dataset contains data on counts of groundnut field and storage pests The dataset is organized in absolute counts of insect pests arranged under year of collection, genus of insect, time of groundnut growth. The data are collected from Karachuonyo and Nyakach Constituencies in Western Kenya. "
+    },
+    {
+      "query": "groundnut rosette leaf spot dataset",
+      "id": 7061878,
+      "doi": "10.5281/zenodo.7061878",
+      "title": "Statistical data collected in the case studies of the SPOT report - dataset",
+      "license": "cc-by-4.0",
+      "total_mb": 0.29,
+      "files": [
+        "Statistical data.zip"
+      ],
+      "desc": "<p>Statistical data was collected for fifteen case studies in the context of the SPOT project, funded by the European Commission within the framework programme Horizon 2020.</p>"
+    },
+    {
+      "query": "apple scab severity progression weather",
+      "error": "HTTPSConnectionPool(host='zenodo.org', port=443): Max retries exceeded with url: /api/records?q=apple+scab+severity+progression+weather&size=6&type=dataset (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'zenodo.org'. (_ssl.c:1006)\")))"
+    },
+    {
+      "query": "corn leaf disease aphids abiotic",
+      "id": 19428411,
+      "doi": "10.5281/zenodo.19428411",
+      "title": "RL-NST: Augmented Corn Leaf Disease Dataset",
+      "license": "cc-by-4.0",
+      "total_mb": 108.17,
+      "files": [
+        "readme.md",
+        "RL-NST(Data).zip",
+        "RL-NST(Code).zip"
+      ],
+      "desc": "<p>The complete dataset is available in the RL-NST repository. It consists of 4,776 augmented corn leaf disease images generated using a Reinforcement Learning&ndash;based Neural Style Transfer (RL-NST) framework. This dataset extends existing resources, including PlantVillage, CCMT, and field-colle"
+    },
+    {
+      "query": "corn leaf disease aphids abiotic",
+      "id": 5004760,
+      "doi": "10.5061/dryad.hp6n7",
+      "title": "Data from: Heat stress affects facultative symbiont-mediated protection from a parasitoid wasp",
+      "license": "cc-zero",
+      "total_mb": 0.0,
+      "files": [
+        "README_for_AphidHeatParasitoid.txt",
+        "AphidHeatParasitoid.csv"
+      ],
+      "desc": "Many insects carry facultative bacterial symbionts, which provide benefits including resistance to natural enemies and abiotic stresses. Little is known about how these beneficial phenotypes are affected when biotic or abiotic threats occur simultaneously. The pea aphid (Acyrthosiphon pisum) can hos"
+    },
+    {
+      "query": "corn leaf disease aphids abiotic",
+      "id": 4748265,
+      "doi": "10.5281/zenodo.4748265",
+      "title": "Gall-forming aphids are protected (and benefit) from defoliating caterpillars: The role of plant-mediated mechanisms",
+      "license": "cc-by-4.0",
+      "total_mb": 0.07,
+      "files": [
+        "Kurzfeld-Zexer & Inbar Data Gall-forming aphids are protected (and benefit) from defoliating caterpillars the role of plant-mediated mechanisms.xlsx"
+      ],
+      "desc": "<p>Interspecific interactions among insect herbivores are common and important. Because they are surrounded by plant tissue (endophagy), the interactions between gall-formers and other herbivores are primarily plant-mediated. Gall-forming insects manipulate their host to gain a better nutrient suppl"
+    },
+    {
+      "query": "corn leaf disease aphids abiotic",
+      "id": 18097801,
+      "doi": "10.5281/zenodo.18097801",
+      "title": "Synthetic Co-Infection Plant Leaf Dataset for Multi-Disease Classification",
+      "license": "cc-by-4.0",
+      "total_mb": 1467.17,
+      "files": [
+        "Apple.zip",
+        "Corn.zip",
+        "Grape.zip",
+        "Tomato1.zip",
+        "Potato.zip",
+        "Tomato2.zip"
+      ],
+      "desc": "<p>This dataset contains synthetic plant leaf images representing co-infection scenarios across five crops: apple, corn, grape, potato, and tomato.</p>\n<p>The base single-disease leaf images were sourced from the publicly available PlantVillage dataset. Since PlantVillage primarily contains single-d"
+    },
+    {
+      "query": "corn leaf disease aphids abiotic",
+      "id": 8226344,
+      "doi": "10.5061/dryad.8w9ghx3pq",
+      "title": "Cover crop and nitrogen rate management practices influence corn (Zea mays) NDVI and nitrogen content",
+      "license": "cc-zero",
+      "total_mb": 0.19,
+      "files": [
+        "DAS_CoNS_temporal_leaf_samples.csv",
+        "consolidated_root_data_for_analyses.csv",
+        "README_Scott_Cover_Crops_and_Nitrogen_Temporal_Study.txt",
+        "DAS_ConsTemporal_NDVI.csv",
+        "Cons_Temporal_2016_grain_N.csv",
+        "CoNS_Temporal_New.R"
+      ],
+      "desc": "<p>Cover crops are rarely adopted in the northern Corn Belt because of short growing periods but could provide benefits when grown between wheat (<em>Triticum aestivum</em> L<em>.</em>) and corn (<em>Zea mays</em> L<em>.</em>). We evaluated corn NDVI (normalized difference vegetation index) and leaf"
+    },
+    {
+      "query": "corn leaf disease aphids abiotic",
+      "id": 6719473,
+      "doi": "10.5281/zenodo.6719473",
+      "title": "Leaf miners and gallicolous aphids per tree per species",
+      "license": "cc-by-4.0",
+      "total_mb": 0.1,
+      "files": [
+        "Leaf miners and gallicolous aphids per tree per species.xlsx"
+      ],
+      "desc": "<p>The source data on leaf miners and gallicolous aphids per tree per species.</p>"
+    },
+    {
+      "query": "tomato fusarium wilt leafminer dataset",
+      "id": 23411305,
+      "doi": "10.5281/zenodo.23411305",
+      "title": "Control of Plant Diseases and Pests in Greenhouses under the Conditions of Bukhara Region",
+      "license": "cc-by-4.0",
+      "total_mb": 0.57,
+      "files": [
+        "1581-1585.pdf"
+      ],
+      "desc": "<p class=\"MsoNormal\">This article discusses the main diseases and pests affecting agricultural crops grown in greenhouses under the sharply continental climate of the Bukhara region, their patterns of spread, and measures to control them. It examines an integrated pest management (IPM) system combin"
+    },
+    {
+      "query": "tomato fusarium wilt leafminer dataset",
+      "id": 21893516,
+      "doi": "10.5281/zenodo.21893516",
+      "title": "Pineapple Leaf Disease Dataset: Field-Acquired Images for Deep Learning-Based Plant Health Assessment",
+      "license": "cc-by-4.0",
+      "total_mb": 15785.32,
+      "files": [
+        "PLDD_Healthy.zip",
+        "PLDD_Mealy_bug_wilt.zip",
+        "PLDD_Leaf_Blight.zip",
+        "PLDD_Fusarium.zip",
+        "README.txt",
+        "Metadata_PineappleLeafdiseaseDataset.csv"
+      ],
+      "desc": "<p class=\"MsoNormal\">This dataset contains original field-acquired images of pineapple leaves for deep learning-based disease classification and precision agriculture research. Images were collected from pineapple cultivation regions in Vazhakulam, Kerala, India. The dataset consists of four classes"
+    },
+    {
+      "query": "tomato fusarium wilt leafminer dataset",
+      "id": 7670326,
+      "doi": "10.5281/zenodo.7670326",
+      "title": "Banana Imagery Dataset - Tanzania",
+      "license": "cc-by-4.0",
+      "total_mb": 34261.56,
+      "files": [
+        "HEALTHY-2.zip",
+        "HEALTHY-3.zip",
+        "HEALTHY-1.zip",
+        "BLACK SIGATOKA-3.zip",
+        "BLACK SIGATOKA-1.zip",
+        "FUSARIUM WILT-3.zip"
+      ],
+      "desc": "<p>The banana images dataset was created to contribute to the study of banana diseases diagnostics. The images target the diagnostics of Black Sigatoka and Fusarium Wilt Race 1 diseases. We are motivated in developing end to end tools to help farmers diagnose diseases and improve banana productivity"
+    },
+    {
+      "query": "tomato fusarium wilt leafminer dataset",
+      "id": 15238483,
+      "doi": "10.5281/zenodo.15238483",
+      "title": "Supplemental Data for \"Whole-genome sequencing bulked-segregant analysis uncovered a Fusarium wilt resistance gene masked by epistasis in octoploid strawberry\"",
+      "license": "cc-by-4.0",
+      "total_mb": 106.0,
+      "files": [
+        "Supplemental File S3 Phenotypic Data - Earliglow S2.csv",
+        "Supplemental Figure S4 FW7 candidate protein structures.pdf",
+        "Supplemental File S5 Genotypic Data - VCF for BSA - Earliglow S2.zip",
+        "Supplemental Figure S2 Earliglow BSA deltaAF.pdf",
+        "Supplemental Figure S3 Synteny FW7 candidate genes.pdf",
+        "Supplemental File S1 Phenotypic Data - Earliglow S1.csv"
+      ],
+      "desc": "<p>Supplemental Data for the Article: \"Whole-genome sequencing bulked-segregant analysis uncovered a Fusarium wilt resistance gene masked by epistasis in octoploid strawberry\"</p>\n<p><strong>Supplemental File S1</strong>. Fusarium wilt race 1 resistance scores for 350&nbsp;&rsquo;Earliglow&rsquo; S1"
+    },
+    {
+      "query": "tomato fusarium wilt leafminer dataset",
+      "id": 10373536,
+      "doi": "10.5281/zenodo.10373536",
+      "title": "BananaVision: A banana foliage and banana diseases dataset for computer vision",
+      "license": "cc-by-4.0",
+      "total_mb": 0.0,
+      "files": [],
+      "desc": "<p><span>BananaVision is envisioned to provide banana foliage image data in real-life farm conditions for various computer vision tasks including classification, detection, and segmentation.&nbsp; BananaVision images show whole plant structures and multiple views of a single plant within plantation "
+    },
+    {
+      "query": "tomato fusarium wilt leafminer dataset",
+      "id": 5794556,
+      "doi": "10.25338/B86057",
+      "title": "Novel fusarium wilt resistance genes uncovered in natural and cultivated strawberry populations are found on three non-homoeologous chromosomes",
+      "license": "cc-zero",
+      "total_mb": 144.89,
+      "files": [
+        "Genotypic_Data_-_50K_-_Differential_Panel.csv",
+        "Genotypic_Data_-_50K_-_12C089P002_x_PI602575_Population.csv",
+        "Genotypic_Data_-_50K_-_Guardian_S1_Population.csv",
+        "Genotypic_Data_-_50K_-_Pincot_et_al._(2018).csv",
+        "Genotypic_Data_-_50K_-_Wiltguard_S1_Population.csv",
+        "Genotypic_Data_-_850K_-_Pincot_et_al._(2018).csv"
+      ],
+      "desc": "<p>Fusarium wilt, a soilborne disease caused by <em>Fusarium oxysporum</em> f. sp. <em>fragariae</em>, poses a significant threat to strawberry (<em>Fragaria</em> x <em>ananassa</em>) production in many parts of the world. This pathogen causes wilting, collapse, and death in susceptible genotypes. W"
+    }
+  ],
+  "huggingface": [
+    {
+      "term": "soybean disease",
+      "id": "ButterChicken98/soybean-disease-controlnet",
+      "downloads": 17,
+      "tags": [
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "modality:image",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:mlcroissant",
+        "library:polars"
+      ]
+    },
+    {
+      "term": "soybean disease",
+      "id": "anandvermagmailcom/soybean-leaf-diseases",
+      "downloads": 64,
+      "tags": [
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant"
+      ]
+    },
+    {
+      "term": "soybean disease",
+      "id": "Project-AgML/soybean_leaf_disease_classification",
+      "downloads": 263,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "modality:image",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant"
+      ]
+    },
+    {
+      "term": "soybean disease",
+      "id": "Project-AgML/soybean_leaf_disease_classification_brazil",
+      "downloads": 77,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant"
+      ]
+    },
+    {
+      "term": "tomato wilt",
+      "error": "('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))"
+    },
+    {
+      "term": "plant severity",
+      "error": "('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))"
+    },
+    {
+      "term": "corn disease",
+      "id": "Prachi1234/corn-leaf-disease",
+      "downloads": 41,
+      "tags": [
+        "size_categories:1K<n<10K",
+        "format:imagefolder",
+        "modality:image",
+        "library:datasets",
+        "library:mlcroissant"
+      ]
+    },
+    {
+      "term": "corn disease",
+      "id": "REXWind/Corn_Disease_Description",
+      "downloads": 13,
+      "tags": [
+        "language:zh",
+        "license:apache-2.0",
+        "size_categories:1K<n<10K",
+        "format:json",
+        "modality:tabular",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars"
+      ]
+    },
+    {
+      "term": "corn disease",
+      "id": "yanbayu/corn-leaf-disease-dataset",
+      "downloads": 6,
+      "tags": []
+    },
+    {
+      "term": "corn disease",
+      "id": "Spitblaze/Corn_or_Maize_Leaf_Disease_Dataset",
+      "downloads": 443,
+      "tags": [
+        "license:unknown",
+        "size_categories:1K<n<10K",
+        "format:imagefolder",
+        "modality:image",
+        "library:datasets",
+        "library:mlcroissant"
+      ]
+    },
+    {
+      "term": "corn disease",
+      "id": "daiv05/corn-leaf-diseases-pests-and-deficiencies",
+      "downloads": 332,
+      "tags": [
+        "task_categories:image-classification",
+        "language:es",
+        "license:other",
+        "size_categories:10K<n<100K",
+        "agriculture",
+        "maize",
+        "plant-disease"
+      ]
+    },
+    {
+      "term": "corn disease",
+      "id": "Project-AgML/corn_maize_leaf_disease",
+      "downloads": 134,
+      "tags": [
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant"
+      ]
+    },
+    {
+      "term": "corn disease",
+      "id": "Project-AgML/corn_leaf_disease_classification",
+      "downloads": 88,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:n<1K",
+        "format:parquet",
+        "modality:image",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant"
+      ]
+    },
+    {
+      "term": "corn disease",
+      "id": "InriaXagriscienceFM/maize_corn_corn_leaf_disease_detection",
+      "downloads": 106,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "modality:image",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "agml"
+      ]
+    },
+    {
+      "term": "groundnut",
+      "error": "('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))"
+    },
+    {
+      "term": "strawberry disease",
+      "error": "('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))"
+    }
+  ]
+}

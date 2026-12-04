@@ -1,0 +1,412 @@
+{
+  "root": "C:\\Users\\Janardhan\\Desktop\\Project",
+  "git_revision": null,
+  "git_reason": "git rev-parse HEAD returned not a git repository",
+  "stable_cutoff": {
+    "status": "RUNNING",
+    "pid": 44120,
+    "model_name": "PaperEncoderDecoderAKM 6+6 RoPE + QK-Norm",
+    "corpus_name": "text_v3",
+    "param_count": 111826176,
+    "epoch": 0,
+    "max_epochs": 2,
+    "global_step": 3169,
+    "total_planned_steps": 5000,
+    "epoch_tokens_done": 24607388,
+    "epoch_tokens_total": 537181086,
+    "total_tokens_done": 24607388,
+    "total_tokens_planned": 1074362172,
+    "unique_corpus_coverage_pct": 4.5808366380196786,
+    "current_shard": "pretrain_train_part_001.jsonl",
+    "prep_docs_done": 1,
+    "prep_docs_total": 1,
+    "prep_shard": "token_cache (verified)",
+    "prep_status": "Ready",
+    "inst_tok_s": 9296.123390465102,
+    "avg_tok_s": 8707.869576742778,
+    "elapsed_seconds": 2825.879255899985,
+    "remaining_seconds": 120552.42384471564,
+    "train_loss": 5.256361484527588,
+    "ma_loss": 5.129277448654175,
+    "val_loss": 4.9870705023505435,
+    "best_val_loss": 4.9870705023505435,
+    "train_ppl": 191.78241698060802,
+    "val_ppl": 146.50660347420728,
+    "lr": 4.999009558742505e-05,
+    "grad_norm": 2.087846517562866,
+    "clipped_grad_norm": 1.0,
+    "skipped_updates": 0,
+    "token_budget": 2048,
+    "accumulation": 4,
+    "patience_used": 0,
+    "max_patience": 3,
+    "latest_ckpt": "last.pt",
+    "latest_ckpt_mib": 1280.0317821502686,
+    "best_ckpt": "best.pt",
+    "best_ckpt_mib": 1280.0317821502686,
+    "last_save_time": "2026-12-01 22:07:12",
+    "resume_status": "Fresh",
+    "next_ckpt": "step 500",
+    "updated_at": "2026-12-01 22:09:32"
+  },
+  "stable_last_included": {
+    "step": 3169,
+    "epoch": 0,
+    "shard": "pretrain_train_part_001.jsonl",
+    "train_loss": 5.25636,
+    "ma_loss": 5.12928,
+    "lr": 4.999009558742505e-05,
+    "raw_grad_norm": 2.0878,
+    "clipped_grad_norm": 1.0,
+    "inst_tok_s": 9296.1,
+    "total_tokens_done": 24607388
+  },
+  "evaluations": [
+    {
+      "step": 500,
+      "total_tokens_done": 3883072,
+      "val_loss": 7.04299,
+      "val_ppl": 1144.81,
+      "ma_loss": 7.16388,
+      "raw_grad_norm": 2.4112,
+      "prompt": "What causes late blight in potatoes?",
+      "greedy": ", and the the the the the the the the the the the the of the of the of the of the of the of the of the of the, the",
+      "distinct_1": 0.1613,
+      "tokens": 32
+    },
+    {
+      "step": 1000,
+      "total_tokens_done": 7765930,
+      "val_loss": 6.34112,
+      "val_ppl": 567.43,
+      "ma_loss": 6.44598,
+      "raw_grad_norm": 2.0058,
+      "prompt": "What causes late blight in potatoes?",
+      "greedy": " the U.S.S. “We’s a lot of the world’s a lot of the world’s a lot of the world’s",
+      "distinct_1": 0.3889,
+      "tokens": 32
+    },
+    {
+      "step": 1500,
+      "total_tokens_done": 11646042,
+      "val_loss": 5.84071,
+      "val_ppl": 344.02,
+      "ma_loss": 5.9512,
+      "raw_grad_norm": 1.8777,
+      "prompt": "What causes late blight in potatoes?",
+      "greedy": " the world’s largest industry, the U.S. Department of Agriculture, the U.S. Department of Agriculture, the U.S. Department of",
+      "distinct_1": 0.4444,
+      "tokens": 32
+    },
+    {
+      "step": 2000,
+      "total_tokens_done": 15532289,
+      "val_loss": 5.47827,
+      "val_ppl": 239.43,
+      "ma_loss": 5.58628,
+      "raw_grad_norm": 1.7781,
+      "prompt": "What causes late blight in potatoes?",
+      "greedy": ", but it is a lot of the world's most important, but it is a lot of the world's most important. The first time is the most important",
+      "distinct_1": 0.5357,
+      "tokens": 32
+    },
+    {
+      "step": 2500,
+      "total_tokens_done": 19413424,
+      "val_loss": 5.21453,
+      "val_ppl": 183.92,
+      "ma_loss": 5.32568,
+      "raw_grad_norm": 2.1705,
+      "prompt": "What causes late blight in potatoes?",
+      "greedy": ", but it is a lot of the people who are in the world. The company is a lot of the people who are in the world, and the world",
+      "distinct_1": 0.5667,
+      "tokens": 32
+    },
+    {
+      "step": 3000,
+      "total_tokens_done": 23295029,
+      "val_loss": 4.98707,
+      "val_ppl": 146.51,
+      "ma_loss": 5.109,
+      "raw_grad_norm": 1.9505,
+      "prompt": "What causes late blight in potatoes?",
+      "greedy": ", and the United States are not only a few years ago. The U.S. Department of Agriculture has been a major role in the U.S.",
+      "distinct_1": 0.84,
+      "tokens": 32
+    }
+  ],
+  "prior_run": {
+    "first": {
+      "10": [
+        2216,
+        10.287
+      ],
+      "100": [
+        3023,
+        127.1248
+      ],
+      "1000": [
+        5003,
+        1200.5414
+      ],
+      "1000000": [
+        12111,
+        1376163.5
+      ],
+      "1000000000": [
+        17915,
+        1117387008.0
+      ]
+    },
+    "peak": {
+      "step": 69351,
+      "epoch": 1,
+      "shard": "pretrain_train_part_000.jsonl",
+      "train_loss": 9.45025,
+      "ma_loss": 9.39282,
+      "lr": 9.58836386079044e-05,
+      "grad_norm": 2375393738752.0,
+      "inst_tok_s": 11795.7,
+      "total_tokens_done": 561350070
+    },
+    "minimum": {
+      "step": 1954,
+      "epoch": 0,
+      "shard": "pretrain_train_part_000.jsonl",
+      "train_loss": 5.02532,
+      "ma_loss": 5.26374,
+      "lr": 9.999813846934543e-05,
+      "grad_norm": 3.1111,
+      "inst_tok_s": 12542.5,
+      "total_tokens_done": 15173975
+    },
+    "end": {
+      "step": 70927,
+      "epoch": 1,
+      "shard": "pretrain_train_part_001.jsonl",
+      "train_loss": 9.36515,
+      "ma_loss": 9.36972,
+      "lr": 9.569581657433362e-05,
+      "grad_norm": 6008583680.0,
+      "inst_tok_s": 12648.3,
+      "total_tokens_done": 574112572
+    },
+    "matched_step": {
+      "step": 3169,
+      "epoch": 0,
+      "shard": "pretrain_train_part_001.jsonl",
+      "train_loss": 5.56386,
+      "ma_loss": 5.41624,
+      "lr": 9.999372762317833e-05,
+      "grad_norm": 26.6548,
+      "inst_tok_s": 12619.6,
+      "total_tokens_done": 24607388
+    },
+    "matched_tokens": {
+      "step": 3169,
+      "epoch": 0,
+      "shard": "pretrain_train_part_001.jsonl",
+      "train_loss": 5.56386,
+      "ma_loss": 5.41624,
+      "lr": 9.999372762317833e-05,
+      "grad_norm": 26.6548,
+      "inst_tok_s": 12619.6,
+      "total_tokens_done": 24607388
+    },
+    "stable": {
+      "step": 3169,
+      "epoch": 0,
+      "shard": "pretrain_train_part_001.jsonl",
+      "train_loss": 5.25636,
+      "ma_loss": 5.12928,
+      "lr": 4.999009558742505e-05,
+      "raw_grad_norm": 2.0878,
+      "clipped_grad_norm": 1.0,
+      "inst_tok_s": 9296.1,
+      "total_tokens_done": 24607388
+    },
+    "stable_peak": 17.7654,
+    "step_discontinuities": [
+      0,
+      0
+    ]
+  },
+  "cache": {
+    "independent_target_estimate": 537181086,
+    "docs": 693840,
+    "raw_tokens": 1072666384,
+    "target_tokens": 537181086,
+    "optimizer_steps": 66232
+  },
+  "corpus": {
+    "docs": 693840,
+    "text_bytes": 4681542446,
+    "heldout_document_matches": 0,
+    "duplicates": 0,
+    "exact_question_as_whole_doc": 0,
+    "toy_phrase_docs": 92
+  },
+  "corpus_weighted_sample": {
+    "broad": 0.6825814789192517,
+    "unclear or peripheral": 0.25942748568353907,
+    "off-domain": 0.01613124063184596,
+    "plant disease or pathology": 0.04185979476536378
+  },
+  "vision_crops": {
+    "apple": 5496,
+    "corn": 8722,
+    "grape": 7123,
+    "orange": 6460,
+    "peach": 2768,
+    "chilli": 11218,
+    "potato": 5388,
+    "soybean": 5621,
+    "strawberry": 2468,
+    "tomato": 22675,
+    "cotton": 4261,
+    "rice": 10177,
+    "groundnut": 1695
+  },
+  "vision_splits": {
+    "train": 68203,
+    "val": 12929,
+    "test": 12940
+  },
+  "small_artifact_sha256": {
+    "runs\\akm-freeze01\\pretrain-run\\eval-test.json": "2c355ba4f96a6106d8c2607e4f1fef88c45d12d65e28dae57c11173948014134",
+    "runs\\akm-freeze01\\sft-run\\eval-test.json": "e23a5ff057bd970b8e7f2e7367362a59d61757d9a4f273b5c27e0e7c68c95c3e",
+    "runs\\akm-freeze01\\nlg_eval_report.json": "9db6c7919ff171b5b960c5cf41e1ec1804989846d5198568bbe57eaa7e3f8012",
+    "runs\\received\\DINO\\PhytoSim-PaperCVDDM-01\\vision-run\\eval-test.json": "0315954faec6801db43bb34ec4d1e09473294420984165a522a1245169430cae",
+    "runs\\akm-paper-v2\\exclusive_gpu_benchmark.json": "2667a11628851c11d87684b2a25491fa05b468fc2d06205120b381ed19c0d3b6",
+    "runs\\akm-paper-v2-stable01\\stability_gate_prechecks.json": "751dbcf738ca3d4c7ba09d0a02d796ede4c8c7b6e43b91fde732e3512006988a",
+    "runs\\study-evaluation\\dpsm_v2_held_site_season.json": "a1cbc36e0b1e3b3ae193e86c61596208f11a18bebdb4c976d8d04a279ba82b88",
+    "runs\\study-evaluation\\retrospective.json": "ad45af78d019c60677321f6c024fa832f33e6eff9ceddcd9170551a8bcdbe4f3",
+    "runs\\vision-4050-probe.json": "f3fa4e3c99bc4c78564cebc12299abb2a9cdecd478337e512281fb8f58a4db52",
+    "runs\\vision-4050-candidate.json": "4ee3b714c2e1c7c806bd89333620d148b8542d7ff60f662e3d0cb45d6aafa96b",
+    "runs\\vision-candidate.json": "54ebeed7ded9fdf36d13902894befd8415b474186b074fa1337e6f54f0f60b78",
+    "runs\\vision-numerical-parity.json": "2f3723070b8bc6a28ad2a3f568557442516d241007bb42f255f2f7981d7340b9",
+    "runs\\received\\DINO\\PhytoSim-PaperCVDDM-01\\vision-run\\metrics.jsonl": "9fb6a4ed9ac6597ae417537e8cfa3273970ed88a19ca661d3163f7640b4f4fbd",
+    "runs\\akm-paper-v2\\metrics_steps.jsonl": "a9923a01c52eddd0c14c2cb4688daa87300adb4cb82d7cc31c464465f7e9ebc6",
+    "src\\phytosim_v2\\akm_encdec.py": "bda70185c65446e24ef781a98845c8d0abdb74c19b269d3fba93873a2cc7e6d1",
+    "src\\phytosim_v2\\augmentations.py": "110b5c6cd0152721704189c7c7f61248ae3023bfa3b0301558404545e896daa0",
+    "src\\phytosim_v2\\cvddm.py": "0bd5b349f4a774774a006399bb2b4edb2f8be3521b7b3f627370d61b9b3a0ebd",
+    "src\\phytosim_v2\\dpsm.py": "29e9c232ef4b93dcd442f58a70c6ee78719c23a7615e6e59a5e21d7ab8193638",
+    "src\\phytosim_v2\\losses.py": "8cfd348c5095d2b80da3e565398ecead44feece462b169dd77848abbfb1582a3",
+    "src\\phytosim_v2\\mcce.py": "5a7b34c8cd60185402e60e15113c8de06bafd5055ecbbd0171272be3e325a35b",
+    "src\\phytosim_v2\\metrics_and_tracks.py": "e1951d6ddb24ee4318dcd297fa4f0b43072affd3feeb9da3e29754f77cebff56",
+    "src\\phytosim_v2\\__init__.py": "a47eab05446dee165bef19591c6af42364c6fae9bcaa25eede6984734640a39b",
+    "scripts\\train_v2\\akm_dashboard.py": "ff35ce3716333b19188f283450b399c6ea7d930ccf1e536055627f9c70ea3b7c",
+    "scripts\\train_v2\\baseline_dashboard.py": "5577001af68254f98165d02a1277fce2470ad39e27b41980ae0145939aebb7a0",
+    "scripts\\train_v2\\baseline_registry.py": "ae0fe7b4574a402a343de63e1c4e6f9a08b2474cde5aa4c661be622ec13cfada",
+    "scripts\\train_v2\\bench_akm_exclusive.py": "1afd8b66cfebce31ac0cde1290b8aef7dda8505a645768dcddf0e75bf340f240",
+    "scripts\\train_v2\\bench_cvddm_v2.py": "bf3c045897f6281c6ffa8aa3124d004bc892475096aa4f164d113fc211a43666",
+    "scripts\\train_v2\\conversation_format.py": "d8c62812a7ce7b2821e0cf5c095529881f98d60d2c1aecf786c383c77df3b299",
+    "scripts\\train_v2\\eval_akm_freeze01_nlg.py": "b54a0d6ad77c674378333a4779f72c4c55f323e88f1582afd51fd5057d646a7b",
+    "scripts\\train_v2\\eval_dpsm_v2.py": "99c72fbed6f6b13048208afeb2d6bfda55a66169509ed97368040baece784c4a",
+    "scripts\\train_v2\\eval_sft_v2.py": "d97e22a3232c0079444bbe4707170cdc46408b2677e765c16cf9a2378610f5aa",
+    "scripts\\train_v2\\package_baselines_dino.py": "e2f7e9b92965065625499adb10d2c443f582026a5d2e3d8502c553adaa31199f",
+    "scripts\\train_v2\\package_cvddm_v2.py": "5893dbaacfc335f7dc6005334653b4925b6526d53b66ff161e9aac2bc4b4b7c6",
+    "scripts\\train_v2\\package_sft_v2.py": "e511113442549c3276e3edfd8b626505aebf8fe06c2bd8cdd73f76c67edb3192",
+    "scripts\\train_v2\\prepare_sft_v2.py": "a1a9cd3db90199b580475be18d66b3af1f118d2fadcd3bcae2c78ccf47494c7a",
+    "scripts\\train_v2\\train_akm_v2.py": "c92669123587afd458f88001cfdc6bd7684244d9a90d0e1977b66ac0f9601f8f",
+    "scripts\\train_v2\\train_akm_v2_stable.py": "fe98730831b3c1df92bcbad344416e3bc557066e125a1030717892813e1ccfa1",
+    "scripts\\train_v2\\train_baselines_dino.py": "4f87926d727aa03222150c4d149f2ba54bbf36a215a054446626c8588db956f9",
+    "scripts\\train_v2\\train_cvddm_v2.py": "201a7e8b94a4099410488825b5aff35e9a0c101099696efc470dfbb38d60c1c8",
+    "scripts\\train_v2\\train_sft_v2.py": "3f507916b88d38216c84e7d4be9e2d43678897de32f090a585f9b5bf2946a5b0",
+    "requirements.txt": "8b280501ed17ae5cd32a090421fa5eb093d8f92db828d4a516346da1d7e02c30"
+  },
+  "checkpoint_zip_directory_only": [
+    {
+      "path": "runs\\akm-paper-v2-stable01\\best.pt",
+      "bytes": 1342210606,
+      "entries": 1176,
+      "pickle_metadata_present": true
+    },
+    {
+      "path": "runs\\akm-paper-v2-stable01\\last.pt",
+      "bytes": 1342210606,
+      "entries": 1176,
+      "pickle_metadata_present": true
+    },
+    {
+      "path": "runs\\akm-paper-v2\\best.pt",
+      "bytes": 1342146286,
+      "entries": 1032,
+      "pickle_metadata_present": true
+    },
+    {
+      "path": "runs\\akm-paper-v2\\last.pt",
+      "bytes": 1342146286,
+      "entries": 1032,
+      "pickle_metadata_present": true
+    },
+    {
+      "path": "runs\\akm-freeze01\\pretrain-run\\best.pt",
+      "bytes": 633180172,
+      "entries": 598,
+      "pickle_metadata_present": true
+    },
+    {
+      "path": "runs\\akm-freeze01\\pretrain-run\\last.pt",
+      "bytes": 633180172,
+      "entries": 598,
+      "pickle_metadata_present": true
+    },
+    {
+      "path": "runs\\akm-freeze01\\sft-run\\best.pt",
+      "bytes": 633178188,
+      "entries": 598,
+      "pickle_metadata_present": true
+    },
+    {
+      "path": "runs\\akm-freeze01\\sft-run\\last.pt",
+      "bytes": 633178828,
+      "entries": 598,
+      "pickle_metadata_present": true
+    }
+  ],
+  "DINO_gpu": {
+    "samples": 2135,
+    "peaks": [
+      88.0,
+      100.0,
+      4471.0,
+      6144.0,
+      100.3
+    ],
+    "time_span_hours": 3.000277777777778
+  },
+  "manuscripts": [
+    {
+      "path": "C:\\Users\\Janardhan\\Desktop\\Plant_Disease_Paper.pdf",
+      "bytes": 837233,
+      "sha256": "1ba596520c4f26568385f047576f78d77b0732a675a5ff6eb1d7ba3ebae861ff"
+    },
+    {
+      "path": "C:\\Users\\Janardhan\\Desktop\\Plant_Disease_Paper_Final_Requested_Edit (AutoRecovered).docx",
+      "bytes": 2266657,
+      "sha256": "ffa34b68c0f796ac7c5fb27fcf744af6692519672bab7c93fc2f736ce3db9c3c"
+    },
+    {
+      "path": "C:\\Users\\Janardhan\\Downloads\\Plant_Disease_ERP_Formatted1.docx",
+      "bytes": 1981752,
+      "sha256": "b2a76e478168b9da6799b55200b5e76abcf2c9419d890ccd48430649055121ad"
+    },
+    {
+      "path": "C:\\Users\\Janardhan\\Downloads\\Plant_Disease_Paper.docx",
+      "bytes": 472260,
+      "sha256": "71db05bd9ae25fd183893ab6e92112726362c37a93d14029ad08bdd7a15d0bca"
+    },
+    {
+      "path": "C:\\Users\\Janardhan\\Downloads\\Plant_Disease_Research_Capstone_Interfaces.docx",
+      "bytes": 1098186,
+      "sha256": "79c99b342f5ffb2b5184fbedce16335de477f67e5e5e9db1de3471c1c9865b54"
+    },
+    {
+      "path": "C:\\Users\\Janardhan\\Downloads\\Plant_Disease_Research_Capstone_Interfaces.pdf",
+      "bytes": 1785517,
+      "sha256": "90f2febe5c15655f4474922cc7e0ad87d98e50890008f9a84baaa148a5d68844"
+    }
+  ],
+  "reproduce": "From project root use python reports/MASTER_INDEPENDENT_AUDIT/audit_measure.py, audit_catalog.py, audit_analysis.py and audit_deliver.py in that order (each script in the same directory). Export the generated DOCX using Word ExportAsFixedFormat(17). New live telemetry changes the cutoff."
+}

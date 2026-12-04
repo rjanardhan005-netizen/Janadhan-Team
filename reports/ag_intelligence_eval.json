@@ -1,0 +1,209 @@
+[
+  {
+    "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "mode": "no_rag",
+    "avg_kw_accuracy": 0.5312,
+    "citation_validity_rate": 0.0,
+    "mean_latency_ms": 816.1,
+    "mean_tps": 117.6,
+    "ram_delta_mb": 1280.8,
+    "ram_peak_mb": 1692.6,
+    "vram_peak_alloc_mb": 0.0,
+    "questions": [
+      {
+        "id": "q1",
+        "kw_score": 0.5,
+        "cite_ok": false,
+        "ms": 846.0,
+        "preview": "Apple scab is caused by the fungus *Venturia inaequalis*. To manage it preventively, fungicides are used. The most common and effective prev"
+      },
+      {
+        "id": "q2",
+        "kw_score": 0.75,
+        "cite_ok": false,
+        "ms": 1637.8,
+        "preview": "Bacterial spot in tomato and chili is characterized by the following symptoms:\n\n1. **Leaf Symptoms:**\n   - Yellowing and wilting of leaves.\n"
+      },
+      {
+        "id": "q3",
+        "kw_score": 0.5,
+        "cite_ok": false,
+        "ms": 435.7,
+        "preview": "Potato late blight thrives in cool, wet conditions. It favors areas with high humidity and temperatures between 10-15\u00b0C (50-60\u00b0F). The disea"
+      },
+      {
+        "id": "q4",
+        "kw_score": 0.5,
+        "cite_ok": false,
+        "ms": 587.2,
+        "preview": "For rice in the Kharif season, the recommended soil pH is typically between 6.0 and 7.0. The NPK (nitrogen, phosphorus, potassium) range is "
+      },
+      {
+        "id": "q5",
+        "kw_score": 0.5,
+        "cite_ok": false,
+        "ms": 1646.5,
+        "preview": "To distinguish between nitrogen (N) and iron (Fe) deficiency in leaves, look for the following:\n\n1. **Nitrogen Deficiency:**\n   - **Yellowin"
+      },
+      {
+        "id": "q6",
+        "kw_score": 0.67,
+        "cite_ok": false,
+        "ms": 696.8,
+        "preview": "To reduce foliar blight in tomatoes, manage irrigation by ensuring consistent moisture but avoiding waterlogged conditions. Water the soil d"
+      },
+      {
+        "id": "q7",
+        "kw_score": 0.33,
+        "cite_ok": false,
+        "ms": 218.2,
+        "preview": "Citrus greening (HLB) in oranges is caused by the bacterium Candidatus Liberibacter asiaticus."
+      },
+      {
+        "id": "q8",
+        "kw_score": 0.5,
+        "cite_ok": false,
+        "ms": 460.8,
+        "preview": "For corn gray leaf spot, the recommended chemical dosage for spraying is typically 1-2 ounces per gallon of water. This translates to approx"
+      }
+    ]
+  },
+  {
+    "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "mode": "existing_rag",
+    "avg_kw_accuracy": 0.3542,
+    "citation_validity_rate": 0.0,
+    "mean_latency_ms": 529.4,
+    "mean_tps": 110.1,
+    "ram_delta_mb": 996.6,
+    "ram_peak_mb": 1697.9,
+    "vram_peak_alloc_mb": 0.0,
+    "questions": [
+      {
+        "id": "q1",
+        "kw_score": 0.5,
+        "cite_ok": false,
+        "ms": 447.9,
+        "preview": "Apple scab is caused by the fungus *Venturia inaequalis*. It is managed preventively through the use of fungicides, such as azoxystrobin, ch"
+      },
+      {
+        "id": "q2",
+        "kw_score": 0.75,
+        "cite_ok": false,
+        "ms": 533.0,
+        "preview": "Bacterial spot in tomato and chilli is characterized by:\n- Circular, water-soaked spots on leaves\n- Dark green to black spots on fruits\n- Ba"
+      },
+      {
+        "id": "q3",
+        "kw_score": 0.5,
+        "cite_ok": false,
+        "ms": 451.3,
+        "preview": "Potato late blight thrives in cool, wet conditions. It favors areas with high humidity and temperatures between 10\u00b0C and 15\u00b0C. The disease i"
+      },
+      {
+        "id": "q4",
+        "kw_score": 0.5,
+        "cite_ok": false,
+        "ms": 823.6,
+        "preview": "There is no specific information provided about rice in Kharif regarding soil pH and NPK range. For rice cultivation in Kharif, it is recomm"
+      },
+      {
+        "id": "q5",
+        "kw_score": 0.0,
+        "cite_ok": false,
+        "ms": 545.3,
+        "preview": "Nitrogen deficiency and iron deficiency in leaves can be distinguished by observing the color changes. In nitrogen deficiency, leaves may ap"
+      },
+      {
+        "id": "q6",
+        "kw_score": 0.0,
+        "cite_ok": false,
+        "ms": 651.8,
+        "preview": "Irrigation management for tomato to reduce foliar blight should be moderate and consistent. Avoid overwatering, as it can lead to waterlogge"
+      },
+      {
+        "id": "q7",
+        "kw_score": 0.33,
+        "cite_ok": false,
+        "ms": 261.2,
+        "preview": "Citrus greening (huanglongbing) in oranges is caused by the bacterium Candidatus Liberibacter asiaticus."
+      },
+      {
+        "id": "q8",
+        "kw_score": 0.25,
+        "cite_ok": false,
+        "ms": 521.1,
+        "preview": "I'm sorry, but I don't have the specific chemical dosage information for corn gray leaf spot. The information provided is for apple health a"
+      }
+    ]
+  },
+  {
+    "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "mode": "hybrid_kg",
+    "avg_kw_accuracy": 0.6354,
+    "citation_validity_rate": 0.0,
+    "mean_latency_ms": 638.4,
+    "mean_tps": 100.0,
+    "ram_delta_mb": 1000.6,
+    "ram_peak_mb": 1704.9,
+    "vram_peak_alloc_mb": 0.0,
+    "questions": [
+      {
+        "id": "q1",
+        "kw_score": 0.75,
+        "cite_ok": false,
+        "ms": 811.2,
+        "preview": "Apple scab is caused by the fungus *Venturia inaequalis*. It is managed preventively through the use of fungicides. The pathogen is managed "
+      },
+      {
+        "id": "q2",
+        "kw_score": 0.5,
+        "cite_ok": false,
+        "ms": 768.2,
+        "preview": "The symptoms of bacterial spot in tomato and chilli include:\n- Small, water-soaked, circular to irregular spots (1-3 mm) on the undersurface"
+      },
+      {
+        "id": "q3",
+        "kw_score": 0.25,
+        "cite_ok": false,
+        "ms": 309.3,
+        "preview": "High humidity (above 90%) and average temperatures in the range of 50\u00b0 to 78\u00b0F favor the disease."
+      },
+      {
+        "id": "q4",
+        "kw_score": 1.0,
+        "cite_ok": false,
+        "ms": 494.3,
+        "preview": "The recommended soil pH for rice in Kharif is 5.5\u20137.0, and the recommended NPK range is 100-120:50-60:40-50 kg/ha."
+      },
+      {
+        "id": "q5",
+        "kw_score": 1.0,
+        "cite_ok": false,
+        "ms": 1621.7,
+        "preview": "To distinguish nitrogen deficiency from iron deficiency in leaves, look for the following key symptoms:\n\n**Nitrogen Deficiency:**\n- Intervei"
+      },
+      {
+        "id": "q6",
+        "kw_score": 1.0,
+        "cite_ok": false,
+        "ms": 447.2,
+        "preview": "To reduce foliar blight in tomato, irrigation should be managed by using drip irrigation and avoiding overhead wetting. This helps to reduce"
+      },
+      {
+        "id": "q7",
+        "kw_score": 0.33,
+        "cite_ok": false,
+        "ms": 296.6,
+        "preview": "Citrus greening (huanglongbing) in oranges is caused by the bacterium Candidatus Liberibacter asiaticus."
+      },
+      {
+        "id": "q8",
+        "kw_score": 0.25,
+        "cite_ok": false,
+        "ms": 358.6,
+        "preview": "The information provided does not contain specific chemical dosages for corn gray leaf spot. For accurate dosages, consult a local agricultu"
+      }
+    ]
+  }
+]

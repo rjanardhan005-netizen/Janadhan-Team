@@ -1,0 +1,45 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "bf16_supported": true,
+  "benchmarks": [
+    {
+      "variant": "6_enc_6_dec_768_rope_budget1024",
+      "trainable_parameters": 111823872,
+      "status": "ok",
+      "token_budget": 1024,
+      "optimizer_steps": 3,
+      "tokens_processed": 2664,
+      "tokens_per_sec": 6732.1,
+      "cuda_peak_allocated_mib": 1815.6,
+      "cuda_peak_reserved_mib": 2008.0,
+      "sampled_total_gpu_peak_mib": 2312,
+      "vram_headroom_6gb_mib": 3829
+    },
+    {
+      "variant": "6_enc_6_dec_768_rope_budget2048",
+      "trainable_parameters": 111823872,
+      "status": "ok",
+      "token_budget": 2048,
+      "optimizer_steps": 2,
+      "tokens_processed": 2664,
+      "tokens_per_sec": 8672.9,
+      "cuda_peak_allocated_mib": 1910.3,
+      "cuda_peak_reserved_mib": 2228.0,
+      "sampled_total_gpu_peak_mib": 2532,
+      "vram_headroom_6gb_mib": 3609
+    },
+    {
+      "variant": "12_enc_12_dec_768_rope_budget512",
+      "trainable_parameters": 211061760,
+      "status": "ok",
+      "token_budget": 512,
+      "optimizer_steps": 5,
+      "tokens_processed": 2220,
+      "tokens_per_sec": 2185.1,
+      "cuda_peak_allocated_mib": 3309.1,
+      "cuda_peak_reserved_mib": 3660.0,
+      "sampled_total_gpu_peak_mib": 3964,
+      "vram_headroom_6gb_mib": 2177
+    }
+  ]
+}

@@ -1,0 +1,591 @@
+{
+  "archive_derived": {
+    "correct": 3273,
+    "within_one": 3350
+  },
+  "archive_sha256": "0315954faec6801db43bb34ec4d1e09473294420984165a522a1245169430cae",
+  "audit_sample_severity": {
+    "critical": 1,
+    "missing": 25
+  },
+  "audit_sample_sha_matches": {
+    "research/samples/apple/diseased_apple_scab.jpg": [
+      [
+        "test",
+        "img_0000003"
+      ]
+    ],
+    "research/samples/apple/healthy_healthy.jpg": [
+      [
+        "test",
+        "img_0001527"
+      ]
+    ],
+    "research/samples/chilli/diseased_bacterial_spot.jpg": [
+      [
+        "test",
+        "img_0019244"
+      ]
+    ],
+    "research/samples/chilli/healthy_healthy.jpg": [
+      [
+        "test",
+        "img_0020244"
+      ]
+    ],
+    "research/samples/corn/diseased_gray_leaf_spot.jpg": [
+      [
+        "test",
+        "img_0003165"
+      ]
+    ],
+    "research/samples/corn/healthy_healthy.jpg": [
+      [
+        "test",
+        "img_0004873"
+      ]
+    ],
+    "research/samples/cotton/diseased_bacterial_blight.jpg": [
+      [
+        "test",
+        "img_0050813"
+      ]
+    ],
+    "research/samples/cotton/healthy_healthy.jpg": [
+      [
+        "test",
+        "img_0051001"
+      ]
+    ],
+    "research/samples/grape/diseased_black_rot.jpg": [
+      [
+        "test",
+        "img_0007028"
+      ]
+    ],
+    "research/samples/grape/healthy_healthy.jpg": [
+      [
+        "test",
+        "img_0009582"
+      ]
+    ],
+    "research/samples/groundnut/diseased_alternaria_leaf_spot.jpg": [
+      [
+        "test",
+        "img_0063645"
+      ]
+    ],
+    "research/samples/groundnut/healthy_healthy.jpg": [
+      [
+        "test",
+        "img_0064090"
+      ]
+    ],
+    "research/samples/orange/diseased_huanglongbing.jpg": [
+      [
+        "test",
+        "img_0011079"
+      ]
+    ],
+    "research/samples/orange/healthy_healthy.jpg": [
+      [
+        "test",
+        "img_0088027"
+      ]
+    ],
+    "research/samples/peach/diseased_bacterial_spot.jpg": [
+      [
+        "test",
+        "img_0016599"
+      ]
+    ],
+    "research/samples/peach/healthy_healthy.jpg": [
+      [
+        "test",
+        "img_0018888"
+      ]
+    ],
+    "research/samples/potato/diseased_early_blight.jpg": [
+      [
+        "test",
+        "img_0021725"
+      ]
+    ],
+    "research/samples/potato/healthy_healthy.jpg": [
+      [
+        "test",
+        "img_0022724"
+      ]
+    ],
+    "research/samples/rice/diseased_brown_spot.jpg": [
+      [
+        "test",
+        "img_0051822"
+      ]
+    ],
+    "research/samples/rice/healthy_healthy.jpg": [
+      [
+        "test",
+        "img_0057929"
+      ]
+    ],
+    "research/samples/soybean/diseased_bacterial_blight.jpg": [
+      [
+        "test",
+        "img_0087660"
+      ]
+    ],
+    "research/samples/soybean/healthy_healthy.jpg": [
+      [
+        "test",
+        "img_0023871"
+      ]
+    ],
+    "research/samples/strawberry/diseased_leaf_scorch.jpg": [
+      [
+        "test",
+        "img_0029421"
+      ]
+    ],
+    "research/samples/strawberry/healthy_healthy.jpg": [
+      [
+        "test",
+        "img_0028964"
+      ]
+    ],
+    "research/samples/tomato/diseased_bacterial_spot.jpg": [
+      [
+        "test",
+        "img_0030526"
+      ]
+    ],
+    "research/samples/tomato/healthy_healthy.jpg": [
+      [
+        "test",
+        "img_0033662"
+      ]
+    ]
+  },
+  "cross_split_shared_distinct_keys": {
+    "train vs test": {
+      "dhash": 0,
+      "dup_group_id": 0,
+      "id": 0,
+      "processed_sha256": 0,
+      "sha256": 0
+    },
+    "train vs val": {
+      "dhash": 0,
+      "dup_group_id": 0,
+      "id": 0,
+      "processed_sha256": 0,
+      "sha256": 0
+    },
+    "val vs test": {
+      "dhash": 0,
+      "dup_group_id": 0,
+      "id": 0,
+      "processed_sha256": 0,
+      "sha256": 0
+    }
+  },
+  "test": {
+    "always_zero_accuracy": 0.9259369422962522,
+    "by_source": {
+      "HF_AgML_COLD_Chili": {
+        "0": 15,
+        "masked": 114
+      },
+      "HF_AgML_Cotton": {
+        "0": 20,
+        "masked": 111
+      },
+      "HF_AgML_Cotton_BD2": {
+        "0": 40,
+        "masked": 278
+      },
+      "HF_AgML_Dhan_Shomadhan": {
+        "masked": 140
+      },
+      "HF_AgML_Grape": {
+        "0": 52,
+        "masked": 151
+      },
+      "HF_AgML_Groundnut": {
+        "0": 90,
+        "masked": 164
+      },
+      "HF_AgML_Potato": {
+        "0": 36,
+        "masked": 422
+      },
+      "HF_AgML_Rice_BD": {
+        "0": 10,
+        "masked": 35
+      },
+      "HF_AgML_Rice_India": {
+        "masked": 682
+      },
+      "HF_AgML_TOM2024": {
+        "0": 199,
+        "masked": 1008
+      },
+      "HF_Apple_PP2021": {
+        "0": 85,
+        "masked": 225
+      },
+      "Mendeley_Cotton_Severity": {
+        "0": 117,
+        "1": 14,
+        "2": 11,
+        "4": 7
+      },
+      "Mendeley_Rice_Sheath_Severity": {
+        "0": 24,
+        "1": 110,
+        "2": 53,
+        "3": 39,
+        "4": 15
+      },
+      "Mendeley_Soybean_Disease": {
+        "0": 14,
+        "masked": 57
+      },
+      "PlantDoc": {
+        "0": 81,
+        "masked": 229
+      },
+      "PlantVillage": {
+        "0": 1800,
+        "masked": 5187
+      },
+      "Zenodo_Chili_Cercospora": {
+        "masked": 175
+      },
+      "Zenodo_Chili_Yellow": {
+        "0": 481,
+        "masked": 417
+      },
+      "Zenodo_CitrusUAT": {
+        "0": 9,
+        "masked": 20
+      },
+      "Zenodo_FieldVitis": {
+        "0": 24,
+        "masked": 57
+      },
+      "Zenodo_SmartBerry": {
+        "0": 16,
+        "masked": 106
+      }
+    },
+    "distinct_nonempty_keys": {
+      "dhash": 12553,
+      "dup_group_id": 11850,
+      "id": 12940,
+      "processed_sha256": 12940,
+      "sha256": 12940
+    },
+    "graded_by_disease": {
+      "cotton/bacterial_blight": {
+        "1": 10,
+        "2": 7,
+        "4": 3
+      },
+      "cotton/fusarium_wilt": {
+        "1": 2,
+        "2": 3,
+        "4": 2
+      },
+      "cotton/leaf_curl_virus": {
+        "1": 2,
+        "2": 1,
+        "4": 2
+      },
+      "rice/sheath_blight": {
+        "1": 110,
+        "2": 53,
+        "3": 39,
+        "4": 15
+      }
+    },
+    "graded_diseased": 249,
+    "n": 12940,
+    "sha256": "5ef92f90c65f63e3a9de10f86cf51d4bae92745b861b6aca1d8ea063b78be19d",
+    "stage_counts": {
+      "0": 3113,
+      "1": 124,
+      "2": 64,
+      "3": 39,
+      "4": 22,
+      "masked": 9578
+    },
+    "unrecognized_nonblank": {}
+  },
+  "train": {
+    "always_zero_accuracy": 0.9335078534031414,
+    "by_source": {
+      "HF_AgML_COLD_Chili": {
+        "0": 42,
+        "masked": 215
+      },
+      "HF_AgML_Cotton": {
+        "0": 123,
+        "masked": 752
+      },
+      "HF_AgML_Cotton_BD2": {
+        "0": 172,
+        "masked": 1323
+      },
+      "HF_AgML_Dhan_Shomadhan": {
+        "masked": 820
+      },
+      "HF_AgML_Grape": {
+        "0": 810,
+        "masked": 1166
+      },
+      "HF_AgML_Groundnut": {
+        "0": 420,
+        "masked": 765
+      },
+      "HF_AgML_Potato": {
+        "0": 133,
+        "masked": 1971
+      },
+      "HF_AgML_Rice_BD": {
+        "0": 576,
+        "masked": 2053
+      },
+      "HF_AgML_Rice_India": {
+        "masked": 3390
+      },
+      "HF_AgML_TOM2024": {
+        "0": 930,
+        "masked": 4910
+      },
+      "HF_Apple_PP2021": {
+        "0": 396,
+        "masked": 1044
+      },
+      "Mendeley_Cotton_Severity": {
+        "0": 565,
+        "1": 53,
+        "2": 51,
+        "4": 27
+      },
+      "Mendeley_Rice_Sheath_Severity": {
+        "0": 109,
+        "1": 513,
+        "2": 246,
+        "3": 185,
+        "4": 68
+      },
+      "Mendeley_Soybean_Disease": {
+        "0": 68,
+        "masked": 257
+      },
+      "PlantDoc": {
+        "0": 394,
+        "masked": 1131
+      },
+      "PlantVillage": {
+        "0": 8751,
+        "masked": 25996
+      },
+      "Zenodo_Chili_Cercospora": {
+        "masked": 1191
+      },
+      "Zenodo_Chili_Yellow": {
+        "0": 2293,
+        "masked": 2448
+      },
+      "Zenodo_CitrusUAT": {
+        "0": 86,
+        "masked": 823
+      },
+      "Zenodo_FieldVitis": {
+        "0": 110,
+        "masked": 263
+      },
+      "Zenodo_SmartBerry": {
+        "0": 69,
+        "masked": 495
+      }
+    },
+    "distinct_nonempty_keys": {
+      "dhash": 65178,
+      "dup_group_id": 53952,
+      "id": 68203,
+      "processed_sha256": 68203,
+      "sha256": 68203
+    },
+    "graded_by_disease": {
+      "cotton/bacterial_blight": {
+        "1": 33,
+        "2": 36,
+        "4": 13
+      },
+      "cotton/fusarium_wilt": {
+        "1": 15,
+        "2": 12,
+        "4": 7
+      },
+      "cotton/leaf_curl_virus": {
+        "1": 5,
+        "2": 3,
+        "4": 7
+      },
+      "rice/sheath_blight": {
+        "1": 513,
+        "2": 246,
+        "3": 185,
+        "4": 68
+      }
+    },
+    "graded_diseased": 1143,
+    "n": 68203,
+    "sha256": "5e4fad5ea115ba3cd0664f8ea5448d6edaf7fd260618a71909e5e9777f56e91c",
+    "stage_counts": {
+      "0": 16047,
+      "1": 566,
+      "2": 297,
+      "3": 185,
+      "4": 95,
+      "masked": 51013
+    },
+    "unrecognized_nonblank": {}
+  },
+  "val": {
+    "always_zero_accuracy": 0.9274025587622732,
+    "by_source": {
+      "HF_AgML_COLD_Chili": {
+        "0": 12,
+        "masked": 133
+      },
+      "HF_AgML_Cotton": {
+        "0": 31,
+        "masked": 112
+      },
+      "HF_AgML_Cotton_BD2": {
+        "0": 40,
+        "masked": 279
+      },
+      "HF_AgML_Dhan_Shomadhan": {
+        "masked": 146
+      },
+      "HF_AgML_Grape": {
+        "0": 65,
+        "masked": 149
+      },
+      "HF_AgML_Groundnut": {
+        "0": 90,
+        "masked": 166
+      },
+      "HF_AgML_Potato": {
+        "0": 30,
+        "masked": 429
+      },
+      "HF_AgML_Rice_BD": {
+        "0": 10,
+        "masked": 33
+      },
+      "HF_AgML_Rice_India": {
+        "masked": 680
+      },
+      "HF_AgML_TOM2024": {
+        "0": 190,
+        "masked": 1051
+      },
+      "HF_Apple_PP2021": {
+        "0": 85,
+        "masked": 225
+      },
+      "Mendeley_Cotton_Severity": {
+        "0": 107,
+        "1": 11,
+        "2": 10,
+        "4": 7
+      },
+      "Mendeley_Rice_Sheath_Severity": {
+        "0": 24,
+        "1": 109,
+        "2": 53,
+        "3": 39,
+        "4": 15
+      },
+      "Mendeley_Soybean_Disease": {
+        "0": 14,
+        "masked": 56
+      },
+      "PlantDoc": {
+        "0": 81,
+        "masked": 219
+      },
+      "PlantVillage": {
+        "0": 1793,
+        "masked": 5143
+      },
+      "Zenodo_Chili_Cercospora": {
+        "masked": 156
+      },
+      "Zenodo_Chili_Yellow": {
+        "0": 501,
+        "masked": 418
+      },
+      "Zenodo_CitrusUAT": {
+        "0": 5,
+        "masked": 10
+      },
+      "Zenodo_FieldVitis": {
+        "0": 24,
+        "masked": 57
+      },
+      "Zenodo_SmartBerry": {
+        "0": 15,
+        "masked": 106
+      }
+    },
+    "distinct_nonempty_keys": {
+      "dhash": 12560,
+      "dup_group_id": 11830,
+      "id": 12929,
+      "processed_sha256": 12929,
+      "sha256": 12929
+    },
+    "graded_by_disease": {
+      "cotton/bacterial_blight": {
+        "1": 7,
+        "2": 7,
+        "4": 3
+      },
+      "cotton/fusarium_wilt": {
+        "1": 2,
+        "2": 2,
+        "4": 2
+      },
+      "cotton/leaf_curl_virus": {
+        "1": 2,
+        "2": 1,
+        "4": 2
+      },
+      "rice/sheath_blight": {
+        "1": 109,
+        "2": 53,
+        "3": 39,
+        "4": 15
+      }
+    },
+    "graded_diseased": 244,
+    "n": 12929,
+    "sha256": "1bea83bec8ff37af892f81fd145fecfa422e6914cf6e16a5a008b4639d37728d",
+    "stage_counts": {
+      "0": 3117,
+      "1": 120,
+      "2": 63,
+      "3": 39,
+      "4": 22,
+      "masked": 9568
+    },
+    "unrecognized_nonblank": {}
+  }
+}

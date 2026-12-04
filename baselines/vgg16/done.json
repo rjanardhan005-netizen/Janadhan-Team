@@ -1,0 +1,18 @@
+{
+  "model_key": "vgg16",
+  "paper_name": "VGG16",
+  "epochs_trained": 5,
+  "params_m": 134.703,
+  "trainable_parameters": 134703020,
+  "micro_batch": 32,
+  "accumulation": 1,
+  "t1_39_acc_pct": 95.532,
+  "t1_39_macro_f1_pct": 95.036,
+  "t2_108_acc_pct": 93.903,
+  "t2_108_macro_prec_pct": 84.35,
+  "t2_108_macro_rec_pct": 83.926,
+  "t2_108_macro_f1_pct": 83.203,
+  "latency_ms": 10.594,
+  "peak_gpu_mib": 5576.0,
+  "duration_s": 4494.5
+}

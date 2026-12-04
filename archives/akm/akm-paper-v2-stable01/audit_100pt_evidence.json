@@ -1,0 +1,119 @@
+{
+  "architecture": {
+    "params_unrepaired": 111823872,
+    "params_repaired_qknorm": 111826176,
+    "qknorm_overhead_params": 2304,
+    "weight_tied": true,
+    "encoder_layers": 6,
+    "decoder_layers": 6,
+    "width": 768,
+    "heads": 12,
+    "head_dim": 64,
+    "res_proj_init_std": 0.004078,
+    "q_proj_init_std": 0.019979,
+    "encoder_conditioning_max_diff": 2.5853
+  },
+  "tokenizer": {
+    "vocab_size": 16384,
+    "bos_id": 1,
+    "eos_id": 2,
+    "pad_id": 0,
+    "roundtrip_exact": true,
+    "agri_fragmentation": {
+      "photosynthesis": {
+        "tokens": [
+          "ph",
+          "ot",
+          "os",
+          "ynt",
+          "hesis"
+        ],
+        "n_subwords": 5
+      },
+      "Phytophthora infestans": {
+        "tokens": [
+          "Ph",
+          "yt",
+          "oph",
+          "thora",
+          "\u0120infest",
+          "ans"
+        ],
+        "n_subwords": 6
+      },
+      "Magnaporthe oryzae": {
+        "tokens": [
+          "M",
+          "ag",
+          "na",
+          "port",
+          "he",
+          "\u0120or",
+          "y",
+          "z",
+          "ae"
+        ],
+        "n_subwords": 9
+      },
+      "huanglongbing": {
+        "tokens": [
+          "hu",
+          "ang",
+          "long",
+          "bing"
+        ],
+        "n_subwords": 4
+      },
+      "powdery mildew": {
+        "tokens": [
+          "p",
+          "ow",
+          "d",
+          "ery",
+          "\u0120mildew"
+        ],
+        "n_subwords": 5
+      },
+      "Fusarium oxysporum": {
+        "tokens": [
+          "F",
+          "us",
+          "arium",
+          "\u0120ox",
+          "ys",
+          "por",
+          "um"
+        ],
+        "n_subwords": 7
+      },
+      "integrated pest management": {
+        "tokens": [
+          "inte",
+          "grated",
+          "\u0120pest",
+          "\u0120management"
+        ],
+        "n_subwords": 4
+      },
+      "nitrogen deficiency": {
+        "tokens": [
+          "n",
+          "itrogen",
+          "\u0120deficiency"
+        ],
+        "n_subwords": 3
+      }
+    }
+  },
+  "dataset_audit": {
+    "val_rows": 9900,
+    "val_agri_relevance_pct": 42.51,
+    "mr_potato_head_hits_in_val": 10,
+    "uniform_ce_loss": 9.7041,
+    "sample_unigram_ce_loss": 6.2731
+  },
+  "system": {
+    "ram_total_gib": 15.71,
+    "ram_avail_gib": 1.86
+  }
+}

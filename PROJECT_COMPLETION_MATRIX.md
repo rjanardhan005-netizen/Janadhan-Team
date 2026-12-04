@@ -1,34 +1,15 @@
-# Project Completion Matrix — PhytoSim AI
+# PhytoSim AI — Project Completion Matrix
 
-**Assessment Date:** 2026-12-03
-**Scope:** Model-independent GitHub release (`./PhytoSim-AI`)
-
-## 1. Per-Module Acceptance Matrix
-
-| Module | Total Criteria | Verified Completed | Partial | Missing | Failed Tests | Deferred Model Reqs | Completion % | Supporting Evidence | Remaining Work |
-|---|---:|---:|---:|---:|---:|---:|---:|---|---|
-| Landing page & Auth (Register, Login, Recovery) | 6 | 6 | 0 | 0 | 0 | 0 | 100.0% | `security_audit.py` (Controls 07–14, 21), `e2e/application.spec.ts` | None |
-| Dashboard, Navigation, Notifications & Settings | 4 | 4 | 0 | 0 | 0 | 0 | 100.0% | `e2e/application.spec.ts`, `validation/dashboard.png`, `mobile.png` | None |
-| Farm, Field Management & Offline Field Map | 4 | 4 | 0 | 0 | 0 | 0 | 100.0% | `test_fieldwork.py`, `e2e/field.spec.ts` | None |
-| Image Scanner, Preprocessing & Scan History | 5 | 5 | 0 | 0 | 0 | 0 | 100.0% | `test_fieldwork.py`, `security_audit.py` (Control 16), `e2e/field.spec.ts` | Physical mobile camera test |
-| Diagnosis & Severity Interfaces | 2 | 2 | 0 | 0 | 0 | 1 (CVDDM weights) | 100.0% (UI/disabled) | `backend/gateway.py`, `test_contracts.py` | Attach trained CVDDM adapter |
-| Soil, Environment & Weather Forecast/Fallback | 5 | 5 | 0 | 0 | 0 | 0 | 100.0% | `test_fieldwork.py` (`test_weather_offline`), `APPLICATION_VALIDATION.json` | None |
-| Risk, Treatment, Prevention & Illustrative Simulator | 4 | 4 | 0 | 0 | 0 | 2 (MCCE, DPSM) | 100.0% (non-model) | `test_fieldwork.py` (`test_illustrative_math`), `e2e/field.spec.ts` | Prospective field calibration |
-| Knowledge Library, Crops (13) & Diseases (114) | 4 | 4 | 0 | 0 | 0 | 1 (AKM LLM) | 100.0% (search) | `resources/references.json` (646 refs), `test_fieldwork.py` | Attach AKM adapter |
-| Research Lab, Experimental Results & Model Center | 4 | 4 | 0 | 0 | 0 | 4 (live adapters) | 100.0% (contracts) | `research/`, `models/*/manifest.json`, `test_contracts.py` | Attach trained weights |
-| Reporting (PDF/CSV/JSON + Queue), Admin & Diagnostics | 4 | 4 | 0 | 0 | 0 | 0 | 100.0% | `test_fieldwork.py`, `security_audit.py` (Controls 05, 18, 19) | None |
-| Windows Deployment, Backup & Restore | 4 | 4 | 0 | 0 | 0 | 0 | 100.0% | `test_operations.py` | Live Docker & PostgreSQL tests |
-| Documentation, Security & GitHub CI | 5 | 5 | 0 | 0 | 0 | 0 | 100.0% | `.github/workflows/ci.yml`, `SECURITY_VALIDATION.json` (66/66) | External human pentest |
-
-## 2. Aggregate Completion Summary (Transparent Denominators)
-
-1. **Model-independent application implementation:** **34 / 34** modules = **100.0%**
-2. **Model-independent application validation:**
-   - Automated suite on Windows/SQLite/Edge: **80 / 80** checks (`11` pytest + `66` security assertions + `3` Playwright E2E) = **100.0%**
-   - Including unverified infrastructure/hardware targets (`PostgreSQL live`, `Docker runtime`, `physical mobile camera`, `external human pentest`): **80 / 84** = **95.2%**
-3. **Security readiness:** **66 / 66** automated assertions passed (**100.0%** automated controls; external human penetration test pending).
-4. **Documentation completion:** **21 / 21** required documents present and verified = **100.0%**.
-5. **GitHub release readiness:** **10 / 10** release gates verified = **100.0%** (pending owner's initial `git push` to a private repository).
-6. **AI model integration (live weights in `PhytoSim-AI`):** **0 / 4** live inference adapters enabled = **0.0%** (intentionally deferred; `4 / 4` v1.0 wire contracts & `5 / 5` manifests implemented = **100.0%** contract readiness).
-7. **Overall research project completion:**
-   - Combined deliverables (`34` non-model modules + `4` live AI model integrations + `4` unverified infra/prospective validations = `42` total): **34 / 42 = 81.0%**.
+| Area | Component | Status | Verification Evidence |
+|---|---|---|---|
+| **Vision** | PaperCVDDM (108 classes / 13 crops) | **Complete** | `94.5209%` archived, `94.4977%` reproduced, `26/26` local RTX 4050 samples |
+| **Severity** | 5-Stage CORAL + Reliability Flag | **Complete (with limitation)** | `severity_level == severity_stage`; `68.27% -> 70.28%` experimental; `severity_reliable=false` flagged |
+| **Baselines** | 8 Vision Architectures | **Complete** | Metrics/configs in `baselines/`; `.pt` hashes in `baselines/baseline_weights_index.json` |
+| **Causal** | BayesianMCCE | **Complete (hypothesis)** | 7 posteriors summing to 1.0, `observed_mask` missingness |
+| **Progression** | ContextMarkovDPSM + Persistence Fallback | **Complete (caveat)** | `persistence_fallback` surfaced as `recommended_mode` |
+| **Environment** | ValidatedEnvVector | **Complete** | Physical bounds + zero fabrication (`422` on invalid) |
+| **Treatment** | Deterministic Catalog Retrieval | **Complete** | 646 refs / 13 crops / 114 pairs; `dosages_generated=false` |
+| **Knowledge Graph** | SQLite KG + FTS5 (`ag_kg.sqlite`) | **Complete** | `6,425` docs, `853` entities, `2,170` relations |
+| **Local SLM (AKM)** | `Qwen3.5-2B-Q4_K_M.gguf` + 4/6/8-12/16+ GB Profiles | **Complete** | Embedded `llama-cpp-python` + `/api/chat/{id}/stream` + non-LLM fallback |
+| **Frontend & E2E** | Next.js (35 pages) + Playwright | **Complete** | `npm run build` 35/35; Playwright Chromium E2E |
+| **Non-LLM Fallback** | `PHYTOSIM_DISABLE_LLM=1` / CPU `.venv` | **Complete** | `50 passed, 5 skipped` in CPU `.venv` |

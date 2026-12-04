@@ -1,0 +1,1305 @@
+{
+  "sha256": "08f88cc1219959bf2465fc4d41e8e420b46dd0ee3c74423bf32d02db6dbc3ea4",
+  "rows": [
+    {
+      "sample": {
+        "crop": "apple",
+        "kind": "diseased",
+        "disease": "apple_scab",
+        "severity": "",
+        "relative_path": "research/samples/apple/diseased_apple_scab.jpg"
+      },
+      "prediction": {
+        "crop": "apple",
+        "disease": "apple_scab",
+        "confidence": 0.9477,
+        "top2_margin": 0.9211,
+        "abstained": false,
+        "uncertainty_reason": null,
+        "top3": [
+          {
+            "crop": "apple",
+            "disease": "apple_scab",
+            "probability": 0.9477
+          },
+          {
+            "crop": "apple",
+            "disease": "complex_disease",
+            "probability": 0.0266
+          },
+          {
+            "crop": "apple",
+            "disease": "healthy",
+            "probability": 0.0122
+          }
+        ],
+        "severity_source": "original",
+        "severity_level": 0,
+        "severity_stage": "0/4 (healthy)",
+        "severity_grade": "healthy",
+        "severity_fraction": 0.0104,
+        "severity_stage_probs": [
+          0.9614,
+          0.0358,
+          0.0026,
+          0.0001,
+          0.0001
+        ],
+        "severity_reliable": false,
+        "severity_note": "Severity withheld. The image classification is uncertain or the raw ordinal grade is unverified for this specimen. Obtain a separate field assessment.",
+        "used_environment": false,
+        "note": "Visual CVDDM screening estimate (not a confirmed laboratory diagnosis)."
+      }
+    },
+    {
+      "sample": {
+        "crop": "apple",
+        "kind": "healthy",
+        "disease": "healthy",
+        "severity": "",
+        "relative_path": "research/samples/apple/healthy_healthy.jpg"
+      },
+      "prediction": {
+        "crop": "apple",
+        "disease": "healthy",
+        "confidence": 0.9547,
+        "top2_margin": 0.9198,
+        "abstained": false,
+        "uncertainty_reason": null,
+        "top3": [
+          {
+            "crop": "apple",
+            "disease": "healthy",
+            "probability": 0.9547
+          },
+          {
+            "crop": "peach",
+            "disease": "healthy",
+            "probability": 0.0349
+          },
+          {
+            "crop": "soybean",
+            "disease": "healthy",
+            "probability": 0.0032
+          }
+        ],
+        "severity_source": "original",
+        "severity_level": 0,
+        "severity_stage": "0/4 (healthy)",
+        "severity_grade": "healthy",
+        "severity_fraction": 0.0,
+        "severity_stage_probs": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "severity_reliable": true,
+        "severity_note": null,
+        "used_environment": false,
+        "note": "Visual CVDDM screening estimate (not a confirmed laboratory diagnosis)."
+      }
+    },
+    {
+      "sample": {
+        "crop": "chilli",
+        "kind": "diseased",
+        "disease": "bacterial_spot",
+        "severity": "",
+        "relative_path": "research/samples/chilli/diseased_bacterial_spot.jpg"
+      },
+      "prediction": {
+        "crop": "chilli",
+        "disease": "bacterial_spot",
+        "confidence": 0.9705,
+        "top2_margin": 0.9545,
+        "abstained": false,
+        "uncertainty_reason": null,
+        "top3": [
+          {
+            "crop": "chilli",
+            "disease": "bacterial_spot",
+            "probability": 0.9705
+          },
+          {
+            "crop": "chilli",
+            "disease": "healthy",
+            "probability": 0.016
+          },
+          {
+            "crop": "apple",
+            "disease": "black_rot",
+            "probability": 0.0084
+          }
+        ],
+        "severity_source": "original",
+        "severity_level": 0,
+        "severity_stage": "0/4 (healthy)",
+        "severity_grade": "healthy",
+        "severity_fraction": 0.0008,
+        "severity_stage_probs": [
+          0.9979,
+          0.0016,
+          0.0002,
+          0.0,
+          0.0003
+        ],
+        "severity_reliable": false,
+        "severity_note": "Severity withheld. The image classification is uncertain or the raw ordinal grade is unverified for this specimen. Obtain a separate field assessment.",
+        "used_environment": false,
+        "note": "Visual CVDDM screening estimate (not a confirmed laboratory diagnosis)."
+      }
+    },
+    {
+      "sample": {
+        "crop": "chilli",
+        "kind": "healthy",
+        "disease": "healthy",
+        "severity": "",
+        "relative_path": "research/samples/chilli/healthy_healthy.jpg"
+      },
+      "prediction": {
+        "crop": "chilli",
+        "disease": "healthy",
+        "confidence": 0.9967,
+        "top2_margin": 0.9951,
+        "abstained": false,
+        "uncertainty_reason": null,
+        "top3": [
+          {
+            "crop": "chilli",
+            "disease": "healthy",
+            "probability": 0.9967
+          },
+          {
+            "crop": "chilli",
+            "disease": "bacterial_spot",
+            "probability": 0.0016
+          },
+          {
+            "crop": "soybean",
+            "disease": "healthy",
+            "probability": 0.001
+          }
+        ],
+        "severity_source": "original",
+        "severity_level": 0,
+        "severity_stage": "0/4 (healthy)",
+        "severity_grade": "healthy",
+        "severity_fraction": 0.0,
+        "severity_stage_probs": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "severity_reliable": true,
+        "severity_note": null,
+        "used_environment": false,
+        "note": "Visual CVDDM screening estimate (not a confirmed laboratory diagnosis)."
+      }
+    },
+    {
+      "sample": {
+        "crop": "corn",
+        "kind": "diseased",
+        "disease": "gray_leaf_spot",
+        "severity": "",
+        "relative_path": "research/samples/corn/diseased_gray_leaf_spot.jpg"
+      },
+      "prediction": {
+        "crop": "corn",
+        "disease": "gray_leaf_spot",
+        "confidence": 0.9105,
+        "top2_margin": 0.8232,
+        "abstained": false,
+        "uncertainty_reason": null,
+        "top3": [
+          {
+            "crop": "corn",
+            "disease": "gray_leaf_spot",
+            "probability": 0.9105
+          },
+          {
+            "crop": "corn",
+            "disease": "northern_leaf_blight",
+            "probability": 0.0874
+          },
+          {
+            "crop": "corn",
+            "disease": "common_rust",
+            "probability": 0.0014
+          }
+        ],
+        "severity_source": "original",
+        "severity_level": 0,
+        "severity_stage": "0/4 (healthy)",
+        "severity_grade": "healthy",
+        "severity_fraction": 0.2149,
+        "severity_stage_probs": [
+          0.5078,
+          0.2325,
+          0.1705,
+          0.071,
+          0.0182
+        ],
+        "severity_reliable": false,
+        "severity_note": "Severity withheld. The image classification is uncertain or the raw ordinal grade is unverified for this specimen. Obtain a separate field assessment.",
+        "used_environment": false,
+        "note": "Visual CVDDM screening estimate (not a confirmed laboratory diagnosis)."
+      }
+    },
+    {
+      "sample": {
+        "crop": "corn",
+        "kind": "healthy",
+        "disease": "healthy",
+        "severity": "",
+        "relative_path": "research/samples/corn/healthy_healthy.jpg"
+      },
+      "prediction": {
+        "crop": "corn",
+        "disease": "healthy",
+        "confidence": 0.9467,
+        "top2_margin": 0.912,
+        "abstained": false,
+        "uncertainty_reason": null,
+        "top3": [
+          {
+            "crop": "corn",
+            "disease": "healthy",
+            "probability": 0.9467
+          },
+          {
+            "crop": "corn",
+            "disease": "maize_stripe",
+            "probability": 0.0347
+          },
+          {
+            "crop": "corn",
+            "disease": "fall_armyworm",
+            "probability": 0.0138
+          }
+        ],
+        "severity_source": "original",
+        "severity_level": 0,
+        "severity_stage": "0/4 (healthy)",
+        "severity_grade": "healthy",
+        "severity_fraction": 0.0,
+        "severity_stage_probs": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "severity_reliable": true,
+        "severity_note": null,
+        "used_environment": false,
+        "note": "Visual CVDDM screening estimate (not a confirmed laboratory diagnosis)."
+      }
+    },
+    {
+      "sample": {
+        "crop": "cotton",
+        "kind": "diseased",
+        "disease": "bacterial_blight",
+        "severity": "critical",
+        "relative_path": "research/samples/cotton/diseased_bacterial_blight.jpg"
+      },
+      "prediction": {
+        "crop": "cotton",
+        "disease": "bacterial_blight",
+        "confidence": 0.7692,
+        "top2_margin": 0.6245,
+        "abstained": false,
+        "uncertainty_reason": null,
+        "top3": [
+          {
+            "crop": "cotton",
+            "disease": "bacterial_blight",
+            "probability": 0.7692
+          },
+          {
+            "crop": "cotton",
+            "disease": "fusarium_wilt",
+            "probability": 0.1447
+          },
+          {
+            "crop": "cotton",
+            "disease": "leaf_reddening",
+            "probability": 0.0089
+          }
+        ],
+        "severity_source": "original",
+        "severity_level": 4,
+        "severity_stage": "4/4 (critical)",
+        "severity_grade": "critical",
+        "severity_fraction": 0.8003,
+        "severity_stage_probs": [
+          0.0008,
+          0.0006,
+          0.2558,
+          0.2824,
+          0.4604
+        ],
+        "severity_reliable": false,
+        "severity_note": "Severity withheld. The image classification is uncertain or the raw ordinal grade is unverified for this specimen. Obtain a separate field assessment.",
+        "used_environment": false,
+        "note": "Visual CVDDM screening estimate (not a confirmed laboratory diagnosis)."
+      }
+    },
+    {
+      "sample": {
+        "crop": "cotton",
+        "kind": "healthy",
+        "disease": "healthy",
+        "severity": "",
+        "relative_path": "research/samples/cotton/healthy_healthy.jpg"
+      },
+      "prediction": {
+        "crop": "cotton",
+        "disease": "healthy",
+        "confidence": 0.9721,
+        "top2_margin": 0.9586,
+        "abstained": false,
+        "uncertainty_reason": null,
+        "top3": [
+          {
+            "crop": "cotton",
+            "disease": "healthy",
+            "probability": 0.9721
+          },
+          {
+            "crop": "cotton",
+            "disease": "fusarium_wilt",
+            "probability": 0.0135
+          },
+          {
+            "crop": "cotton",
+            "disease": "bacterial_blight",
+            "probability": 0.0095
+          }
+        ],
+        "severity_source": "original",
+        "severity_level": 0,
+        "severity_stage": "0/4 (healthy)",
+        "severity_grade": "healthy",
+        "severity_fraction": 0.0001,
+        "severity_stage_probs": [
+          0.9995,
+          0.0004,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "severity_reliable": true,
+        "severity_note": null,
+        "used_environment": false,
+        "note": "Visual CVDDM screening estimate (not a confirmed laboratory diagnosis)."
+      }
+    },
+    {
+      "sample": {
+        "crop": "grape",
+        "kind": "diseased",
+        "disease": "black_rot",
+        "severity": "",
+        "relative_path": "research/samples/grape/diseased_black_rot.jpg"
+      },
+      "prediction": {
+        "crop": "grape",
+        "disease": "black_rot",
+        "confidence": 0.9883,
+        "top2_margin": 0.9826,
+        "abstained": false,
+        "uncertainty_reason": null,
+        "top3": [
+          {
+            "crop": "grape",
+            "disease": "black_rot",
+            "probability": 0.9883
+          },
+          {
+            "crop": "grape",
+            "disease": "esca_black_measles",
+            "probability": 0.0057
+          },
+          {
+            "crop": "grape",
+            "disease": "isariopsis_leaf_spot",
+            "probability": 0.0041
+          }
+        ],
+        "severity_source": "original",
+        "severity_level": 0,
+        "severity_stage": "0/4 (healthy)",
+        "severity_grade": "healthy",
+        "severity_fraction": 0.0049,
+        "severity_stage_probs": [
+          0.9823,
+          0.0165,
+          0.0009,
+          0.0001,
+          0.0003
+        ],
+        "severity_reliable": false,
+        "severity_note": "Severity withheld. The image classification is uncertain or the raw ordinal grade is unverified for this specimen. Obtain a separate field assessment.",
+        "used_environment": false,
+        "note": "Visual CVDDM screening estimate (not a confirmed laboratory diagnosis)."
+      }
+    },
+    {
+      "sample": {
+        "crop": "grape",
+        "kind": "healthy",
+        "disease": "healthy",
+        "severity": "",
+        "relative_path": "research/samples/grape/healthy_healthy.jpg"
+      },
+      "prediction": {
+        "crop": "grape",
+        "disease": "healthy",
+        "confidence": 0.9771,
+        "top2_margin": 0.9695,
+        "abstained": false,
+        "uncertainty_reason": null,
+        "top3": [
+          {
+            "crop": "grape",
+            "disease": "healthy",
+            "probability": 0.9771
+          },
+          {
+            "crop": "strawberry",
+            "disease": "healthy",
+            "probability": 0.0076
+          },
+          {
+            "crop": "grape",
+            "disease": "black_rot",
+            "probability": 0.0022
+          }
+        ],
+        "severity_source": "original",
+        "severity_level": 0,
+        "severity_stage": "0/4 (healthy)",
+        "severity_grade": "healthy",
+        "severity_fraction": 0.0,
+        "severity_stage_probs": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "severity_reliable": true,
+        "severity_note": null,
+        "used_environment": false,
+        "note": "Visual CVDDM screening estimate (not a confirmed laboratory diagnosis)."
+      }
+    },
+    {
+      "sample": {
+        "crop": "groundnut",
+        "kind": "diseased",
+        "disease": "alternaria_leaf_spot",
+        "severity": "",
+        "relative_path": "research/samples/groundnut/diseased_alternaria_leaf_spot.jpg"
+      },
+      "prediction": {
+        "crop": "groundnut",
+        "disease": "alternaria_leaf_spot",
+        "confidence": 0.9886,
+        "top2_margin": 0.987,
+        "abstained": false,
+        "uncertainty_reason": null,
+        "top3": [
+          {
+            "crop": "groundnut",
+            "disease": "alternaria_leaf_spot",
+            "probability": 0.9886
+          },
+          {
+            "crop": "apple",
+            "disease": "cedar_apple_rust",
+            "probability": 0.0016
+          },
+          {
+            "crop": "cotton",
+            "disease": "leaf_reddening",
+            "probability": 0.0011
+          }
+        ],
+        "severity_source": "original",
+        "severity_level": 0,
+        "severity_stage": "0/4 (healthy)",
+        "severity_grade": "healthy",
+        "severity_fraction": 0.1041,
+        "severity_stage_probs": [
+          0.734,
+          0.171,
+          0.0608,
+          0.0131,
+          0.0212
+        ],
+        "severity_reliable": false,
+        "severity_note": "Severity withheld. The image classification is uncertain or the raw ordinal grade is unverified for this specimen. Obtain a separate field assessment.",
+        "used_environment": false,
+        "note": "Visual CVDDM screening estimate (not a confirmed laboratory diagnosis)."
+      }
+    },
+    {
+      "sample": {
+        "crop": "groundnut",
+        "kind": "healthy",
+        "disease": "healthy",
+        "severity": "",
+        "relative_path": "research/samples/groundnut/healthy_healthy.jpg"
+      },
+      "prediction": {
+        "crop": "groundnut",
+        "disease": "healthy",
+        "confidence": 0.9948,
+        "top2_margin": 0.9935,
+        "abstained": false,
+        "uncertainty_reason": null,
+        "top3": [
+          {
+            "crop": "groundnut",
+            "disease": "healthy",
+            "probability": 0.9948
+          },
+          {
+            "crop": "groundnut",
+            "disease": "rosette",
+            "probability": 0.0013
+          },
+          {
+            "crop": "groundnut",
+            "disease": "leaf_spot",
+            "probability": 0.0008
+          }
+        ],
+        "severity_source": "original",
+        "severity_level": 0,
+        "severity_stage": "0/4 (healthy)",
+        "severity_grade": "healthy",
+        "severity_fraction": 0.0,
+        "severity_stage_probs": [
+          0.9999,
+          0.0001,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "severity_reliable": true,
+        "severity_note": null,
+        "used_environment": false,
+        "note": "Visual CVDDM screening estimate (not a confirmed laboratory diagnosis)."
+      }
+    },
+    {
+      "sample": {
+        "crop": "orange",
+        "kind": "diseased",
+        "disease": "huanglongbing",
+        "severity": "",
+        "relative_path": "research/samples/orange/diseased_huanglongbing.jpg"
+      },
+      "prediction": {
+        "crop": "orange",
+        "disease": "huanglongbing",
+        "confidence": 0.9985,
+        "top2_margin": 0.9977,
+        "abstained": false,
+        "uncertainty_reason": null,
+        "top3": [
+          {
+            "crop": "orange",
+            "disease": "huanglongbing",
+            "probability": 0.9985
+          },
+          {
+            "crop": "tomato",
+            "disease": "yellow_leaf_curl_virus",
+            "probability": 0.0008
+          },
+          {
+            "crop": "orange",
+            "disease": "red_scale_sequelae",
+            "probability": 0.0001
+          }
+        ],
+        "severity_source": "original",
+        "severity_level": 0,
+        "severity_stage": "0/4 (healthy)",
+        "severity_grade": "healthy",
+        "severity_fraction": 0.0022,
+        "severity_stage_probs": [
+          0.9929,
+          0.0062,
+          0.0004,
+          0.0002,
+          0.0003
+        ],
+        "severity_reliable": false,
+        "severity_note": "Severity withheld. The image classification is uncertain or the raw ordinal grade is unverified for this specimen. Obtain a separate field assessment.",
+        "used_environment": false,
+        "note": "Visual CVDDM screening estimate (not a confirmed laboratory diagnosis)."
+      }
+    },
+    {
+      "sample": {
+        "crop": "orange",
+        "kind": "healthy",
+        "disease": "healthy",
+        "severity": "",
+        "relative_path": "research/samples/orange/healthy_healthy.jpg"
+      },
+      "prediction": {
+        "crop": "orange",
+        "disease": "healthy",
+        "confidence": 0.9632,
+        "top2_margin": 0.9445,
+        "abstained": false,
+        "uncertainty_reason": null,
+        "top3": [
+          {
+            "crop": "orange",
+            "disease": "healthy",
+            "probability": 0.9632
+          },
+          {
+            "crop": "orange",
+            "disease": "texas_mite",
+            "probability": 0.0187
+          },
+          {
+            "crop": "orange",
+            "disease": "citrus_leafminer",
+            "probability": 0.0068
+          }
+        ],
+        "severity_source": "original",
+        "severity_level": 0,
+        "severity_stage": "0/4 (healthy)",
+        "severity_grade": "healthy",
+        "severity_fraction": 0.0002,
+        "severity_stage_probs": [
+          0.9996,
+          0.0003,
+          0.0,
+          0.0,
+          0.0001
+        ],
+        "severity_reliable": true,
+        "severity_note": null,
+        "used_environment": false,
+        "note": "Visual CVDDM screening estimate (not a confirmed laboratory diagnosis)."
+      }
+    },
+    {
+      "sample": {
+        "crop": "peach",
+        "kind": "diseased",
+        "disease": "bacterial_spot",
+        "severity": "",
+        "relative_path": "research/samples/peach/diseased_bacterial_spot.jpg"
+      },
+      "prediction": {
+        "crop": "peach",
+        "disease": "bacterial_spot",
+        "confidence": 0.9993,
+        "top2_margin": 0.999,
+        "abstained": false,
+        "uncertainty_reason": null,
+        "top3": [
+          {
+            "crop": "peach",
+            "disease": "bacterial_spot",
+            "probability": 0.9993
+          },
+          {
+            "crop": "peach",
+            "disease": "healthy",
+            "probability": 0.0003
+          },
+          {
+            "crop": "tomato",
+            "disease": "bacterial_spot",
+            "probability": 0.0001
+          }
+        ],
+        "severity_source": "original",
+        "severity_level": 0,
+        "severity_stage": "0/4 (healthy)",
+        "severity_grade": "healthy",
+        "severity_fraction": 0.0028,
+        "severity_stage_probs": [
+          0.9903,
+          0.0085,
+          0.0009,
+          0.0001,
+          0.0002
+        ],
+        "severity_reliable": false,
+        "severity_note": "Severity withheld. The image classification is uncertain or the raw ordinal grade is unverified for this specimen. Obtain a separate field assessment.",
+        "used_environment": false,
+        "note": "Visual CVDDM screening estimate (not a confirmed laboratory diagnosis)."
+      }
+    },
+    {
+      "sample": {
+        "crop": "peach",
+        "kind": "healthy",
+        "disease": "healthy",
+        "severity": "",
+        "relative_path": "research/samples/peach/healthy_healthy.jpg"
+      },
+      "prediction": {
+        "crop": "peach",
+        "disease": "healthy",
+        "confidence": 0.9935,
+        "top2_margin": 0.9907,
+        "abstained": false,
+        "uncertainty_reason": null,
+        "top3": [
+          {
+            "crop": "peach",
+            "disease": "healthy",
+            "probability": 0.9935
+          },
+          {
+            "crop": "peach",
+            "disease": "bacterial_spot",
+            "probability": 0.0028
+          },
+          {
+            "crop": "apple",
+            "disease": "healthy",
+            "probability": 0.0024
+          }
+        ],
+        "severity_source": "original",
+        "severity_level": 0,
+        "severity_stage": "0/4 (healthy)",
+        "severity_grade": "healthy",
+        "severity_fraction": 0.0,
+        "severity_stage_probs": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "severity_reliable": true,
+        "severity_note": null,
+        "used_environment": false,
+        "note": "Visual CVDDM screening estimate (not a confirmed laboratory diagnosis)."
+      }
+    },
+    {
+      "sample": {
+        "crop": "potato",
+        "kind": "diseased",
+        "disease": "early_blight",
+        "severity": "",
+        "relative_path": "research/samples/potato/diseased_early_blight.jpg"
+      },
+      "prediction": {
+        "crop": "potato",
+        "disease": "early_blight",
+        "confidence": 0.9918,
+        "top2_margin": 0.9881,
+        "abstained": false,
+        "uncertainty_reason": null,
+        "top3": [
+          {
+            "crop": "potato",
+            "disease": "early_blight",
+            "probability": 0.9918
+          },
+          {
+            "crop": "potato",
+            "disease": "late_blight",
+            "probability": 0.0037
+          },
+          {
+            "crop": "potato",
+            "disease": "fungal_disease",
+            "probability": 0.0015
+          }
+        ],
+        "severity_source": "original",
+        "severity_level": 0,
+        "severity_stage": "0/4 (healthy)",
+        "severity_grade": "healthy",
+        "severity_fraction": 0.0346,
+        "severity_stage_probs": [
+          0.9289,
+          0.0449,
+          0.0051,
+          0.0013,
+          0.0198
+        ],
+        "severity_reliable": false,
+        "severity_note": "Severity withheld. The image classification is uncertain or the raw ordinal grade is unverified for this specimen. Obtain a separate field assessment.",
+        "used_environment": false,
+        "note": "Visual CVDDM screening estimate (not a confirmed laboratory diagnosis)."
+      }
+    },
+    {
+      "sample": {
+        "crop": "potato",
+        "kind": "healthy",
+        "disease": "healthy",
+        "severity": "",
+        "relative_path": "research/samples/potato/healthy_healthy.jpg"
+      },
+      "prediction": {
+        "crop": "potato",
+        "disease": "healthy",
+        "confidence": 0.974,
+        "top2_margin": 0.965,
+        "abstained": false,
+        "uncertainty_reason": null,
+        "top3": [
+          {
+            "crop": "potato",
+            "disease": "healthy",
+            "probability": 0.974
+          },
+          {
+            "crop": "potato",
+            "disease": "pest_damage",
+            "probability": 0.009
+          },
+          {
+            "crop": "potato",
+            "disease": "late_blight",
+            "probability": 0.0046
+          }
+        ],
+        "severity_source": "original",
+        "severity_level": 0,
+        "severity_stage": "0/4 (healthy)",
+        "severity_grade": "healthy",
+        "severity_fraction": 0.0001,
+        "severity_stage_probs": [
+          0.9996,
+          0.0003,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "severity_reliable": true,
+        "severity_note": null,
+        "used_environment": false,
+        "note": "Visual CVDDM screening estimate (not a confirmed laboratory diagnosis)."
+      }
+    },
+    {
+      "sample": {
+        "crop": "rice",
+        "kind": "diseased",
+        "disease": "brown_spot",
+        "severity": "",
+        "relative_path": "research/samples/rice/diseased_brown_spot.jpg"
+      },
+      "prediction": {
+        "crop": "rice",
+        "disease": "brown_spot",
+        "confidence": 0.5279,
+        "top2_margin": 0.4112,
+        "abstained": false,
+        "uncertainty_reason": null,
+        "top3": [
+          {
+            "crop": "rice",
+            "disease": "brown_spot",
+            "probability": 0.5279
+          },
+          {
+            "crop": "rice",
+            "disease": "leaf_blast",
+            "probability": 0.1167
+          },
+          {
+            "crop": "cotton",
+            "disease": "bacterial_blight",
+            "probability": 0.0991
+          }
+        ],
+        "severity_source": "original",
+        "severity_level": 1,
+        "severity_stage": "1/4 (mild)",
+        "severity_grade": "mild",
+        "severity_fraction": 0.2632,
+        "severity_stage_probs": [
+          0.1188,
+          0.7116,
+          0.168,
+          0.0014,
+          0.0002
+        ],
+        "severity_reliable": false,
+        "severity_note": "Severity withheld. The image classification is uncertain or the raw ordinal grade is unverified for this specimen. Obtain a separate field assessment.",
+        "used_environment": false,
+        "note": "Visual CVDDM screening estimate (not a confirmed laboratory diagnosis)."
+      }
+    },
+    {
+      "sample": {
+        "crop": "rice",
+        "kind": "healthy",
+        "disease": "healthy",
+        "severity": "",
+        "relative_path": "research/samples/rice/healthy_healthy.jpg"
+      },
+      "prediction": {
+        "crop": "rice",
+        "disease": "healthy",
+        "confidence": 0.7675,
+        "top2_margin": 0.687,
+        "abstained": false,
+        "uncertainty_reason": null,
+        "top3": [
+          {
+            "crop": "rice",
+            "disease": "healthy",
+            "probability": 0.7675
+          },
+          {
+            "crop": "rice",
+            "disease": "leaf_blast",
+            "probability": 0.0806
+          },
+          {
+            "crop": "rice",
+            "disease": "rice_stripe",
+            "probability": 0.0648
+          }
+        ],
+        "severity_source": "original",
+        "severity_level": 0,
+        "severity_stage": "0/4 (healthy)",
+        "severity_grade": "healthy",
+        "severity_fraction": 0.0002,
+        "severity_stage_probs": [
+          0.9993,
+          0.0007,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "severity_reliable": true,
+        "severity_note": null,
+        "used_environment": false,
+        "note": "Visual CVDDM screening estimate (not a confirmed laboratory diagnosis)."
+      }
+    },
+    {
+      "sample": {
+        "crop": "soybean",
+        "kind": "diseased",
+        "disease": "bacterial_blight",
+        "severity": "",
+        "relative_path": "research/samples/soybean/diseased_bacterial_blight.jpg"
+      },
+      "prediction": {
+        "crop": "soybean",
+        "disease": "bacterial_blight",
+        "confidence": 0.9733,
+        "top2_margin": 0.9658,
+        "abstained": false,
+        "uncertainty_reason": null,
+        "top3": [
+          {
+            "crop": "soybean",
+            "disease": "bacterial_blight",
+            "probability": 0.9733
+          },
+          {
+            "crop": "soybean",
+            "disease": "soybean_rust",
+            "probability": 0.0075
+          },
+          {
+            "crop": "soybean",
+            "disease": "cercospora_leaf_blight",
+            "probability": 0.004
+          }
+        ],
+        "severity_source": "original",
+        "severity_level": 4,
+        "severity_stage": "4/4 (critical)",
+        "severity_grade": "critical",
+        "severity_fraction": 0.7939,
+        "severity_stage_probs": [
+          0.0352,
+          0.0165,
+          0.2295,
+          0.1753,
+          0.5435
+        ],
+        "severity_reliable": false,
+        "severity_note": "Severity withheld. The image classification is uncertain or the raw ordinal grade is unverified for this specimen. Obtain a separate field assessment.",
+        "used_environment": false,
+        "note": "Visual CVDDM screening estimate (not a confirmed laboratory diagnosis)."
+      }
+    },
+    {
+      "sample": {
+        "crop": "soybean",
+        "kind": "healthy",
+        "disease": "healthy",
+        "severity": "",
+        "relative_path": "research/samples/soybean/healthy_healthy.jpg"
+      },
+      "prediction": {
+        "crop": "soybean",
+        "disease": "healthy",
+        "confidence": 0.9865,
+        "top2_margin": 0.9739,
+        "abstained": false,
+        "uncertainty_reason": null,
+        "top3": [
+          {
+            "crop": "soybean",
+            "disease": "healthy",
+            "probability": 0.9865
+          },
+          {
+            "crop": "chilli",
+            "disease": "healthy",
+            "probability": 0.0126
+          },
+          {
+            "crop": "potato",
+            "disease": "healthy",
+            "probability": 0.0003
+          }
+        ],
+        "severity_source": "original",
+        "severity_level": 0,
+        "severity_stage": "0/4 (healthy)",
+        "severity_grade": "healthy",
+        "severity_fraction": 0.0,
+        "severity_stage_probs": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "severity_reliable": true,
+        "severity_note": null,
+        "used_environment": false,
+        "note": "Visual CVDDM screening estimate (not a confirmed laboratory diagnosis)."
+      }
+    },
+    {
+      "sample": {
+        "crop": "strawberry",
+        "kind": "diseased",
+        "disease": "leaf_scorch",
+        "severity": "",
+        "relative_path": "research/samples/strawberry/diseased_leaf_scorch.jpg"
+      },
+      "prediction": {
+        "crop": "strawberry",
+        "disease": "leaf_scorch",
+        "confidence": 0.9976,
+        "top2_margin": 0.9968,
+        "abstained": false,
+        "uncertainty_reason": null,
+        "top3": [
+          {
+            "crop": "strawberry",
+            "disease": "leaf_scorch",
+            "probability": 0.9976
+          },
+          {
+            "crop": "grape",
+            "disease": "bacterial_leaf_spot",
+            "probability": 0.0008
+          },
+          {
+            "crop": "grape",
+            "disease": "isariopsis_leaf_spot",
+            "probability": 0.0007
+          }
+        ],
+        "severity_source": "original",
+        "severity_level": 0,
+        "severity_stage": "0/4 (healthy)",
+        "severity_grade": "healthy",
+        "severity_fraction": 0.0611,
+        "severity_stage_probs": [
+          0.8597,
+          0.0867,
+          0.0242,
+          0.0083,
+          0.0212
+        ],
+        "severity_reliable": false,
+        "severity_note": "Severity withheld. The image classification is uncertain or the raw ordinal grade is unverified for this specimen. Obtain a separate field assessment.",
+        "used_environment": false,
+        "note": "Visual CVDDM screening estimate (not a confirmed laboratory diagnosis)."
+      }
+    },
+    {
+      "sample": {
+        "crop": "strawberry",
+        "kind": "healthy",
+        "disease": "healthy",
+        "severity": "",
+        "relative_path": "research/samples/strawberry/healthy_healthy.jpg"
+      },
+      "prediction": {
+        "crop": "strawberry",
+        "disease": "healthy",
+        "confidence": 0.9938,
+        "top2_margin": 0.9921,
+        "abstained": false,
+        "uncertainty_reason": null,
+        "top3": [
+          {
+            "crop": "strawberry",
+            "disease": "healthy",
+            "probability": 0.9938
+          },
+          {
+            "crop": "strawberry",
+            "disease": "leaf_scorch",
+            "probability": 0.0017
+          },
+          {
+            "crop": "grape",
+            "disease": "healthy",
+            "probability": 0.001
+          }
+        ],
+        "severity_source": "original",
+        "severity_level": 0,
+        "severity_stage": "0/4 (healthy)",
+        "severity_grade": "healthy",
+        "severity_fraction": 0.0,
+        "severity_stage_probs": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "severity_reliable": true,
+        "severity_note": null,
+        "used_environment": false,
+        "note": "Visual CVDDM screening estimate (not a confirmed laboratory diagnosis)."
+      }
+    },
+    {
+      "sample": {
+        "crop": "tomato",
+        "kind": "diseased",
+        "disease": "bacterial_spot",
+        "severity": "",
+        "relative_path": "research/samples/tomato/diseased_bacterial_spot.jpg"
+      },
+      "prediction": {
+        "crop": "tomato",
+        "disease": "bacterial_spot",
+        "confidence": 0.9941,
+        "top2_margin": 0.9908,
+        "abstained": false,
+        "uncertainty_reason": null,
+        "top3": [
+          {
+            "crop": "tomato",
+            "disease": "bacterial_spot",
+            "probability": 0.9941
+          },
+          {
+            "crop": "tomato",
+            "disease": "target_spot",
+            "probability": 0.0033
+          },
+          {
+            "crop": "tomato",
+            "disease": "septoria_leaf_spot",
+            "probability": 0.0009
+          }
+        ],
+        "severity_source": "original",
+        "severity_level": 0,
+        "severity_stage": "0/4 (healthy)",
+        "severity_grade": "healthy",
+        "severity_fraction": 0.0095,
+        "severity_stage_probs": [
+          0.9704,
+          0.0228,
+          0.0057,
+          0.0005,
+          0.0005
+        ],
+        "severity_reliable": false,
+        "severity_note": "Severity withheld. The image classification is uncertain or the raw ordinal grade is unverified for this specimen. Obtain a separate field assessment.",
+        "used_environment": false,
+        "note": "Visual CVDDM screening estimate (not a confirmed laboratory diagnosis)."
+      }
+    },
+    {
+      "sample": {
+        "crop": "tomato",
+        "kind": "healthy",
+        "disease": "healthy",
+        "severity": "",
+        "relative_path": "research/samples/tomato/healthy_healthy.jpg"
+      },
+      "prediction": {
+        "crop": "tomato",
+        "disease": "healthy",
+        "confidence": 0.9109,
+        "top2_margin": 0.8673,
+        "abstained": false,
+        "uncertainty_reason": null,
+        "top3": [
+          {
+            "crop": "tomato",
+            "disease": "healthy",
+            "probability": 0.9109
+          },
+          {
+            "crop": "tomato",
+            "disease": "target_spot",
+            "probability": 0.0436
+          },
+          {
+            "crop": "tomato",
+            "disease": "spider_mites",
+            "probability": 0.0293
+          }
+        ],
+        "severity_source": "original",
+        "severity_level": 0,
+        "severity_stage": "0/4 (healthy)",
+        "severity_grade": "healthy",
+        "severity_fraction": 0.0,
+        "severity_stage_probs": [
+          0.9999,
+          0.0001,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "severity_reliable": true,
+        "severity_note": null,
+        "used_environment": false,
+        "note": "Visual CVDDM screening estimate (not a confirmed laboratory diagnosis)."
+      }
+    }
+  ]
+}

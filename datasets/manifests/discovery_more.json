@@ -1,0 +1,4615 @@
+{
+  "project_agml": [
+    {
+      "id": "Project-AgML/iNatAg-mini",
+      "downloads": 1751,
+      "tags": [
+        "task_categories:image-classification",
+        "language:en",
+        "license:apache-2.0",
+        "size_categories:100K<n<1M",
+        "arxiv:2503.20068",
+        "region:us",
+        "agriculture",
+        "plant",
+        "crop",
+        "weed",
+        "farm",
+        "food"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/iNatAg",
+      "downloads": 2268,
+      "tags": [
+        "task_categories:image-classification",
+        "language:en",
+        "license:apache-2.0",
+        "size_categories:1M<n<10M",
+        "arxiv:2503.20068",
+        "region:us",
+        "agriculture",
+        "plant",
+        "crop",
+        "weed",
+        "farm",
+        "food"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/wGrapeUNIPD-DL_white_grape_bunch_detection",
+      "downloads": 182,
+      "tags": [
+        "task_categories:object-detection",
+        "license:cc-by-4.0",
+        "size_categories:n<1K",
+        "format:imagefolder",
+        "modality:image",
+        "modality:text",
+        "library:datasets",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/tomato_disease_detection",
+      "downloads": 129,
+      "tags": [
+        "task_categories:object-detection",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/date_fruit_detection",
+      "downloads": 91,
+      "tags": [
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/GEMINI_cowpea_pod_detection",
+      "downloads": 130,
+      "tags": [
+        "task_categories:object-detection",
+        "size_categories:n<1K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/GEMINI_cowpea_flower_detection",
+      "downloads": 136,
+      "tags": [
+        "task_categories:object-detection",
+        "size_categories:n<1K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/synthetic_cowpea_pod_detection",
+      "downloads": 73,
+      "tags": [
+        "task_categories:object-detection",
+        "size_categories:1K<n<10K",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/synthetic_cowpea_flower_detection",
+      "downloads": 49,
+      "tags": [
+        "task_categories:object-detection",
+        "size_categories:1K<n<10K",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/cotton_leaf_disease_classification",
+      "downloads": 173,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-nc-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/eggplant_leaf_disease_classification",
+      "downloads": 140,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-nc-4.0",
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/MoringaLeafNet_disease_classification",
+      "downloads": 47,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-nc-4.0",
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/ash_gourd_disease_classification",
+      "downloads": 275,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/jujube_bruise_classification",
+      "downloads": 73,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/okra_maturity_classification",
+      "downloads": 67,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:n<1K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/pomegranate_disease_classification",
+      "downloads": 84,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/MangoImageBD_classification",
+      "downloads": 308,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/rice_disease_classification_bangladesh",
+      "downloads": 221,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "modality:image",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/RoseLeafInsight_disease_classification",
+      "downloads": 67,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/CBDA_Cotton_Ball_Detection_Augmented",
+      "downloads": 205,
+      "tags": [
+        "task_categories:object-detection",
+        "language:en",
+        "license:cc-by-4.0",
+        "size_categories:n<1K",
+        "format:imagefolder",
+        "modality:image",
+        "library:datasets",
+        "library:mlcroissant",
+        "region:us",
+        "cotton-ball",
+        "cotton",
+        "object-detection"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/MTDC_Maize_Tassels_Detection_Counting_Dataset",
+      "downloads": 560,
+      "tags": [
+        "task_categories:object-detection",
+        "license:cc-by-4.0",
+        "size_categories:n<1K",
+        "format:imagefolder",
+        "modality:image",
+        "library:datasets",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/durian_disease_classification",
+      "downloads": 105,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/jute_disease_classification",
+      "downloads": 68,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/taro_blight_stage_classification",
+      "downloads": 290,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/grape_leaf_disease_classification",
+      "downloads": 134,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/durian_disease_classification_vietnam",
+      "downloads": 98,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/YOLOPOD_Soyabean_Pod_Counting_Dataset",
+      "downloads": 1336,
+      "tags": [
+        "task_categories:object-detection",
+        "language:en",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:imagefolder",
+        "modality:image",
+        "library:datasets",
+        "library:mlcroissant",
+        "region:us",
+        "soyabean",
+        "soyabean-pod",
+        "object-detection"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/teaLeafBD_disease_classification",
+      "downloads": 115,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/mango_growth_detection",
+      "downloads": 123,
+      "tags": [
+        "task_categories:object-detection",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "modality:image",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/betel_leaf_disease_classification_2",
+      "downloads": 80,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/coffee_bean_quality_classification",
+      "downloads": 84,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:n<1K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/eggplant_disease_classification",
+      "downloads": 163,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/olive_tree_crown_detection",
+      "downloads": 293,
+      "tags": [
+        "task_categories:object-detection",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/CS-D_tea_leaf_disease_classification",
+      "downloads": 94,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:10K<n<100K",
+        "format:imagefolder",
+        "modality:image",
+        "library:datasets",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/turmeric_leaf_disease_classification",
+      "downloads": 100,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "modality:image",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/banana_bunch_maturity_classification",
+      "downloads": 98,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/BrinjalFruitX_disease_classification",
+      "downloads": 84,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/SIMPDV1_plant_classification",
+      "downloads": 113,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-nc-3.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/TOM2024_disease_classification",
+      "downloads": 134,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/AFruitDB_fruit_grade_classification",
+      "downloads": 235,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/vineyard_pruning_segmentation",
+      "downloads": 45,
+      "tags": [
+        "task_categories:image-segmentation",
+        "license:cc-by-4.0",
+        "size_categories:n<1K",
+        "format:imagefolder",
+        "modality:image",
+        "library:datasets",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/turmeric_disease_classification",
+      "downloads": 64,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/black_gram_disease_classification",
+      "downloads": 65,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/african_plum_grading_classification",
+      "downloads": 344,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/hog_plum_leaf_disease_classification",
+      "downloads": 50,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/dragonfruit_disease_classification",
+      "downloads": 77,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/tea_leaf_disease_classification_bangladesh",
+      "downloads": 63,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/vegetable_classification_bangladesh",
+      "downloads": 116,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/centella_asiatica_leaves",
+      "downloads": 45,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/date_palm_leaf_disease_classification",
+      "downloads": 79,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/rice_seedling_classification",
+      "downloads": 66,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/bay_leaf_disease_classification",
+      "downloads": 69,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/bean_cowpea_leaf_disease_classification",
+      "downloads": 184,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/papaya_leaf_disease_detection",
+      "downloads": 90,
+      "tags": [
+        "task_categories:object-detection",
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/REMP_plant_classification",
+      "downloads": 59,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/cotton_leaf_disease_classification_bangladesh_2",
+      "downloads": 152,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/banana_guava_quality_classification",
+      "downloads": 59,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/BDMANGO_variety_classification",
+      "downloads": 56,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/money_plant_disease_classification",
+      "downloads": 115,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/radish_leaf_disease_classification",
+      "downloads": 92,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/IDDMSLD_spinach_leaf_disease_classification",
+      "downloads": 96,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/BananaImageBD_variety_classification",
+      "downloads": 45,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/BananaImageBD_ripeness_classification",
+      "downloads": 93,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/lemon_leaf_disease_classification",
+      "downloads": 105,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/lentil_disease_classification",
+      "downloads": 79,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/GYMNSA_pear_rust_detection",
+      "downloads": 55,
+      "tags": [
+        "task_categories:object-detection",
+        "license:cc-by-4.0",
+        "size_categories:n<1K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/oyster_mushroom_maturity_detection",
+      "downloads": 82,
+      "tags": [
+        "task_categories:object-detection",
+        "license:cc-by-4.0",
+        "size_categories:n<1K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/guava_disease_classification",
+      "downloads": 196,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/COLD_chili_leaf_disease_classification",
+      "downloads": 256,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/EfficientMaize_classification",
+      "downloads": 84,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "modality:image",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/mulberry_leaf_variety_classification",
+      "downloads": 43,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/rice_grain_variety_classification",
+      "downloads": 143,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/COLD_onion_leaf_disease_classification",
+      "downloads": 180,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/MedLeafX_disease_classification",
+      "downloads": 158,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:10K<n<100K",
+        "format:imagefolder",
+        "modality:image",
+        "modality:text",
+        "library:datasets",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/cotton_weed_detection",
+      "downloads": 84,
+      "tags": [
+        "task_categories:object-detection",
+        "license:cc-by-4.0",
+        "size_categories:n<1K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/Hibiscus_Tea_disease_classification",
+      "downloads": 69,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/soybean_variety_classification",
+      "downloads": 229,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/three_plant_leaf_disease_classification",
+      "downloads": 210,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/dragonfruit_quality_classification",
+      "downloads": 166,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/dragonfruit_maturity_classification",
+      "downloads": 63,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/potato_leaf_disease_classification",
+      "downloads": 154,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/sorghum_weed_classification",
+      "downloads": 75,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/sorghum_weed_segmentation",
+      "downloads": 357,
+      "tags": [
+        "task_categories:image-segmentation",
+        "license:cc-by-4.0",
+        "size_categories:n<1K",
+        "format:imagefolder",
+        "modality:image",
+        "library:datasets",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/AgriVision4_disease_classification",
+      "downloads": 179,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/FruitVision_quality_classification",
+      "downloads": 137,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-nc-nd-4.0",
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/mandarin_leaf_variety_classification",
+      "downloads": 122,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/plum_leaf_fruit_disease_classification",
+      "downloads": 249,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/carambola_disease_classification",
+      "downloads": 81,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/potato_leaf_blight_classification",
+      "downloads": 87,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:10K<n<100K",
+        "format:imagefolder",
+        "modality:image",
+        "library:datasets",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/fruit_leaf_variety_classification",
+      "downloads": 151,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/tropical_flower_variety_classification",
+      "downloads": 77,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/arabica_coffee_leaf_disease_classification",
+      "downloads": 264,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/banana_leaf_disease_classification",
+      "downloads": 196,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/bean_disease_uganda",
+      "downloads": 417,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/blackgram_plant_leaf_disease_classification",
+      "downloads": 347,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/malabar_spinach_disease_classification",
+      "downloads": 80,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/cauliflower_leaf_disease_classification",
+      "downloads": 333,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/papaya_leaf_disease_classification_bangladesh",
+      "downloads": 142,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/pomegranate_disease_classification_india",
+      "downloads": 127,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    },
+    {
+      "id": "Project-AgML/groundnut_leaf_disease_classification",
+      "downloads": 125,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us"
+      ],
+      "gated": false,
+      "private": false
+    }
+  ],
+  "hf_text_search": [
+    {
+      "query": "agriculture",
+      "id": "CopyleftCultivars/SemiSynthetic_Composting_Knowledge_For_Agriculture",
+      "downloads": 40,
+      "tags": [
+        "license:other",
+        "size_categories:n<1K",
+        "format:json",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars"
+      ]
+    },
+    {
+      "query": "agriculture",
+      "id": "CopyleftCultivars/SemiSynthetic_Data_For_Regenerative_Farming_Agriculture",
+      "downloads": 58,
+      "tags": [
+        "license:mit",
+        "size_categories:n<1K",
+        "format:json",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars"
+      ]
+    },
+    {
+      "query": "agriculture",
+      "id": "KisanVaani/agriculture-qa-english-only",
+      "downloads": 389,
+      "tags": [
+        "task_categories:question-answering",
+        "license:apache-2.0",
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars",
+        "Agriculture",
+        "agriculture_qa"
+      ]
+    },
+    {
+      "query": "agriculture",
+      "id": "sowmya14/agriculture_QA",
+      "downloads": 16,
+      "tags": [
+        "size_categories:n<1K",
+        "format:csv",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars"
+      ]
+    },
+    {
+      "query": "agriculture",
+      "id": "Mahesh2841/Agriculture",
+      "downloads": 34,
+      "tags": [
+        "task_categories:table-question-answering",
+        "language:en",
+        "size_categories:1K<n<10K",
+        "format:json",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars"
+      ]
+    },
+    {
+      "query": "agriculture",
+      "id": "Chhabi/Nepali-Agriculture-QA",
+      "downloads": 47,
+      "tags": [
+        "license:apache-2.0",
+        "size_categories:10K<n<100K",
+        "format:json",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars"
+      ]
+    },
+    {
+      "query": "agriculture",
+      "id": "PRAKALP-PANDE/PSP-agricultureQnA-1k-unique",
+      "downloads": 13,
+      "tags": [
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars"
+      ]
+    },
+    {
+      "query": "agriculture",
+      "id": "BekiTila/Testing_AgriCultureDataset",
+      "downloads": 15,
+      "tags": [
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars"
+      ]
+    },
+    {
+      "query": "agriculture",
+      "id": "Hemg/AgricultureLLM",
+      "downloads": 12,
+      "tags": [
+        "size_categories:10K<n<100K",
+        "format:json",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars"
+      ]
+    },
+    {
+      "query": "agriculture",
+      "id": "YuvrajSingh9886/Agriculture-Soil-QA-Pairs-Dataset",
+      "downloads": 83,
+      "tags": [
+        "size_categories:1K<n<10K",
+        "format:csv",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant"
+      ]
+    },
+    {
+      "query": "agriculture",
+      "id": "YuvrajSingh9886/Agriculture-Irrigation-QA-Pairs-Dataset",
+      "downloads": 36,
+      "tags": [
+        "size_categories:1K<n<10K",
+        "format:csv",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant"
+      ]
+    },
+    {
+      "query": "agriculture",
+      "id": "YuvrajSingh9886/Agriculture-Plan-Diseases-QA-Pairs-Dataset",
+      "downloads": 33,
+      "tags": [
+        "size_categories:1K<n<10K",
+        "format:csv",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant"
+      ]
+    },
+    {
+      "query": "agriculture",
+      "id": "BAAI/IndustryCorpus_agriculture",
+      "downloads": 124,
+      "tags": [
+        "task_categories:text-generation",
+        "language:zh",
+        "language:en",
+        "license:apache-2.0",
+        "size_categories:1M<n<10M",
+        "format:json",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant"
+      ]
+    },
+    {
+      "query": "agriculture",
+      "id": "muhammad-atif-ali/agriculture-qa-english-llama-2",
+      "downloads": 20,
+      "tags": [
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars"
+      ]
+    },
+    {
+      "query": "agriculture",
+      "id": "muhammad-atif-ali/agricultureQnA-1k-unique-llama-2",
+      "downloads": 6,
+      "tags": [
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars"
+      ]
+    },
+    {
+      "query": "agriculture",
+      "id": "roshaan-aq/agriculture_QA",
+      "downloads": 7,
+      "tags": [
+        "size_categories:n<1K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars"
+      ]
+    },
+    {
+      "query": "agriculture",
+      "id": "muhammad-atif-ali/agriculture-dataset-for-falcon-7b-instruct",
+      "downloads": 19,
+      "tags": [
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars"
+      ]
+    },
+    {
+      "query": "agriculture",
+      "id": "Dharine/agriculture-10k",
+      "downloads": 28,
+      "tags": [
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars"
+      ]
+    },
+    {
+      "query": "agriculture",
+      "id": "Dharine/agriculture-5k",
+      "downloads": 16,
+      "tags": [
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars"
+      ]
+    },
+    {
+      "query": "agriculture",
+      "id": "harxsan/agriculture-livestock-data",
+      "downloads": 26,
+      "tags": [
+        "size_categories:n<1K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars"
+      ]
+    },
+    {
+      "query": "agriculture",
+      "id": "Bluelilyflower/agriculture_laws_and_regulations",
+      "downloads": 31,
+      "tags": [
+        "license:cc-by-4.0",
+        "size_categories:n<1K",
+        "format:json",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars"
+      ]
+    },
+    {
+      "query": "agriculture",
+      "id": "ov1n/sinhala-agriculture-gce-alevel-2021",
+      "downloads": 30,
+      "tags": [
+        "task_categories:question-answering",
+        "language:si",
+        "license:apache-2.0",
+        "size_categories:n<1K",
+        "format:json",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars"
+      ]
+    },
+    {
+      "query": "agriculture",
+      "id": "recepbulbul/Law_Sustainability_Education_Agriculture_Turkish_Dataset",
+      "downloads": 10,
+      "tags": [
+        "size_categories:10K<n<100K",
+        "format:json",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:mlcroissant"
+      ]
+    },
+    {
+      "query": "agronomy",
+      "id": "gbstox/agronomy-resources",
+      "downloads": 724,
+      "tags": [
+        "agriculture",
+        "agronomy",
+        "extension",
+        "textbook"
+      ]
+    },
+    {
+      "query": "agronomy",
+      "id": "45acp/agronomy",
+      "downloads": 60,
+      "tags": [
+        "language:en",
+        "license:mit",
+        "size_categories:1K<n<10K",
+        "format:json",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars",
+        "agriculture",
+        "question-answering",
+        "agronomy"
+      ]
+    },
+    {
+      "query": "agronomy",
+      "id": "Professor/agronomy-qa-pairs",
+      "downloads": 38,
+      "tags": [
+        "multilinguality:monolingual",
+        "source_datasets:original",
+        "language:en",
+        "size_categories:10K<n<100K",
+        "format:json",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "adaption",
+        "instruction-tuning"
+      ]
+    },
+    {
+      "query": "agronomy",
+      "id": "flamiinngo/agronomy-qa-agriculture",
+      "downloads": 90,
+      "tags": [
+        "task_categories:question-answering",
+        "task_categories:text-generation",
+        "source_datasets:KisanVaani/agriculture-qa-english-only",
+        "language:en",
+        "license:apache-2.0",
+        "size_categories:1K<n<10K",
+        "format:csv",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant"
+      ]
+    },
+    {
+      "query": "agronomy",
+      "id": "manifesta/verified-agronomy-17k",
+      "downloads": 91,
+      "tags": [
+        "task_categories:text-generation",
+        "task_categories:question-answering",
+        "language:en",
+        "license:cc0-1.0",
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "agriculture"
+      ]
+    },
+    {
+      "query": "agronomy",
+      "id": "RayNene/adaption-agronomy-qa-pairs",
+      "downloads": 28,
+      "tags": [
+        "size_categories:10K<n<100K",
+        "format:json",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant"
+      ]
+    },
+    {
+      "query": "plant pathology",
+      "id": "timm/plant-pathology-2021",
+      "downloads": 1243,
+      "tags": [
+        "task_categories:image-classification",
+        "license:apache-2.0",
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "modality:image",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "multi-label"
+      ]
+    },
+    {
+      "query": "plant pathology",
+      "id": "wuhuhuhu123/plant-pathology-2021",
+      "downloads": 127,
+      "tags": [
+        "task_categories:image-classification",
+        "license:apache-2.0",
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "modality:image",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "multi-label"
+      ]
+    },
+    {
+      "query": "plant pathology",
+      "id": "PandyaJeet/gemma4-plant-pathology-3k",
+      "downloads": 101,
+      "tags": [
+        "task_categories:image-text-to-text",
+        "task_categories:object-detection",
+        "task_categories:image-classification",
+        "language:en",
+        "license:apache-2.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "modality:text",
+        "library:datasets",
+        "library:pandas"
+      ]
+    },
+    {
+      "query": "crop disease",
+      "id": "gouthxm07/kerala-crop-fertilizer-disease-qa",
+      "downloads": 31,
+      "tags": [
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars"
+      ]
+    },
+    {
+      "query": "crop disease",
+      "id": "Nadhari/Crop-Disease-Domain-Multimodal",
+      "downloads": 22,
+      "tags": [
+        "size_categories:1K<n<10K",
+        "format:json",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:mlcroissant"
+      ]
+    },
+    {
+      "query": "crop disease",
+      "id": "Adityanarayan27/cropdiseasedataset2",
+      "downloads": 14,
+      "tags": [
+        "size_categories:1K<n<10K",
+        "format:arrow",
+        "modality:image",
+        "modality:text",
+        "library:datasets",
+        "library:mlcroissant"
+      ]
+    },
+    {
+      "query": "crop disease",
+      "id": "Saon110/bd-crop-vegetable-plant-disease-dataset",
+      "downloads": 241,
+      "tags": [
+        "task_categories:image-classification",
+        "language:en",
+        "license:cc-by-nc-sa-4.0",
+        "size_categories:100K<n<1M",
+        "format:parquet",
+        "modality:image",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "Bangladesh"
+      ]
+    },
+    {
+      "query": "crop disease",
+      "id": "sawabedarain/XAI_CropDiseaseDetection",
+      "downloads": 82,
+      "tags": [
+        "license:mit",
+        "size_categories:n<1K",
+        "format:imagefolder",
+        "modality:image",
+        "modality:text",
+        "library:datasets",
+        "library:mlcroissant"
+      ]
+    },
+    {
+      "query": "crop disease",
+      "id": "electricsheepafrica/africa-synth-agriculture-crop-disease-pest-incidents-nigeria",
+      "downloads": 31,
+      "tags": [
+        "task_categories:tabular-classification",
+        "task_categories:tabular-regression",
+        "multilinguality:monolingual",
+        "language:en",
+        "license:other",
+        "size_categories:100K<n<1M",
+        "format:parquet",
+        "modality:tabular",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars"
+      ]
+    },
+    {
+      "query": "crop disease",
+      "id": "DigiGreen/Crop_Disease_Images",
+      "downloads": 2039,
+      "tags": [
+        "task_categories:image-classification",
+        "language:en",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "modality:image",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "agriculture"
+      ]
+    },
+    {
+      "query": "crop disease",
+      "id": "aimagelab-ta/cropdisease",
+      "downloads": 24,
+      "tags": [
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant"
+      ]
+    },
+    {
+      "query": "crop disease",
+      "id": "kirutheen/Crop_Disease_Images",
+      "downloads": 31,
+      "tags": [
+        "task_categories:image-classification",
+        "language:en",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:csv",
+        "modality:image",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "agriculture"
+      ]
+    },
+    {
+      "query": "crop disease",
+      "id": "rufatronics/crop-disease-tlm-data",
+      "downloads": 1125,
+      "tags": [
+        "size_categories:n<1K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant"
+      ]
+    },
+    {
+      "query": "soil",
+      "id": "it4lia/soil_moisture_dataset",
+      "downloads": 500,
+      "tags": [
+        "task_categories:tabular-regression",
+        "language:en",
+        "license:cc-by-nc-nd-4.0",
+        "size_categories:100K<n<1M",
+        "format:parquet",
+        "modality:tabular",
+        "modality:text",
+        "modality:geospatial",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant"
+      ]
+    },
+    {
+      "query": "soil",
+      "id": "Prazzwal07/soil_data",
+      "downloads": 17,
+      "tags": [
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "modality:tabular",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars"
+      ]
+    },
+    {
+      "query": "soil",
+      "id": "zhenskar/soil_formation",
+      "downloads": 12,
+      "tags": [
+        "license:bsl-1.0",
+        "size_categories:1K<n<10K",
+        "format:json",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars"
+      ]
+    },
+    {
+      "query": "soil",
+      "id": "heig-vd-geo/STDL-soils",
+      "downloads": 288,
+      "tags": [
+        "task_categories:image-segmentation",
+        "language:en",
+        "license:mit",
+        "size_categories:1K<n<10K",
+        "format:imagefolder",
+        "modality:image",
+        "library:datasets",
+        "library:mlcroissant"
+      ]
+    },
+    {
+      "query": "soil",
+      "id": "Siora00/open-soil-ukraine",
+      "downloads": 92,
+      "tags": [
+        "license:cc",
+        "size_categories:n<1K",
+        "format:imagefolder",
+        "modality:image",
+        "modality:text",
+        "modality:geospatial",
+        "library:datasets",
+        "library:mlcroissant",
+        "remote-sensing",
+        "soil",
+        "agriculture",
+        "gis"
+      ]
+    },
+    {
+      "query": "soil",
+      "id": "vossmoos/emi-agro-soil-contactless-sensing",
+      "downloads": 91,
+      "tags": [
+        "license:mit",
+        "size_categories:100K<n<1M",
+        "format:csv",
+        "modality:tabular",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars",
+        "soil",
+        "emi",
+        "agricultural"
+      ]
+    },
+    {
+      "query": "soil",
+      "id": "electricsheepafrica/africa-synth-agriculture-soil-health-testing-nigeria",
+      "downloads": 46,
+      "tags": [
+        "task_categories:tabular-classification",
+        "task_categories:tabular-regression",
+        "multilinguality:monolingual",
+        "language:en",
+        "license:other",
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "modality:tabular",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars"
+      ]
+    },
+    {
+      "query": "soil",
+      "id": "electricsheepafrica/africa-synth-agriculture-soil-moisture-monitoring-nigeria",
+      "downloads": 27,
+      "tags": [
+        "task_categories:tabular-classification",
+        "task_categories:tabular-regression",
+        "multilinguality:monolingual",
+        "language:en",
+        "license:other",
+        "size_categories:100K<n<1M",
+        "format:parquet",
+        "modality:tabular",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars"
+      ]
+    },
+    {
+      "query": "soil",
+      "id": "svgokul45/soilguard",
+      "downloads": 8,
+      "tags": [
+        "size_categories:n<1K",
+        "format:json",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars"
+      ]
+    },
+    {
+      "query": "soil",
+      "id": "crapougnax/viticulture_soil_cover",
+      "downloads": 69,
+      "tags": [
+        "language:en",
+        "license:apache-2.0",
+        "size_categories:n<1K",
+        "modality:document",
+        "library:datasets",
+        "library:mlcroissant",
+        "agriculture",
+        "viticulture",
+        "soil",
+        "regenerative",
+        "cover"
+      ]
+    },
+    {
+      "query": "farming",
+      "id": "legacy107/qa_wikipedia_sentence_transformer_negative_farming",
+      "downloads": 12,
+      "tags": [
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars"
+      ]
+    },
+    {
+      "query": "farming",
+      "id": "legacy107/qa_wikipedia_augmented_sentence_transformer_negative_farming",
+      "downloads": 18,
+      "tags": [
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars"
+      ]
+    },
+    {
+      "query": "farming",
+      "id": "legacy107/qa_wikipedia_augmented_sentence_transformer_negative_farming_128",
+      "downloads": 11,
+      "tags": [
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars"
+      ]
+    },
+    {
+      "query": "farming",
+      "id": "Gabbbzzz/potato_farming",
+      "downloads": 8,
+      "tags": [
+        "size_categories:n<1K",
+        "format:json",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars"
+      ]
+    },
+    {
+      "query": "farming",
+      "id": "CopyleftCultivars/Semisynthetic_Data_Natural_Farming_Fundamentals",
+      "downloads": 26,
+      "tags": [
+        "license:mit",
+        "size_categories:n<1K",
+        "format:json",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars"
+      ]
+    },
+    {
+      "query": "farming",
+      "id": "argilla/farming",
+      "downloads": 326,
+      "tags": [
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars",
+        "library:argilla",
+        "rlfh",
+        "argilla",
+        "human-feedback"
+      ]
+    },
+    {
+      "query": "farming",
+      "id": "distilabel-internal-testing/farming-research-v0.2",
+      "downloads": 24,
+      "tags": [
+        "size_categories:n<1K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars",
+        "library:distilabel",
+        "synthetic",
+        "distilabel",
+        "rlaif"
+      ]
+    },
+    {
+      "query": "farming",
+      "id": "huhucheck/farming",
+      "downloads": 17,
+      "tags": [
+        "size_categories:n<1K",
+        "format:json",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars"
+      ]
+    },
+    {
+      "query": "farming",
+      "id": "ignacioct/farming",
+      "downloads": 20,
+      "tags": [
+        "size_categories:n<1K",
+        "format:json",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars"
+      ]
+    },
+    {
+      "query": "farming",
+      "id": "jefferylovely/farming",
+      "downloads": 23,
+      "tags": [
+        "size_categories:n<1K",
+        "format:json",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars"
+      ]
+    },
+    {
+      "query": "farming",
+      "id": "burtenshaw/farming",
+      "downloads": 25,
+      "tags": [
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars"
+      ]
+    },
+    {
+      "query": "farming",
+      "id": "ebowwa/engagement-farming",
+      "downloads": 13,
+      "tags": [
+        "license:apache-2.0",
+        "size_categories:n<1K",
+        "format:json",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars"
+      ]
+    },
+    {
+      "query": "farming",
+      "id": "ChrisSMurphy/farming",
+      "downloads": 9,
+      "tags": [
+        "size_categories:n<1K",
+        "format:json",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars"
+      ]
+    },
+    {
+      "query": "farming",
+      "id": "dvgodoy/argilla-farming-cleaned",
+      "downloads": 32,
+      "tags": [
+        "task_categories:question-answering",
+        "language:en",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars",
+        "farming",
+        "qa"
+      ]
+    },
+    {
+      "query": "farming",
+      "id": "aidev08/farming-sample",
+      "downloads": 25,
+      "tags": [
+        "task_categories:text-generation",
+        "language:en",
+        "size_categories:1K<n<10K"
+      ]
+    },
+    {
+      "query": "farming",
+      "id": "ahmedsamirio/farming",
+      "downloads": 10,
+      "tags": [
+        "size_categories:n<1K",
+        "format:json",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars"
+      ]
+    },
+    {
+      "query": "farming",
+      "id": "aidev08/testing-farming",
+      "downloads": 34,
+      "tags": [
+        "size_categories:n<1K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars",
+        "library:distilabel",
+        "arxiv:2212.10560",
+        "arxiv:2304.12244",
+        "synthetic",
+        "distilabel"
+      ]
+    }
+  ],
+  "hf_text_candidates": {
+    "flamiinngo/agronomy-qa-agriculture": {
+      "id": "flamiinngo/agronomy-qa-agriculture",
+      "downloads": 90,
+      "tags": [
+        "task_categories:question-answering",
+        "task_categories:text-generation",
+        "source_datasets:KisanVaani/agriculture-qa-english-only",
+        "language:en",
+        "license:apache-2.0",
+        "size_categories:1K<n<10K",
+        "format:csv",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us",
+        "agriculture",
+        "agronomy",
+        "farming",
+        "crop-management",
+        "instruction-tuning"
+      ],
+      "siblings": [
+        {
+          "rfilename": ".gitattributes",
+          "size": 2504
+        },
+        {
+          "rfilename": "README.md",
+          "size": 5796
+        },
+        {
+          "rfilename": "agriculture_dataset.csv",
+          "size": 557067
+        }
+      ]
+    },
+    "KisanVaani/agriculture-qa-english-only": {
+      "id": "KisanVaani/agriculture-qa-english-only",
+      "downloads": 389,
+      "tags": [
+        "task_categories:question-answering",
+        "license:apache-2.0",
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars",
+        "region:us",
+        "Agriculture",
+        "agriculture_qa"
+      ],
+      "siblings": [
+        {
+          "rfilename": ".gitattributes",
+          "size": 2307
+        },
+        {
+          "rfilename": "README.md",
+          "size": 1738
+        },
+        {
+          "rfilename": "data/train-00000-of-00001.parquet",
+          "size": 1969746
+        }
+      ]
+    },
+    "talhakk/agriculture-qa": {
+      "id": "talhakk/agriculture-qa",
+      "downloads": 107,
+      "tags": [
+        "task_categories:question-answering",
+        "language:en",
+        "license:apache-2.0",
+        "size_categories:10K<n<100K",
+        "format:csv",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "region:us",
+        "agriculture",
+        "crops",
+        "farming",
+        "soil-science",
+        "rag"
+      ],
+      "siblings": [
+        {
+          "rfilename": ".gitattributes",
+          "size": 2504
+        },
+        {
+          "rfilename": "README.md",
+          "size": 2761
+        },
+        {
+          "rfilename": "merged_agriculture_dataset.csv",
+          "size": 4542556
+        }
+      ]
+    },
+    "SyedNazmusSakib/PlantVillageVQA": {
+      "id": "SyedNazmusSakib/PlantVillageVQA",
+      "downloads": 172,
+      "tags": [
+        "task_categories:visual-question-answering",
+        "task_categories:image-text-to-text",
+        "language:en",
+        "license:cc-by-4.0",
+        "size_categories:10K<n<100K",
+        "format:imagefolder",
+        "modality:image",
+        "library:datasets",
+        "library:mlcroissant",
+        "arxiv:2508.17117",
+        "region:us",
+        "plant-science",
+        "agriculture",
+        "vqa",
+        "plant-pathology"
+      ],
+      "siblings": [
+        {
+          "rfilename": ".gitattributes",
+          "size": 2461
+        },
+        {
+          "rfilename": "PlantVillageVQA.zip",
+          "size": 870561715
+        },
+        {
+          "rfilename": "README.md",
+          "size": 5637
+        }
+      ]
+    }
+  },
+  "zenodo_details": {
+    "1204914": {
+      "title": "PlantVillage Disease Classification Challenge - Color Images",
+      "license": {
+        "id": "cc-by-4.0"
+      },
+      "description": "<p><br>\nThis work is licensed under a <a href=\"http://creativecommons.org/licenses/by-sa/3.0/us/\">Creative Commons Attribution-ShareAlike 3.0 United States License</a>.<br>\n<br>\n# Data origins<br>\nThe dataset is originally hosted at <a href=\"https://www.crowdai.org/challenges/plantvillage-disease-classification-challenge\">PlantVillage Disease Classification Challenge</a>.<br>\nWe use the modified version in <a href=\"https://github.com/salathegroup/plantvillage_deeplearning_paper_dataset\">this github repository</a> to do controlled experiments.<br>\nWe only use the raw color images dataset and delete the unconventional characters in the classes directory name and `.csv` filenames.<br>\n<br>\n# Directory explanation<br>\nThe `80-20` direcotry has multiple `.txt` files which contain the training (~80%), validation(~10%) and testing (~10%) datasets instances filenames and the corresponding label indexes. The validation dataset quantity is `5430` in all data separation. In our experiment code (not included in this archive), the validation and testing dataset are merged together.<br>\n<br>\n# Data usage<br>\n## Replicate our experiments<br>\nWe have used this dataset in writing our paper. The ref",
+      "keywords": [
+        "Leaf Diseases",
+        "Plant Village",
+        "Images"
+      ]
+    },
+    "18214758": {
+      "title": "Agri-Foundation-145k: A Unified Large-Scale Dataset for Agricultural Disease Detection",
+      "license": {
+        "id": "cc-by-4.0"
+      },
+      "description": "<p>Agri-Foundation-145k is a unified benchmark for plant disease detection comprising 144,751 images across 215 distinct classes, aggregated from 8 open-access sources (PlantVillage, PlantDoc, New Plant Diseases, Tomato Leaf, Cassava, Wheat, PlantSeg, and PlantWild). The dataset features standardized taxonomic alignment and quality control (MD5 deduplication, corruption checks).</p>",
+      "keywords": null
+    },
+    "15817084": {
+      "title": "Rice Leaf Disease",
+      "license": {
+        "id": "cc-by-4.0"
+      },
+      "description": "<p>The Rice Leaf Disease Dataset is a clean and improved form of the Rice_Data_3 (which was found on [Kaggle](https://www.kaggle.com/datasets/ummershakeel/rice-data-3)), which had few and imbalanced images. Via data augmentation through Python Augmentor library, we increased and balanced the data in such a way that the presented data fairly reflects three devastating rice diseases, Brown Spot, Leaf Blast, and Bacterial Leaf Blight. The resulting augmented one has a clear split, 446 training, 128 validation and 64 test images in each category, which means this dataset is better suited to machine learning. The processed version resolves the limitations of the original dataset which offers a more solid basis to train robust disease detection models. This balanced data set can enable researchers to propose and test computer vision based algorithms to diagnose rice diseases automatically. As a benchmark, the raw (original) data could be obtained through the given Kaggle link.</p>",
+      "keywords": null
+    },
+    "15465369": {
+      "title": "Paddy Disease w/ Non Rice Feature",
+      "license": {
+        "id": "cc-by-4.0"
+      },
+      "description": "<p>Paddy Diseases with added feature of Non Rice. Dataset consists sheath blight disease, rice blast disease, healthy rice, and Non rice&nbsp;</p>",
+      "keywords": [
+        "paddy",
+        "rice",
+        "disease",
+        "rice blast",
+        "sheath blight",
+        "ml",
+        "machine learning"
+      ]
+    },
+    "13272039": {
+      "title": "Cercospora Leaf Spot in Chili Pepper Leaves Image Dataset",
+      "license": {
+        "id": "cc-by-4.0"
+      },
+      "description": "<p>A&nbsp; custom dataset consisting of 1,738 preprocessed images of chili pepper leaves affected by Cercospora leaf spot for research purposes related to lesion detection using artificial intelligence algorithms.</p>",
+      "keywords": [
+        "dataset",
+        "cercospora leaf spot",
+        "leaf disease segmentation"
+      ]
+    },
+    "23322122": {
+      "title": "Chili leaf image dataset for yellow leaf symptom classification constructed from field video",
+      "license": {
+        "id": "cc-by-4.0"
+      },
+      "description": "<p>Chili yellow leaf disease, associated in Indonesia with pepper yellow leaf curl virus, reduces yield and is commonly diagnosed from leaf symptoms. Public plant-disease image collections are dominated by static photographs, so datasets that record real field conditions and carry laboratory-confirmed labels remain scarce. This dataset contains 6,566 chili leaf images constructed from field video. Twenty rotating-camera videos of chili foliage were recorded at 30 frames per second, giving 36,000 decodable frames. A quality-aware frame-selection pipeline combining sharpness, temporal similarity, illumination, leaf-coverage, and yellow-symptom criteria retained 6,566 images at 224 x 224 pixels in JPG format, which is 18.24% of the source frames. The collection is balanced: 3,283 images come from five plants confirmed infected by laboratory examination, and 3,283 images come from five matched plants confirmed healthy. Every image carries a plant identifier, so users can regroup and re-evaluate the data at the plant level. The images are intended for image-level symptom classification, not object detection. EfficientNet was used only to show that the images are usable classification in",
+      "keywords": [
+        "chili paper",
+        "yellow leaf disease",
+        "images dataset",
+        "frame selection",
+        "plant phenotyping",
+        "agricultural computer vision"
+      ]
+    },
+    "8294078": {
+      "title": "CitrusUAT: A Dataset of Orange Citrus sinensis Leaves for Abnormality Detection Using Image Analysis Techniques",
+      "license": {
+        "id": "cc-by-4.0"
+      },
+      "description": "<p>This dataset provides a collection of color images taken from the orange leaves of <em>Citrus sinensis</em> (L.) Osbeck species with diseases, nutritional deficiencies, and pest symptoms, which are suitable for developing abnormality detection algorithms based on digital image analysis techniques. The dataset comprises 953 color images divided into 12 classes of orange leaves: Healthy, Huanglongbing (HLB), Greasy spot, Iron deficiency, Magnesium deficiency, Manganese deficiency, Nitrogen deficiency, Zinc deficiency, Texas citrus mite, Red scale, Red scale sequelae, and Citrus leafminer. Each color image was segmented by a thresholding method to obtain a binary mask of the leaf region. Samples were analyzed by the quantitative real-time polymerase chain reaction (qPCR) diagnostic test to detect the <em>Ca.</em> L. asiaticus bacterium that causes HLB disease.&nbsp;</p>\n<p>&nbsp;A full description of the CitrusUAT dataset can be found in the following article:</p>\n<p>Wilfrido G&oacute;mez-Flores, Juan Jos&eacute; Garza-Salda&ntilde;a, S&oacute;stenes Edmundo Varela-Fuentes. \"CitrusUAT: A dataset of orange<em> Citrus sinensis</em>&nbsp;leaves for abnormality detection using image&nb",
+      "keywords": [
+        "Citrus diseases",
+        "Citrus sinensis (L.) Osbeck",
+        "Image analysis",
+        "Classification"
+      ]
+    },
+    "11148332": {
+      "title": "Citrus Leaf Disease Dataset",
+      "license": {
+        "id": "cc-by-4.0"
+      },
+      "description": "<p><span><span>\u538b\u7f29\u6587\u4ef6citrus.rar\u662f\u7b2c\u4e00\u4e2a\u6570\u636e\u96c6,\u538b\u7f29\u6587\u4ef6orange_detection-COCO.rar\u662f\u7b2c\u4e8c\u4e2a\u6570\u636e\u96c6</span></span></p>",
+      "keywords": null
+    },
+    "22056372": {
+      "title": "SmartBerry: Strawberry Field Image Dataset from Nigeria",
+      "license": {
+        "id": "cc-by-4.0"
+      },
+      "description": "<p class=\"PDq2pG_selectionAnchorContainer\">The SmartBerry dataset is an original collection of strawberry images acquired under real agricultural production conditions in Nigeria as part of the SmartBerry project. The dataset contains nine classes representing healthy, diseased and stress-related strawberry leaf and fruit conditions. Unlike controlled laboratory datasets, the images capture natural variation in illumination, background, camera viewpoint, plant position, symptom appearance, image quality and partial occlusion.</p>\n<p>The dataset was developed to support research in strawberry health recognition, computer vision, machine learning and smart agriculture, particularly the evaluation of models under real-world field conditions. A subset comprising healthy leaves and leaf dark-spot symptoms has been used for controlled-to-field evaluation against the PlantVillage dataset and for label-efficient domain-adaptation experiments.</p>\n<p>The dataset accompanies the study <em>&ldquo;Cross-Dataset Strawberry Disease Recognition from Controlled to African Field Conditions.&rdquo;</em></p>\n<p><em>If you use this dataset, please cite: Isibor Kennedy Ihianle, Pedro Machado, Jordan J.",
+      "keywords": null
+    },
+    "7304859": {
+      "title": "Pictures of diseased soybean leaves by category captured in field and with controlled backgrounds: Auburn soybean disease image dataset (ASDID)",
+      "license": {
+        "id": "cc-zero"
+      },
+      "description": "<p>The dataset contains 2D images/photographs of diseased soybean leaves ideal for plant disease identification and visual object recognition research. Images were captured during the 2020 and 2021 soybean seasons using a Canon EOS 7D Mark II Digital SLR Camera and a Motorola Moto Z2 Play Smartphone from fields at the EV Smith Agricultural Research Station (Tallassee, Alabama), the Cullars Rotation (Auburn, Alabama), and the Brewton Agricultural Research Unit (Brewton, Alabama). Across both seasons there are a total of 9,981 original images collected across eight disease/deficiency categories. These include (1) healthy-looking plants, and those displaying the symptoms of (2) bacterial blight, (3) cercospora leaf blight, (4) downey mildew, (5) frogeye leaf spot, (6) soybean rust, (7) target spot, and (8) potassium deficiency. For each disease category, leaves were photographed at various canopy heights while still attached to the plant in the field or they were detached from the plant and then immediately photographed while laid flat on the ground in trimmed grass or on a white surface. Images were collected with the goal of developing a Convolutional Neural Network (CNN)-based auto",
+      "keywords": [
+        "soybean diseases",
+        "plant pathology",
+        "Glycine max",
+        "convolutional neural networks",
+        "disease diagnostics",
+        "image classification",
+        "deep learning",
+        "Neural networks",
+        "plant diseases",
+        "Soybean",
+        "soya",
+        "soya bean agriculture",
+        "machine learning"
+      ]
+    }
+  },
+  "mendeley_meta": {
+    "x6x5jkk873": {
+      "id": "x6x5jkk873",
+      "doi": {
+        "id": "10.17632/x6x5jkk873.2",
+        "status": "allocated",
+        "prefix": "10.17632"
+      },
+      "name": "A novel groundnut leaf dataset for detection and classification of groundnut leaf diseases",
+      "description": "The image of the groundnut leaves was collected from the  agricultural land of Ramchandrapur village in Purba Medinipur district of West Bengal, India, Pin: 721429, which is both healthy and infected with Leaf spot (early and late), Alternaria leaf spot, Rust, and Rosette. The dataset contains 1,720 jpg images in 4624 \u00d7 3472 pixel format, each labelled with the image number and the name of the image. Data were uploaded to the repository in 5 distinct folders: 1 folder for healthy data, 1 folder for Leaf spot (early and late), 1 folder for Alternaria leaf spot, 1 folder for Rust, and 1 folder for Rosette diseases. In addition, each folder's name reflected the associated image class. The HEALTHY folder comprises a collection of images depicting groundnut leaves in a healthy condition. The LEAF SPOT (EARLY AND LATE) folder contains images of groundnut leaves affected by Leaf spot (early and late). The folder titled ALTERNARIA LEAF SPOT contains images depicting groundnut leaves that have been infected by Alternaria leaf spot. The RUST folder comprises images of groundnut leaves infected by Rust disease. The ROSETTE folder contains images of groundnut leaves infected by Rosette disease. The images were divided into distinct directories to facilitate the process of sharing and downloading data. ",
+      "version": 2,
+      "contributors": [
+        {
+          "profile_id": "ccc6946f-588a-4833-81c4-a17de7ccbc83",
+          "first_name": "Buddhadev ",
+          "last_name": "Sasmal"
+        },
+        {
+          "first_name": "Arunita",
+          "last_name": "Das"
+        },
+        {
+          "first_name": "Krishna Gopal",
+          "last_name": "Dhal"
+        },
+        {
+          "first_name": "Belal",
+          "last_name": "Saheb"
+        },
+        {
+          "first_name": "Ruba ",
+          "last_name": "Abu Khurma"
+        },
+        {
+          "first_name": "Pedro A. ",
+          "last_name": "Castillo-Valdivieso"
+        }
+      ],
+      "versions": [
+        {
+          "version": 2,
+          "available": true,
+          "publish_date": "2024-02-13T14:30:16.043Z"
+        },
+        {
+          "version": 1,
+          "available": true,
+          "publish_date": "2024-02-09T08:14:42.434Z"
+        }
+      ],
+      "articles": [],
+      "categories": [
+        {
+          "id": "data.elsevier.com/vocabulary/OmniScience/Concept-170589400",
+          "label": "Computer Science"
+        },
+        {
+          "id": "data.elsevier.com/vocabulary/OmniScience/Concept-249523402",
+          "label": "Machine Learning"
+        },
+        {
+          "id": "data.elsevier.com/vocabulary/OmniScience/Concept-257947246",
+          "label": "Precision Agriculture"
+        },
+        {
+          "id": "data.elsevier.com/vocabulary/OmniScience/Concept-442095486",
+          "label": "Deep Learning"
+        }
+      ],
+      "institutions": [
+        {
+          "id": "63ebd4ee-66ba-5b06-bb3b-6b1975e187db",
+          "name": "Middle East University",
+          "ror_id": "https://ror.org/059bgad73"
+        },
+        {
+          "id": "bd585c07-3365-56cb-9020-09c6b0f354a3",
+          "name": "Universidad de Granada",
+          "ror_id": "https://ror.org/04njjy449"
+        },
+        {
+          "id": "c1d18676-5941-5a57-8135-87d699e7f995",
+          "name": "Midnapore College"
+        }
+      ],
+      "metrics": {
+        "views": 0,
+        "file_downloads": 0,
+        "file_previews": 0
+      },
+      "available": true,
+      "size": 520947995,
+      "owner": {
+        "profile_id": "ccc6946f-588a-4833-81c4-a17de7ccbc83",
+        "first_name": "Buddhadev ",
+        "last_name": "Sasmal"
+      },
+      "channel": "WEB",
+      "owner_id": "ccc6946f-588a-4833-81c4-a17de7ccbc83",
+      "publish_date": "2024-02-13T14:30:16.043Z",
+      "data_licence": {
+        "id": "01d9c749-3c4d-4431-9df3-620b2dcfe144",
+        "description": "You can share, copy and modify this dataset so long as you give appropriate credit, provide a link to the CC BY license, and indicate if changes were made, but you may not do so in a way that suggests the rights holder has endorsed you or your use of the dataset. Note that further permission may be required for any content within the dataset that is identified as belonging to a third party.",
+        "url": "http://creativecommons.org/licenses/by/4.0",
+        "category": "Creative",
+        "short_name": "CC BY 4.0",
+        "full_name": "Creative Commons Attribution 4.0 International"
+      },
+      "related_links": [],
+      "funders": [],
+      "customer_id": "7377952c-6404-4428-bbfc-77242cfc301e",
+      "modified_on": "2024-02-12T19:24:49.886Z",
+      "created_on": "2024-02-08T16:37:31.128Z",
+      "confidential": false,
+      "links": {
+        "view": "https://data.mendeley.com/datasets/x6x5jkk873"
+      },
+      "repository": {
+        "id": "MENDELEY_DATA",
+        "name": "Mendeley Data"
+      },
+      "file_count": 1720,
+      "total_mb": 496.81,
+      "sample_files": [
+        {
+          "filename": "Alternaria Leaf Spot (1).jpg",
+          "size_mb": 0.27,
+          "url": "https://data.mendeley.com/public-files/datasets/x6x5jkk873/files/9d9114fb-c5a9-4a48-8477-e6ab487094d4/file_downloaded"
+        },
+        {
+          "filename": "Alternaria Leaf Spot (10).jpg",
+          "size_mb": 0.27,
+          "url": "https://data.mendeley.com/public-files/datasets/x6x5jkk873/files/a8ac0990-fc45-4227-a94c-1ea523e1ff18/file_downloaded"
+        },
+        {
+          "filename": "Alternaria Leaf Spot (100).jpg",
+          "size_mb": 0.28,
+          "url": "https://data.mendeley.com/public-files/datasets/x6x5jkk873/files/5d6d3a2b-7795-4e9c-8c77-6e13a8feb785/file_downloaded"
+        },
+        {
+          "filename": "Alternaria Leaf Spot (101).jpg",
+          "size_mb": 0.28,
+          "url": "https://data.mendeley.com/public-files/datasets/x6x5jkk873/files/0c45e1cd-6225-45b0-8d9e-e84204fd982e/file_downloaded"
+        },
+        {
+          "filename": "Alternaria Leaf Spot (102).jpg",
+          "size_mb": 0.28,
+          "url": "https://data.mendeley.com/public-files/datasets/x6x5jkk873/files/5dab6b8a-2152-4f94-b172-d4dc95f9e002/file_downloaded"
+        }
+      ]
+    },
+    "22p2vcbxfk": {
+      "id": "22p2vcbxfk",
+      "doi": {
+        "id": "10.17632/22p2vcbxfk.3",
+        "status": "allocated",
+        "prefix": "10.17632"
+      },
+      "name": "Dataset of groundnut plant leaf images for classification and detection",
+      "description": "Data for publication in Data in Brief.",
+      "version": 3,
+      "contributors": [
+        {
+          "profile_id": "eb60976e-c311-36f1-858a-6637e007d089",
+          "first_name": "Aishwarya",
+          "last_name": "Manvikar"
+        },
+        {
+          "institution": {
+            "name": "Vijayanagara Sri Krishnadevaraya University Bellary"
+          },
+          "profile_id": "7b1c8577-3667-3ea0-aafa-b290b87f50f0",
+          "first_name": "Padmanabha ",
+          "last_name": "Reddy"
+        }
+      ],
+      "versions": [
+        {
+          "version": 3,
+          "available": true,
+          "publish_date": "2023-04-13T15:12:01.655Z"
+        },
+        {
+          "version": 2,
+          "available": true,
+          "publish_date": "2023-03-02T13:24:11.07Z"
+        },
+        {
+          "version": 1,
+          "available": true,
+          "publish_date": "2023-02-24T14:37:20.57Z"
+        }
+      ],
+      "articles": [],
+      "categories": [
+        {
+          "id": "data.elsevier.com/vocabulary/OmniScience/Concept-442113016",
+          "label": "Database"
+        }
+      ],
+      "institutions": [
+        {
+          "id": "239e03a1-ed16-52f3-a3c5-567b34ed83ff",
+          "name": "Vijayanagara Sri Krishnadevaraya University Bellary"
+        }
+      ],
+      "metrics": {
+        "views": 0,
+        "file_downloads": 0,
+        "file_previews": 0
+      },
+      "available": true,
+      "method": " ",
+      "size": 927075969,
+      "owner": {
+        "profile_id": "eb60976e-c311-36f1-858a-6637e007d089",
+        "first_name": "Aishwarya",
+        "last_name": "Manvikar"
+      },
+      "channel": "WEB",
+      "owner_id": "eb60976e-c311-36f1-858a-6637e007d089",
+      "publish_date": "2023-04-13T15:12:01.655Z",
+      "data_licence": {
+        "id": "01d9c749-3c4d-4431-9df3-620b2dcfe144",
+        "description": "You can share, copy and modify this dataset so long as you give appropriate credit, provide a link to the CC BY license, and indicate if changes were made, but you may not do so in a way that suggests the rights holder has endorsed you or your use of the dataset. Note that further permission may be required for any content within the dataset that is identified as belonging to a third party.",
+        "url": "http://creativecommons.org/licenses/by/4.0",
+        "category": "Creative",
+        "short_name": "CC BY 4.0",
+        "full_name": "Creative Commons Attribution 4.0 International"
+      },
+      "related_links": [],
+      "funders": [],
+      "customer_id": "7377952c-6404-4428-bbfc-77242cfc301e",
+      "modified_on": "2023-04-12T08:14:22.754Z",
+      "created_on": "2023-01-19T08:30:16.006Z",
+      "confidential": false,
+      "links": {
+        "view": "https://data.mendeley.com/datasets/22p2vcbxfk"
+      },
+      "repository": {
+        "id": "MENDELEY_DATA",
+        "name": "Mendeley Data"
+      },
+      "file_count": 3060,
+      "total_mb": 884.13,
+      "sample_files": [
+        {
+          "filename": "100.JPG",
+          "size_mb": 0.51,
+          "url": "https://data.mendeley.com/public-files/datasets/22p2vcbxfk/files/7939fe33-b6e1-4212-88a3-5767f47b9a56/file_downloaded"
+        },
+        {
+          "filename": "101.JPG",
+          "size_mb": 0.49,
+          "url": "https://data.mendeley.com/public-files/datasets/22p2vcbxfk/files/72981f37-4316-46a9-bac3-7853b7c1d8de/file_downloaded"
+        },
+        {
+          "filename": "102.JPG",
+          "size_mb": 0.47,
+          "url": "https://data.mendeley.com/public-files/datasets/22p2vcbxfk/files/a782b916-cb9f-406f-9ac9-7845ab63cc0d/file_downloaded"
+        },
+        {
+          "filename": "21.JPG",
+          "size_mb": 0.23,
+          "url": "https://data.mendeley.com/public-files/datasets/22p2vcbxfk/files/e4578e4a-0837-446c-9549-6a216e0f9afa/file_downloaded"
+        },
+        {
+          "filename": "22.JPG",
+          "size_mb": 0.24,
+          "url": "https://data.mendeley.com/public-files/datasets/22p2vcbxfk/files/172ab836-3bba-4583-bf04-648f8b38695c/file_downloaded"
+        }
+      ]
+    },
+    "tf9dtfz9m6": {
+      "id": "tf9dtfz9m6",
+      "doi": {
+        "id": "10.17632/tf9dtfz9m6.2",
+        "status": "allocated",
+        "prefix": "10.17632"
+      },
+      "name": "chilli dataset",
+      "description": "Chilli dataset for detection and classification",
+      "version": 2,
+      "contributors": [
+        {
+          "profile_id": "eb60976e-c311-36f1-858a-6637e007d089",
+          "first_name": "Aishwarya",
+          "last_name": "M P"
+        },
+        {
+          "profile_id": "7b1c8577-3667-3ea0-aafa-b290b87f50f0",
+          "first_name": "Padmanabha ",
+          "last_name": "Reddy"
+        }
+      ],
+      "versions": [
+        {
+          "version": 2,
+          "available": true,
+          "publish_date": "2024-04-16T13:00:46.044Z"
+        },
+        {
+          "version": 1,
+          "available": true,
+          "publish_date": "2024-02-05T08:31:04.72Z"
+        }
+      ],
+      "articles": [],
+      "categories": [
+        {
+          "id": "data.elsevier.com/vocabulary/OmniScience/Concept-170589394",
+          "label": "Agricultural Science"
+        }
+      ],
+      "institutions": [
+        {
+          "id": "239e03a1-ed16-52f3-a3c5-567b34ed83ff",
+          "name": "Vijayanagara Sri Krishnadevaraya University Bellary"
+        }
+      ],
+      "metrics": {
+        "views": 0,
+        "file_downloads": 0,
+        "file_previews": 0
+      },
+      "available": true,
+      "size": 544025111,
+      "owner": {
+        "profile_id": "eb60976e-c311-36f1-858a-6637e007d089",
+        "first_name": "Aishwarya",
+        "last_name": "M P"
+      },
+      "channel": "WEB",
+      "owner_id": "eb60976e-c311-36f1-858a-6637e007d089",
+      "publish_date": "2024-04-16T13:00:46.044Z",
+      "data_licence": {
+        "id": "01d9c749-3c4d-4431-9df3-620b2dcfe144",
+        "description": "You can share, copy and modify this dataset so long as you give appropriate credit, provide a link to the CC BY license, and indicate if changes were made, but you may not do so in a way that suggests the rights holder has endorsed you or your use of the dataset. Note that further permission may be required for any content within the dataset that is identified as belonging to a third party.",
+        "url": "http://creativecommons.org/licenses/by/4.0",
+        "category": "Creative",
+        "short_name": "CC BY 4.0",
+        "full_name": "Creative Commons Attribution 4.0 International"
+      },
+      "related_links": [],
+      "funders": [],
+      "customer_id": "7377952c-6404-4428-bbfc-77242cfc301e",
+      "modified_on": "2024-04-15T07:25:15.244Z",
+      "created_on": "2024-01-31T09:25:04.801Z",
+      "confidential": false,
+      "links": {
+        "view": "https://data.mendeley.com/datasets/tf9dtfz9m6"
+      },
+      "repository": {
+        "id": "MENDELEY_DATA",
+        "name": "Mendeley Data"
+      },
+      "file_count": 3,
+      "total_mb": 518.82,
+      "sample_files": [
+        {
+          "filename": "cropped_resized.rar",
+          "size_mb": 108.28,
+          "url": "https://data.mendeley.com/public-files/datasets/tf9dtfz9m6/files/0a4c2dad-6523-4180-b2b9-e8174af4f42b/file_downloaded"
+        },
+        {
+          "filename": "cropped.rar",
+          "size_mb": 349.86,
+          "url": "https://data.mendeley.com/public-files/datasets/tf9dtfz9m6/files/71452a49-947d-4b1f-a898-d51c8e351a53/file_downloaded"
+        },
+        {
+          "filename": "resized_raw images.rar",
+          "size_mb": 60.68,
+          "url": "https://data.mendeley.com/public-files/datasets/tf9dtfz9m6/files/4253f2c0-82b7-4bd3-b84b-1f702755b31e/file_downloaded"
+        }
+      ]
+    },
+    "74jsdxtmx2": {
+      "id": "74jsdxtmx2",
+      "doi": {
+        "id": "10.17632/74jsdxtmx2.3",
+        "status": "allocated",
+        "prefix": "10.17632"
+      },
+      "name": "Cotton Leaf Disease Dataset with Severity Levels",
+      "description": "This dataset comprises images of cotton leaves affected by various diseases, as well as healthy leaves. The data is meticulously organized into multiple folders, with each folder representing a specific disease or condition. The dataset includes images collected under diverse environmental conditions to enhance the robustness of machine learning models trained on it.\n\nThe dataset is categorized as follows:\n\nCotton_Healthy: Healthy cotton leaves without any visible signs of disease.\nBacterial_Blight: Leaves showing symptoms of bacterial blight, characterized by dark, water-soaked spots that may enlarge over time.\nFusarium_Wilt: Leaves affected by fusarium wilt, often exhibiting yellowing and wilting.\nCurl_Virus: Cotton leaves infected with curl virus, characterized by curling and deformation of leaves.\nThe dataset is further stratified based on disease severity levels, including mild, moderate, severe, and critical stages. It is intended for training and validating machine learning models for automating disease detection and classification, enabling timely interventions in cotton farming.",
+      "version": 3,
+      "contributors": [
+        {
+          "first_name": "Shraddha",
+          "last_name": " Shingne"
+        },
+        {
+          "first_name": "Parth",
+          "last_name": "Thakur"
+        },
+        {
+          "first_name": "Abhishek",
+          "last_name": "Jangid"
+        },
+        {
+          "first_name": "Punam",
+          "last_name": "Buchade"
+        },
+        {
+          "first_name": "Ayush",
+          "last_name": "Jain"
+        },
+        {
+          "profile_id": "03b96d60-c9eb-44e0-995c-87f360f8bfb5",
+          "first_name": "Meet",
+          "last_name": "Agarwal"
+        }
+      ],
+      "versions": [
+        {
+          "version": 3,
+          "available": true,
+          "publish_date": "2025-03-10T21:31:06.032Z"
+        },
+        {
+          "version": 2,
+          "available": true,
+          "publish_date": "2025-01-09T16:13:13.655Z"
+        },
+        {
+          "version": 1,
+          "available": true,
+          "publish_date": "2025-01-08T18:33:50.659Z"
+        }
+      ],
+      "articles": [],
+      "categories": [
+        {
+          "id": "data.elsevier.com/vocabulary/OmniScience/Concept-210638737",
+          "label": "Disease"
+        },
+        {
+          "id": "data.elsevier.com/vocabulary/OmniScience/Concept-253046596",
+          "label": "Cotton"
+        },
+        {
+          "id": "data.elsevier.com/vocabulary/OmniScience/Concept-253046992",
+          "label": "Image Classification"
+        },
+        {
+          "id": "data.elsevier.com/vocabulary/OmniScience/Concept-262491722",
+          "label": "Plant Health"
+        },
+        {
+          "id": "data.elsevier.com/vocabulary/OmniScience/Concept-264728604",
+          "label": "Leaf Studies"
+        },
+        {
+          "id": "data.elsevier.com/vocabulary/OmniScience/Concept-500091840",
+          "label": "Image Analysis"
+        }
+      ],
+      "institutions": [
+        {
+          "id": "10d1985a-483f-5dd5-a47b-936afa301600",
+          "name": "Padmashree Dr D Y Patil Institute of Engineering and Technology"
+        }
+      ],
+      "metrics": {
+        "views": 0,
+        "file_downloads": 0,
+        "file_previews": 0
+      },
+      "available": true,
+      "method": "1.Download the Dataset:\nAccess the dataset by downloading the entire folder. The dataset is organized into multiple subfolders, each representing a specific cotton leaf disease.\n\n2.Unzip the Dataset:\nExtract the contents of the downloaded file using any standard unzipping software. The dataset will be structured into folders named according to specific conditions: Cotton_Healthy, Bacterial_Blight, Fusarium_Wilt, and Curl_Virus.\n\n3.Load the Images:\nEach folder contains images in .jpg format. These images can be loaded into image processing software or a programming environment such as Python (e.g., TensorFlow or PyTorch) for further analysis.\n\n4.Preprocess the Data:\nDepending on the specific requirements of your machine learning model, preprocess the images. Common preprocessing steps include:\n\n5.Resizing all images to a consistent size.\nNormalizing pixel values to a range of 0\u20131.\nAugmentation techniques such as flipping, rotation, and shearing to increase data diversity.\nTrain a Machine Learning Model:\nSplit the dataset into training and test sets. Use the training set to train your machine learning model for disease detection and classification. Ensure proper validation using the test set to assess model performance.\n\n6.Evaluate the Model:\nEvaluate your model\u2019s performance using standard metrics such as accuracy, precision, recall, and F1-score. These metrics will provide insights into how well your model detects and classifies specific cotton leaf diseases.\n\n7.Reproduce Results:\nTo reproduce the results, follow the exact steps used in your model\u2019s training pipeline, including data preprocessing, model architecture, and evaluation procedures. Document each step clearly for reproducibility.",
+      "size": 2293519816,
+      "owner": {
+        "profile_id": "03b96d60-c9eb-44e0-995c-87f360f8bfb5",
+        "first_name": "Meet",
+        "last_name": "Agarwal"
+      },
+      "channel": "WEB",
+      "owner_id": "03b96d60-c9eb-44e0-995c-87f360f8bfb5",
+      "publish_date": "2025-03-10T21:31:06.032Z",
+      "data_licence": {
+        "id": "01d9c749-3c4d-4431-9df3-620b2dcfe144",
+        "description": "You can share, copy and modify this dataset so long as you give appropriate credit, provide a link to the CC BY license, and indicate if changes were made, but you may not do so in a way that suggests the rights holder has endorsed you or your use of the dataset. Note that further permission may be required for any content within the dataset that is identified as belonging to a third party.",
+        "url": "http://creativecommons.org/licenses/by/4.0",
+        "category": "Creative",
+        "short_name": "CC BY 4.0",
+        "full_name": "Creative Commons Attribution 4.0 International"
+      },
+      "related_links": [],
+      "funders": [],
+      "customer_id": "7377952c-6404-4428-bbfc-77242cfc301e",
+      "modified_on": "2025-03-09T17:23:45.093Z",
+      "created_on": "2025-01-08T17:42:41.397Z",
+      "confidential": false,
+      "links": {
+        "view": "https://data.mendeley.com/datasets/74jsdxtmx2"
+      },
+      "repository": {
+        "id": "MENDELEY_DATA",
+        "name": "Mendeley Data"
+      },
+      "file_count": 3,
+      "total_mb": 2187.27,
+      "sample_files": [
+        {
+          "filename": "Cotton-Augmented.zip",
+          "size_mb": 987.07,
+          "url": "https://data.mendeley.com/public-files/datasets/74jsdxtmx2/files/409f7573-71a3-44ef-8823-136b1cf01fb4/file_downloaded"
+        },
+        {
+          "filename": "Cotton-Original-Augmented.zip",
+          "size_mb": 1093.7,
+          "url": "https://data.mendeley.com/public-files/datasets/74jsdxtmx2/files/7df6f2ba-543d-466d-9adc-42a2881622e3/file_downloaded"
+        },
+        {
+          "filename": "Cotton-Original.zip",
+          "size_mb": 106.5,
+          "url": "https://data.mendeley.com/public-files/datasets/74jsdxtmx2/files/3467319f-60ab-45b7-a016-9b3376cf0700/file_downloaded"
+        }
+      ]
+    },
+    "tm3v4zmh7c": {
+      "id": "tm3v4zmh7c",
+      "doi": {
+        "id": "10.17632/tm3v4zmh7c.1",
+        "status": "allocated",
+        "prefix": "10.17632"
+      },
+      "name": "Chilli Leaf Disease Image Dataset for Classification and Early Diagnosis in Agriculture",
+      "description": "This dataset contains a total of 8,814 high-resolution images (1000\u00d71000) of chilli leaves collected from agricultural fields located in (Ashulia, Narsingdi, Cumilla, Feni, Noakhali, and Laksham) Bangladesh. The dataset is designed to support research in plant disease classification, computer vision, and deep learning-based agricultural AI.\n\nThe images are categorized into 6 distinct classes:\nclass and description are given below\n1. Bacterial  (Leaf lesions caused by bacterial infection)\n2. Cercospora (Fungal disease with circular spots)\n3. Curl Virus (Virus-infected leaves showing curling symptoms)\n4. Healthy Leaf  (Fresh and disease-free leaves)\t\n5. Nutrient Deficiency\t(Yellowing and discoloration from poor nutrient supply)\n6. Powdery Mildew\t (White fungal growth on leaf surfaces)\n\nNo. of Images:\n1. Bacterial  (1,629)\n2. Cercospora (1,898)\n3. Curl Virus (1,590)\n4. Healthy Leaf  (1,647)\t\n5. Nutrient Deficiency  (1,207)\n6. Powdery Mildew\t (843)\n\n\ud83d\udccc Total Images: 8,814\n\ud83d\udccc Format: JPG and PNG\n\ud83d\udccc Resolution: 1000 \u00d7 1000 pixels\n\ud83d\udccc Color space: RGB\n\ud83d\udccc Capture Device: Smartphone \n\ud83d\udccc Environment: Real farm conditions \u2014 variable lighting, angles & white backgrounds\n\n\nApplications:\nImage Classification\nDisease Detection & Monitoring\nTransfer Learning\nDeep Learning research in Agriculture\nDataset Benchmarking for Vision Models\n\nFolder Structure is given below:\nChilli_Leaf_Dataset/\n \u251c\u2500\u2500 Bacterial_Spot/\n \u251c\u2500\u2500 Cercospora_Leaf_Spot/\n \u251c\u2500\u2500 Curl_Virus/\n \u251c\u2500\u2500 Healthy_Leaf/\n \u251c\u2500\u2500 Nutrient_Deficiency/\n \u2514\u2500\u2500 Powdery_Mildew/\n\n",
+      "version": 1,
+      "contributors": [
+        {
+          "institution": {
+            "id": "0ad97c43-5173-56e6-bbe6-46dad5323862",
+            "name": "Daffodil International University",
+            "ror_id": "https://ror.org/052t4a858"
+          },
+          "contribution": "Conceptualization, Data Curation, Investigation, Methodology, Validation, Writing \u2013 Original Draft",
+          "profile_id": "a1b2c57e-b298-42e5-9020-52861f9ef156",
+          "first_name": "Radoanul",
+          "last_name": "Arifen",
+          "orcid_id": "0009-0002-0111-0941"
+        },
+        {
+          "institution": {
+            "id": "0ad97c43-5173-56e6-bbe6-46dad5323862",
+            "name": "Daffodil International University",
+            "ror_id": "https://ror.org/052t4a858"
+          },
+          "contribution": "Review & Editing",
+          "first_name": "S.M. Meriyan",
+          "last_name": "Islam",
+          "orcid_id": "0009-0000-7117-1630"
+        }
+      ],
+      "versions": [
+        {
+          "version": 1,
+          "available": true,
+          "publish_date": "2025-11-24T13:04:44.942Z"
+        }
+      ],
+      "articles": [],
+      "categories": [
+        {
+          "id": "data.elsevier.com/vocabulary/OmniScience/Concept-170589400",
+          "label": "Computer Science"
+        },
+        {
+          "id": "data.elsevier.com/vocabulary/OmniScience/Concept-189126964",
+          "label": "Agronomy"
+        },
+        {
+          "id": "data.elsevier.com/vocabulary/OmniScience/Concept-189126967",
+          "label": "Crop Science"
+        },
+        {
+          "id": "data.elsevier.com/vocabulary/OmniScience/Concept-189720738",
+          "label": "Artificial Intelligence"
+        },
+        {
+          "id": "data.elsevier.com/vocabulary/OmniScience/Concept-189720754",
+          "label": "Computer Vision"
+        },
+        {
+          "id": "data.elsevier.com/vocabulary/OmniScience/Concept-189723281",
+          "label": "Environmental Science"
+        },
+        {
+          "id": "data.elsevier.com/vocabulary/OmniScience/Concept-189986544",
+          "label": "Plant Biology"
+        },
+        {
+          "id": "data.elsevier.com/vocabulary/OmniScience/Concept-249523402",
+          "label": "Machine Learning"
+        },
+        {
+          "id": "data.elsevier.com/vocabulary/OmniScience/Concept-252576536",
+          "label": "Image Database"
+        },
+        {
+          "id": "data.elsevier.com/vocabulary/OmniScience/Concept-253046992",
+          "label": "Image Classification"
+        },
+        {
+          "id": "data.elsevier.com/vocabulary/OmniScience/Concept-257945974",
+          "label": "Plant Pathology"
+        },
+        {
+          "id": "data.elsevier.com/vocabulary/OmniScience/Concept-522419848",
+          "label": "Agricultural Biotechnology"
+        }
+      ],
+      "institutions": [
+        {
+          "id": "0ad97c43-5173-56e6-bbe6-46dad5323862",
+          "name": "Daffodil International University",
+          "ror_id": "https://ror.org/052t4a858"
+        }
+      ],
+      "metrics": {
+        "views": 0,
+        "file_downloads": 0,
+        "file_previews": 0
+      },
+      "available": true,
+      "method": "Researchers can download the dataset and use common deep learning frameworks such as TensorFlow or PyTorch for training classification models. A standard train-test split (e.g., 80/20) is recommended. Pre-processing steps may include image resizing (e.g., 224\u00d7224), normalization, and data augmentation to reduce overfitting.",
+      "size": 3042059308,
+      "owner": {
+        "institution": {
+          "id": "0ad97c43-5173-56e6-bbe6-46dad5323862",
+          "name": "Daffodil International University",
+          "ror_id": "https://ror.org/052t4a858"
+        },
+        "contribution": "Conceptualization, Data Curation, Investigation, Methodology, Validation, Writing \u2013 Original Draft",
+        "profile_id": "a1b2c57e-b298-42e5-9020-52861f9ef156",
+        "first_name": "Radoanul",
+        "last_name": "Arifen",
+        "orcid_id": "0009-0002-0111-0941"
+      },
+      "channel": "WEB",
+      "owner_id": "a1b2c57e-b298-42e5-9020-52861f9ef156",
+      "publish_date": "2025-11-24T13:04:44.942Z",
+      "data_licence": {
+        "id": "01d9c749-3c4d-4431-9df3-620b2dcfe144",
+        "description": "You can share, copy and modify this dataset so long as you give appropriate credit, provide a link to the CC BY license, and indicate if changes were made, but you may not do so in a way that suggests the rights holder has endorsed you or your use of the dataset. Note that further permission may be required for any content within the dataset that is identified as belonging to a third party.",
+        "url": "http://creativecommons.org/licenses/by/4.0",
+        "category": "Creative",
+        "short_name": "CC BY 4.0",
+        "full_name": "Creative Commons Attribution 4.0 International"
+      },
+      "related_links": [],
+      "funders": [],
+      "customer_id": "7377952c-6404-4428-bbfc-77242cfc301e",
+      "modified_on": "2025-11-23T09:06:50.565Z",
+      "created_on": "2025-11-23T06:58:40.42Z",
+      "confidential": false,
+      "links": {
+        "view": "https://data.mendeley.com/datasets/tm3v4zmh7c"
+      },
+      "repository": {
+        "id": "MENDELEY_DATA",
+        "name": "Mendeley Data"
+      },
+      "file_count": 2057,
+      "total_mb": 2901.13,
+      "sample_files": [
+        {
+          "filename": "Bacterial_Spot.zip",
+          "size_mb": 895.72,
+          "url": "https://data.mendeley.com/public-files/datasets/tm3v4zmh7c/files/dca1dd29-a792-4803-8d3b-22fcee2ee929/file_downloaded"
+        },
+        {
+          "filename": "Cercospora_Leaf_Spot.zip",
+          "size_mb": 486.02,
+          "url": "https://data.mendeley.com/public-files/datasets/tm3v4zmh7c/files/f2901ee9-65fa-4cdd-8f86-ef348963f71c/file_downloaded"
+        },
+        {
+          "filename": "Curl_Virus.zip",
+          "size_mb": 284.04,
+          "url": "https://data.mendeley.com/public-files/datasets/tm3v4zmh7c/files/d94a4729-47ec-4a39-bead-498e16347c4d/file_downloaded"
+        },
+        {
+          "filename": "Healthy_Leaf.zip",
+          "size_mb": 728.28,
+          "url": "https://data.mendeley.com/public-files/datasets/tm3v4zmh7c/files/5754b152-c21f-4989-b5fe-a370c32b9409/file_downloaded"
+        },
+        {
+          "filename": "Nutrition Deficiency_001.jpg",
+          "size_mb": 1.26,
+          "url": "https://data.mendeley.com/public-files/datasets/tm3v4zmh7c/files/3136a732-45a1-4035-ac7b-0291b4971fe1/file_downloaded"
+        }
+      ]
+    },
+    "wzc6r6w5w5": {
+      "id": "wzc6r6w5w5",
+      "doi": {
+        "id": "10.17632/wzc6r6w5w5.3",
+        "status": "allocated",
+        "prefix": "10.17632"
+      },
+      "name": "Chili Leaf Disease Dataset: Annotated Smartphone Images of Anthracnose, Cercospora Leaf Spot, Leaf Curl Disease, and Healthy Leaves in Bangladesh",
+      "description": "Introduction\nThe Chili Leaf Disease Dataset contains 1515 images of chili leaves, captured using smartphone cameras in agricultural fields across Bangladesh. The images are divided into four classes: Anthracnose, Cercospora Leaf Spot, Leaf Curl Disease, and Fresh Leaf. This dataset is designed to assist in the development of machine learning models for automated disease detection in chili plants, supporting agricultural innovation and sustainable farming practices.\n\nDataset Overview\no Number of Images: 1515\no Classes: 4 \u2014 Anthracnose, Cercospora Leaf Spot, Leaf Curl Disease, Fresh Leaf\no Image Sources: Captured using smartphones with varying camera specifications: Redmi 12 (50 MP), Redmi 13 (108 MP), and Tecno Spark 8 Pro (48 MP)\no Geographical Region: Bangladesh\nThe dataset includes images with varying lighting, backgrounds, and angles to ensure diversity in field conditions. This allows the dataset to reflect real-world conditions that farmers might encounter when diagnosing.\n\nChili Leaf Diseases\nAnthracnose: A fungal disease caused by Colletotrichum species, leading to dark, sunken lesions on leaves and fruits. \nCercospora Leaf Spot: Caused by Cercospora capsici, this disease results in dark, circular spots on leaves, causing premature leaf drop.\nLeaf Curl Disease: Caused by viruses like ChiVMV and ToLCV, this disease causes leaves to curl, leading to stunted growth and reduced yield. \nFresh Leaf: Includes disease-free chili leaves, serving as a baseline for comparison with diseased leaves.\n\nData Collection\nThe images were captured across various chili fields in Bangladesh using the smartphones listed above. These smartphones were chosen for their accessibility and image quality, reflecting conditions under which farmers typically use smartphones for agricultural tasks. Images were taken from various angles and distances, with different lighting conditions, to simulate real-world scenarios.\n\nUse Cases\nMobile Applications for Farmers: Develop smartphone apps enabling farmers to take pictures of their plants and receive instant diagnoses on disease presence.\nPrecision Agriculture: Assist farmers by providing early disease detection, reducing pesticide use, and improving crop management.\nAgricultural Research: Support studies in plant pathology and machine learning for improved disease diagnosis and management systems.\n\n\nConclusion\nThe dataset is publicly available through Mendeley Data and comes in four different folders class-wise containing the raw JPG images and corresponding CSV metadata files. This dataset provides a valuable resource for developing automated systems that assist farmers in Bangladesh and other regions with disease detection and crop management. By leveraging machine learning, this dataset helps reduce reliance on manual inspection, improves crop health monitoring, and supports more sustainable agricultural practices.",
+      "version": 3,
+      "contributors": [
+        {
+          "institution": {
+            "id": "c69bc363-2380-4f5d-8cb2-99cc1c99acce",
+            "name": "Dhaka International University",
+            "ror_id": "https://ror.org/05nsh7a69"
+          },
+          "contribution": "Data Collection, processing, and supervision.",
+          "profile_id": "7ff8ffef-6a37-4cbb-a660-69163c000fd5",
+          "first_name": "Jahanur ",
+          "last_name": "Biswas",
+          "orcid_id": "0009-0009-2585-9798"
+        },
+        {
+          "institution": {
+            "id": "c69bc363-2380-4f5d-8cb2-99cc1c99acce",
+            "name": "Dhaka International University",
+            "ror_id": "https://ror.org/05nsh7a69"
+          },
+          "contribution": "Data Collection and processing",
+          "first_name": "Md. Shakib",
+          "last_name": "Hossain",
+          "orcid_id": "0009-0000-0733-9865"
+        },
+        {
+          "institution": {
+            "id": "c69bc363-2380-4f5d-8cb2-99cc1c99acce",
+            "name": "Dhaka International University",
+            "ror_id": "https://ror.org/05nsh7a69"
+          },
+          "contribution": "Data Collection and processing",
+          "first_name": "Md Mahamudul",
+          "last_name": "Hasan",
+          "orcid_id": "0009-0007-0262-9610"
+        }
+      ],
+      "versions": [
+        {
+          "version": 3,
+          "available": true,
+          "publish_date": "2026-06-26T17:42:54.046Z"
+        },
+        {
+          "version": 2,
+          "available": true,
+          "publish_date": "2026-04-01T21:06:22.975Z"
+        },
+        {
+          "version": 1,
+          "available": true,
+          "publish_date": "2026-02-09T04:55:14.885Z"
+        }
+      ],
+      "articles": [],
+      "categories": [
+        {
+          "id": "data.elsevier.com/vocabulary/OmniScience/Concept-249523402",
+          "label": "Machine Learning"
+        },
+        {
+          "id": "data.elsevier.com/vocabulary/OmniScience/Concept-253057340",
+          "label": "Agricultural Health"
+        },
+        {
+          "id": "data.elsevier.com/vocabulary/OmniScience/Concept-257945974",
+          "label": "Plant Pathology"
+        },
+        {
+          "id": "data.elsevier.com/vocabulary/OmniScience/Concept-257947246",
+          "label": "Precision Agriculture"
+        },
+        {
+          "id": "data.elsevier.com/vocabulary/OmniScience/Concept-262491733",
+          "label": "Monitoring in Agriculture"
+        }
+      ],
+      "institutions": [
+        {
+          "id": "c69bc363-2380-4f5d-8cb2-99cc1c99acce",
+          "name": "Dhaka International University",
+          "ror_id": "https://ror.org/05nsh7a69"
+        }
+      ],
+      "metrics": {
+        "views": 0,
+        "file_downloads": 0,
+        "file_previews": 0
+      },
+      "available": true,
+      "method": "1. Data Collection:\nSmartphones Used: Images were captured using three smartphones: Redmi 12 (50 MP main camera), Redmi 13 (108 MP main camera), and Tecno Spark 8 Pro (48 MP main camera).\nGeographical Area: Data was collected from agricultural fields across various regions of Rangpur Division, Bangladesh.\nEnvironmental Conditions: Images were taken under different environmental conditions, with varying lighting, angles, and backgrounds, to simulate real-world conditions that farmers would experience when diagnosing diseases in the field.\nData Diversity: The images were captured at different times of the day to ensure the dataset represents diverse lighting conditions (e.g., daylight, overcast, early morning). The images reflect both healthy and diseased chili plants.\n\n2. Image Labeling:\nAfter data collection, the images were manually labeled into four classes:\nAnthracnose: A fungal disease characterized by dark, sunken lesions on leaves and fruits.\nCercospora Leaf Spot: A fungal disease marked by dark, circular spots on the leaves, which cause premature leaf drop.\nLeaf Curl Disease: A viral disease that causes the leaves to curl and deform.\nFresh Leaf: Healthy, disease-free chili leaves that serve as a control group for comparison.\nEach image was assigned a label based on visible symptoms, and the data was organized accordingly.\n\n3. Preprocessing:\nCleaning: All images were cleaned to remove unnecessary background clutter or irrelevant objects that could hinder model training. Only the chili leaves with visible symptoms were kept for labeling.\nOrganizing: The dataset was organized into separate folders for each class (Anthracnose, Cercospora Leaf Spot, Leaf Curl Disease, and Fresh Leaf) for easy access and proper training in machine learning models.\nFormat: Images were saved in JPG format for compatibility with most machine learning platforms.\n\n4. Dataset Structure:\nThe dataset consists of 1515 images, distributed among the four categories as follows:\nAnthracnose: 347 images\nCercospora Leaf Spot: 367 images\nLeaf Curl Disease: 369 images\nFresh Leaf: 432 images\nThe total number of images is divided to provide a balanced dataset for training and validation purposes.\n\n5. Dataset Availability:\nThe dataset is available for public access and is shared under an open license for non-commercial use. It can be used by researchers, developers, and practitioners in the field of plant disease detection, machine learning, and agricultural research. The dataset is uploaded to Mendeley for easy access and collaboration among the research community.\n\n6. Tools and Software:\nData collection was done using smartphones, with no additional advanced imaging tools used.\nPreprocessing involved basic image editing software for cleaning and organizing the dataset into the appropriate folders.\nThe dataset is ready for use with machine learning frameworks, including TensorFlow and PyTorch, for training disease detection models.",
+      "size": 3249997306,
+      "owner": {
+        "institution": {
+          "id": "c69bc363-2380-4f5d-8cb2-99cc1c99acce",
+          "name": "Dhaka International University",
+          "ror_id": "https://ror.org/05nsh7a69"
+        },
+        "contribution": "Data Collection, processing, and supervision.",
+        "profile_id": "7ff8ffef-6a37-4cbb-a660-69163c000fd5",
+        "first_name": "Jahanur ",
+        "last_name": "Biswas",
+        "orcid_id": "0009-0009-2585-9798"
+      },
+      "channel": "WEB",
+      "owner_id": "7ff8ffef-6a37-4cbb-a660-69163c000fd5",
+      "publish_date": "2026-06-26T17:42:54.046Z",
+      "data_licence": {
+        "id": "01d9c749-3c4d-4431-9df3-620b2dcfe144",
+        "description": "You can share, copy and modify this dataset so long as you give appropriate credit, provide a link to the CC BY license, and indicate if changes were made, but you may not do so in a way that suggests the rights holder has endorsed you or your use of the dataset. Note that further permission may be required for any content within the dataset that is identified as belonging to a third party.",
+        "url": "http://creativecommons.org/licenses/by/4.0",
+        "category": "Creative",
+        "short_name": "CC BY 4.0",
+        "full_name": "Creative Commons Attribution 4.0 International"
+      },
+      "related_links": [],
+      "funders": [],
+      "customer_id": "7377952c-6404-4428-bbfc-77242cfc301e",
+      "modified_on": "2026-06-26T10:24:36.96Z",
+      "created_on": "2026-02-05T19:27:58.219Z",
+      "confidential": false,
+      "links": {
+        "view": "https://data.mendeley.com/datasets/wzc6r6w5w5"
+      },
+      "repository": {
+        "id": "MENDELEY_DATA",
+        "name": "Mendeley Data"
+      },
+      "file_count": 6,
+      "total_mb": 3099.44,
+      "sample_files": [
+        {
+          "filename": "Anthracnose.zip",
+          "size_mb": 426.77,
+          "url": "https://data.mendeley.com/public-files/datasets/wzc6r6w5w5/files/cc609830-6f19-450c-83cf-6165fd5c4bef/file_downloaded"
+        },
+        {
+          "filename": "Cercospora Leaf Spot.zip",
+          "size_mb": 838.09,
+          "url": "https://data.mendeley.com/public-files/datasets/wzc6r6w5w5/files/f265cb82-3e1c-49d5-b682-ed37d21abff3/file_downloaded"
+        },
+        {
+          "filename": "dataset_image_metadata_full.csv",
+          "size_mb": 0.38,
+          "url": "https://data.mendeley.com/public-files/datasets/wzc6r6w5w5/files/18cabeb5-6862-4e81-ab6e-e903f3d36b5d/file_downloaded"
+        },
+        {
+          "filename": "dataset_image_metadata_summary.csv",
+          "size_mb": 0.34,
+          "url": "https://data.mendeley.com/public-files/datasets/wzc6r6w5w5/files/d465ff66-033a-4662-88c2-87cfdf0c3074/file_downloaded"
+        },
+        {
+          "filename": "Fresh Leaf.zip",
+          "size_mb": 831.73,
+          "url": "https://data.mendeley.com/public-files/datasets/wzc6r6w5w5/files/d2c30e16-6c4b-412d-a6fa-12b48181464e/file_downloaded"
+        }
+      ]
+    },
+    "n8jpkpfz5p": {
+      "id": "n8jpkpfz5p",
+      "doi": {
+        "id": "10.17632/n8jpkpfz5p.1",
+        "status": "allocated",
+        "prefix": "10.17632"
+      },
+      "name": "A Rice Leaf Disease Image Dataset for Multi-Class Disease Classification",
+      "description": "This dataset contains images of rice leaves representing multiple disease and healthy classes. The dataset was prepared for research on automated rice leaf disease identification and classification using computer vision and deep learning techniques. It contains images from nine categories: Bacterial Leaf Blight, Brown Spot, Rice Hispa, Leaf Blast, Leaf Scald, Tungro, Neck Blast, Narrow Brown Spot, Sheath Blight, and Healthy leaves.\n\nThe dataset contains 6,758 images in total, distributed across the following categories:\n\nBacterial Leaf Blight: 785 images\nBrown Spot: 761 images\nRice Hispa: 770 images\nLeaf Blast: 521 images\nLeaf Scald: 514 images\nTungro: 556 images\nNeck Blast: 677 images\nNarrow Brown Spot: 767 images\nSheath Blight: 608 images\nHealthy: 753 images\n\nThe dataset can be used for research in rice crop disease classification, plant disease recognition, agricultural computer vision, deep learning, and explainable artificial intelligence. The dataset is intended to support the development and evaluation of automated approaches for identifying rice leaf diseases from images.",
+      "version": 1,
+      "contributors": [
+        {
+          "institution": {
+            "id": "c69bc363-2380-4f5d-8cb2-99cc1c99acce",
+            "name": "Dhaka International University",
+            "ror_id": "https://ror.org/05nsh7a69"
+          },
+          "contribution": "Collected the dataset",
+          "first_name": "Md Mahamudul",
+          "last_name": "Hasan",
+          "orcid_id": "0009-0007-0262-9610"
+        },
+        {
+          "institution": {
+            "id": "c69bc363-2380-4f5d-8cb2-99cc1c99acce",
+            "name": "Dhaka International University",
+            "ror_id": "https://ror.org/05nsh7a69"
+          },
+          "contribution": "Prepared the Dataset",
+          "profile_id": "996af98c-ffdb-49fe-99af-863c367cb3e0",
+          "first_name": "Md Shakib",
+          "last_name": "Hossain",
+          "orcid_id": "0009-0000-0733-9865"
+        },
+        {
+          "institution": {
+            "id": "c69bc363-2380-4f5d-8cb2-99cc1c99acce",
+            "name": "Dhaka International University",
+            "ror_id": "https://ror.org/05nsh7a69"
+          },
+          "contribution": "Processed the Dataset",
+          "profile_id": "7ff8ffef-6a37-4cbb-a660-69163c000fd5",
+          "first_name": "Jahanur ",
+          "last_name": "Biswas"
+        }
+      ],
+      "versions": [
+        {
+          "version": 1,
+          "available": true,
+          "publish_date": "2026-09-29T11:32:05.168Z"
+        }
+      ],
+      "articles": [],
+      "categories": [
+        {
+          "id": "data.elsevier.com/vocabulary/OmniScience/Concept-170589394",
+          "label": "Agricultural Science"
+        },
+        {
+          "id": "data.elsevier.com/vocabulary/OmniScience/Concept-170589400",
+          "label": "Computer Science"
+        },
+        {
+          "id": "data.elsevier.com/vocabulary/OmniScience/Concept-189720738",
+          "label": "Artificial Intelligence"
+        },
+        {
+          "id": "data.elsevier.com/vocabulary/OmniScience/Concept-189720754",
+          "label": "Computer Vision"
+        },
+        {
+          "id": "data.elsevier.com/vocabulary/OmniScience/Concept-257945974",
+          "label": "Plant Pathology"
+        }
+      ],
+      "institutions": [
+        {
+          "id": "c69bc363-2380-4f5d-8cb2-99cc1c99acce",
+          "name": "Dhaka International University",
+          "ror_id": "https://ror.org/05nsh7a69"
+        }
+      ],
+      "metrics": {
+        "views": 0,
+        "file_downloads": 0,
+        "file_previews": 0
+      },
+      "available": true,
+      "size": 2142647017,
+      "owner": {
+        "institution": {
+          "id": "c69bc363-2380-4f5d-8cb2-99cc1c99acce",
+          "name": "Dhaka International University",
+          "ror_id": "https://ror.org/05nsh7a69"
+        },
+        "contribution": "Prepared the Dataset",
+        "profile_id": "996af98c-ffdb-49fe-99af-863c367cb3e0",
+        "first_name": "Md Shakib",
+        "last_name": "Hossain",
+        "orcid_id": "0009-0000-0733-9865"
+      },
+      "channel": "WEB",
+      "owner_id": "996af98c-ffdb-49fe-99af-863c367cb3e0",
+      "publish_date": "2026-09-29T11:32:05.168Z",
+      "data_licence": {
+        "id": "01d9c749-3c4d-4431-9df3-620b2dcfe144",
+        "description": "You can share, copy and modify this dataset so long as you give appropriate credit, provide a link to the CC BY license, and indicate if changes were made, but you may not do so in a way that suggests the rights holder has endorsed you or your use of the dataset. Note that further permission may be required for any content within the dataset that is identified as belonging to a third party.",
+        "url": "http://creativecommons.org/licenses/by/4.0",
+        "category": "Creative",
+        "short_name": "CC BY 4.0",
+        "full_name": "Creative Commons Attribution 4.0 International"
+      },
+      "related_links": [],
+      "funders": [],
+      "customer_id": "7377952c-6404-4428-bbfc-77242cfc301e",
+      "modified_on": "2026-09-27T16:28:58.687Z",
+      "created_on": "2026-09-27T15:44:13.796Z",
+      "confidential": false,
+      "links": {
+        "view": "https://data.mendeley.com/datasets/n8jpkpfz5p"
+      },
+      "repository": {
+        "id": "MENDELEY_DATA",
+        "name": "Mendeley Data"
+      },
+      "file_count": 6712,
+      "total_mb": 2043.39,
+      "sample_files": [
+        {
+          "filename": "bacterial_leaf_blight (37).JPG",
+          "size_mb": 0.07,
+          "url": "https://data.mendeley.com/public-files/datasets/n8jpkpfz5p/files/be50fb38-2aea-4f5e-b3a3-d75e3609dfaf/file_downloaded"
+        },
+        {
+          "filename": "bacterial_leaf_blight10.jpg",
+          "size_mb": 0.01,
+          "url": "https://data.mendeley.com/public-files/datasets/n8jpkpfz5p/files/93a17ab2-1906-4986-8495-7af3aaf0e2d0/file_downloaded"
+        },
+        {
+          "filename": "bacterial_leaf_blight101.jpg",
+          "size_mb": 0.01,
+          "url": "https://data.mendeley.com/public-files/datasets/n8jpkpfz5p/files/123a840f-d361-42b3-92ce-01c1a8c36eb2/file_downloaded"
+        },
+        {
+          "filename": "bacterial_leaf_blight1016.jpg",
+          "size_mb": 0.01,
+          "url": "https://data.mendeley.com/public-files/datasets/n8jpkpfz5p/files/f099ecea-4c95-4331-9295-a8de90c55ca7/file_downloaded"
+        },
+        {
+          "filename": "bacterial_leaf_blight1039.jpg",
+          "size_mb": 0.03,
+          "url": "https://data.mendeley.com/public-files/datasets/n8jpkpfz5p/files/c31556c2-538d-4467-ac76-2fdac012c014/file_downloaded"
+        }
+      ]
+    },
+    "kx9rx8p2mz": {
+      "id": "kx9rx8p2mz",
+      "doi": {
+        "id": "10.17632/kx9rx8p2mz.1",
+        "status": "allocated",
+        "prefix": "10.17632"
+      },
+      "name": "RiceLeafBD: A Real-Field Image Dataset for Rice Leaf Disease Detection and Classification in Bangladesh",
+      "description": "The RiceLeafBD dataset is a newly developed, high-quality image collection designed to support research on rice leaf disease detection and classification using computer vision, machine learning, and deep learning techniques. The dataset was created to address the lack of authentic, real-field agricultural datasets for rice crops in Bangladesh. It includes a total of 1,555 RGB images of rice leaves captured under natural field conditions in Sylhet and Dhaka, Bangladesh, covering four major categories: Healthy, Bacterial Leaf Blight, Brown Spot, and Tungro Virus.\n\nImages were taken during the Amon rice season (August\u2013December) using smartphone cameras (Samsung Galaxy S21 Ultra and Redmi Note 9), ensuring diversity in resolution, lighting, and background conditions. Each image was captured from the adaxial (upper) surface of the leaf under varying weather and environmental situations such as cloudy, sunny, and windy days. This diversity enhances the dataset\u2019s robustness for developing and testing deep learning models that generalize well to real-world agricultural environments.\n\nAll images were validated with the assistance of agricultural experts from Jamalpur Krishi Gobeshona Institution, ensuring biological accuracy and disease classification reliability. The dataset also includes an accompanying CSV annotation file specifying disease labels and metadata.\n\nRiceLeafBD is suitable for applications in:\n\n- Image-based disease detection and classification\n\n- Transfer learning and model benchmarking\n\n- Precision agriculture and smart farming solutions\n\n- Computer vision research in plant pathology\n\n\nKey Features:\n\n- Total images: 1,555\n\n- Image type: RGB\n\n- Categories: Healthy (252), Bacterial Leaf Blight (417), Brown Spot (356), Tungro Virus (530)\n\n- Data format: Images (.jpg/.png) \n\n- Source locations: Sylhet & Dhaka, Bangladesh\n\n- Collection period: August\u2013December (Amon season)\n\n\nPotential Uses:\nThis dataset can be used to train and evaluate deep learning models for rice leaf disease identification, perform transfer learning experiments, and support comparative analyses in agricultural image processing research. It serves as a reliable open-access resource for researchers, practitioners, and educators working toward sustainable agriculture and food security.\n\nCitation:\nIf you use this dataset, please also cite:\nRimi, S. A., Chowdhury, M. J. U., Abdullah, R., Ahmed, I., Mim, M. A., & Rahman, M. S. (2025). Empowering Agricultural Insights: RiceLeafBD \u2013 A Novel Dataset and Optimal Model Selection for Rice Leaf Disease Diagnosis through Transfer Learning Technique. arXiv preprint arXiv:2501.08912.",
+      "version": 1,
+      "contributors": [
+        {
+          "institution": {
+            "id": "0ad97c43-5173-56e6-bbe6-46dad5323862",
+            "name": "Daffodil International University",
+            "ror_id": "https://ror.org/052t4a858"
+          },
+          "first_name": "Sadia Afrin",
+          "last_name": "Rimi"
+        },
+        {
+          "profile_id": "3b5871c5-cc54-4f10-a891-d9997aec608d",
+          "first_name": "Md Jalal Uddin",
+          "last_name": "Chowdhury"
+        }
+      ],
+      "versions": [
+        {
+          "version": 1,
+          "available": true,
+          "publish_date": "2025-11-07T10:49:18.151Z"
+        }
+      ],
+      "articles": [],
+      "categories": [
+        {
+          "id": "data.elsevier.com/vocabulary/OmniScience/Concept-189720754",
+          "label": "Computer Vision"
+        },
+        {
+          "id": "data.elsevier.com/vocabulary/OmniScience/Concept-249602224",
+          "label": "Internet of Things"
+        },
+        {
+          "id": "data.elsevier.com/vocabulary/OmniScience/Concept-253057340",
+          "label": "Agricultural Health"
+        },
+        {
+          "id": "data.elsevier.com/vocabulary/OmniScience/Concept-442095486",
+          "label": "Deep Learning"
+        },
+        {
+          "id": "data.elsevier.com/vocabulary/OmniScience/Concept-522419848",
+          "label": "Agricultural Biotechnology"
+        }
+      ],
+      "institutions": [
+        {
+          "id": "0ad97c43-5173-56e6-bbe6-46dad5323862",
+          "name": "Daffodil International University",
+          "ror_id": "https://ror.org/052t4a858"
+        },
+        {
+          "id": "682b2eab-278a-587c-bba7-43bd3df2d620",
+          "name": "Leading University",
+          "ror_id": "https://ror.org/03eb1ae70"
+        }
+      ],
+      "metrics": {
+        "views": 0,
+        "file_downloads": 0,
+        "file_previews": 0
+      },
+      "available": true,
+      "size": 497906237,
+      "owner": {
+        "profile_id": "3b5871c5-cc54-4f10-a891-d9997aec608d",
+        "first_name": "Md Jalal Uddin",
+        "last_name": "Chowdhury"
+      },
+      "channel": "WEB",
+      "owner_id": "3b5871c5-cc54-4f10-a891-d9997aec608d",
+      "publish_date": "2025-11-07T10:49:18.151Z",
+      "data_licence": {
+        "id": "01d9c749-3c4d-4431-9df3-620b2dcfe144",
+        "description": "You can share, copy and modify this dataset so long as you give appropriate credit, provide a link to the CC BY license, and indicate if changes were made, but you may not do so in a way that suggests the rights holder has endorsed you or your use of the dataset. Note that further permission may be required for any content within the dataset that is identified as belonging to a third party.",
+        "url": "http://creativecommons.org/licenses/by/4.0",
+        "category": "Creative",
+        "short_name": "CC BY 4.0",
+        "full_name": "Creative Commons Attribution 4.0 International"
+      },
+      "related_links": [],
+      "funders": [
+        {
+          "name": "DeepNet Research and Development Lab"
+        }
+      ],
+      "customer_id": "7377952c-6404-4428-bbfc-77242cfc301e",
+      "modified_on": "2025-11-06T18:25:15.188Z",
+      "created_on": "2025-10-28T16:59:17.93Z",
+      "confidential": false,
+      "links": {
+        "view": "https://data.mendeley.com/datasets/kx9rx8p2mz"
+      },
+      "repository": {
+        "id": "MENDELEY_DATA",
+        "name": "Mendeley Data"
+      },
+      "file_count": 1,
+      "total_mb": 474.84,
+      "sample_files": [
+        {
+          "filename": "Original Images.zip",
+          "size_mb": 474.84,
+          "url": "https://data.mendeley.com/public-files/datasets/kx9rx8p2mz/files/fdab2bd9-ed8b-4156-8d96-0b5d8f18f4ed/file_downloaded"
+        }
+      ]
+    },
+    "hx6f852hw4": {
+      "id": "hx6f852hw4",
+      "doi": {
+        "id": "10.17632/hx6f852hw4.2",
+        "status": "allocated",
+        "prefix": "10.17632"
+      },
+      "name": "Rice Leaf Bacterial and Fungal Disease Dataset",
+      "description": "This is a rice leaf disease dataset:\nThis data set contains an image dataset of eight different Bangladeshi rice leaf diseases\u2014There are 1,701 original images in the entire collection. We gathered these photographs over a period of four months, from July 2023 to October 2023, from separate locations of Sirajganj and Pabna Zilla under a variety of outdoor lighting situations as well as inside lighting with acceptable backgrounds. The file also includes 5188 extra augmented photos.\nThe data set contains eight rice leaf diseases,Bacterial Leaf Blight (Xanthomonas oryzae pv. oryzae), Brown Spot (Cochliobolus miyabeanus), Leaf scald (Microdochium oryzae), Narrow Brown Leaf Spot (Cercospora janseana), Rice Hispa (Dicladispa armigera), Sheath Blight (Rhizoctonia solani), Leaf Blast (Pyricularia oryzae) and Healthy Rice Leaf. This dataset will benefit researchers applying machine learning in several ways.",
+      "version": 2,
+      "contributors": [
+        {
+          "profile_id": "7d742eb0-e56e-44d0-9100-be5b0b663ad1",
+          "first_name": "Mehedi",
+          "last_name": "Hasan"
+        },
+        {
+          "first_name": "Sonia",
+          "last_name": "Khatun"
+        },
+        {
+          "first_name": "Md. Abu ",
+          "last_name": "Raihan"
+        },
+        {
+          "profile_id": "a6cd5538-106d-3e6b-9aeb-baf599707e5a",
+          "first_name": "Abdul Hasib",
+          "last_name": "Uddin"
+        }
+      ],
+      "versions": [
+        {
+          "version": 2,
+          "available": true,
+          "publish_date": "2023-11-27T19:44:33.152Z"
+        },
+        {
+          "version": 1,
+          "available": true,
+          "publish_date": "2023-10-31T20:27:04.45Z"
+        }
+      ],
+      "articles": [],
+      "categories": [
+        {
+          "id": "data.elsevier.com/vocabulary/OmniScience/Concept-189720738",
+          "label": "Artificial Intelligence"
+        },
+        {
+          "id": "data.elsevier.com/vocabulary/OmniScience/Concept-210638737",
+          "label": "Disease"
+        },
+        {
+          "id": "data.elsevier.com/vocabulary/OmniScience/Concept-249523402",
+          "label": "Machine Learning"
+        },
+        {
+          "id": "data.elsevier.com/vocabulary/OmniScience/Concept-249563483",
+          "label": "Bacterial Disease"
+        },
+        {
+          "id": "data.elsevier.com/vocabulary/OmniScience/Concept-249563859",
+          "label": "Rice"
+        },
+        {
+          "id": "data.elsevier.com/vocabulary/OmniScience/Concept-253046992",
+          "label": "Image Classification"
+        },
+        {
+          "id": "data.elsevier.com/vocabulary/OmniScience/Concept-442095486",
+          "label": "Deep Learning"
+        }
+      ],
+      "institutions": [
+        {
+          "id": "bf1f1512-2639-559c-bf64-6ff79936cfcf",
+          "name": "Khwaja Yunus Ali University",
+          "ror_id": "https://ror.org/03fyk4w54"
+        }
+      ],
+      "metrics": {
+        "views": 0,
+        "file_downloads": 0,
+        "file_previews": 0
+      },
+      "available": true,
+      "size": 3680462138,
+      "owner": {
+        "profile_id": "7d742eb0-e56e-44d0-9100-be5b0b663ad1",
+        "first_name": "Mehedi",
+        "last_name": "Hasan"
+      },
+      "channel": "WEB",
+      "owner_id": "7d742eb0-e56e-44d0-9100-be5b0b663ad1",
+      "publish_date": "2023-11-27T19:44:33.152Z",
+      "data_licence": {
+        "id": "01d9c749-3c4d-4431-9df3-620b2dcfe144",
+        "description": "You can share, copy and modify this dataset so long as you give appropriate credit, provide a link to the CC BY license, and indicate if changes were made, but you may not do so in a way that suggests the rights holder has endorsed you or your use of the dataset. Note that further permission may be required for any content within the dataset that is identified as belonging to a third party.",
+        "url": "http://creativecommons.org/licenses/by/4.0",
+        "category": "Creative",
+        "short_name": "CC BY 4.0",
+        "full_name": "Creative Commons Attribution 4.0 International"
+      },
+      "related_links": [],
+      "funders": [],
+      "customer_id": "7377952c-6404-4428-bbfc-77242cfc301e",
+      "modified_on": "2023-11-25T08:38:38.176Z",
+      "created_on": "2023-10-30T13:51:06.353Z",
+      "confidential": false,
+      "links": {
+        "view": "https://data.mendeley.com/datasets/hx6f852hw4"
+      },
+      "repository": {
+        "id": "MENDELEY_DATA",
+        "name": "Mendeley Data"
+      },
+      "file_count": 2,
+      "total_mb": 3509.96,
+      "sample_files": [
+        {
+          "filename": "Augmented Images.zip",
+          "size_mb": 1922.68,
+          "url": "https://data.mendeley.com/public-files/datasets/hx6f852hw4/files/6a707231-39db-4818-a7b7-fcc8aa9014a3/file_downloaded"
+        },
+        {
+          "filename": "Original Images.zip",
+          "size_mb": 1587.28,
+          "url": "https://data.mendeley.com/public-files/datasets/hx6f852hw4/files/bb4d2847-1cab-4e56-aa7a-4aa73f6dcdfc/file_downloaded"
+        }
+      ]
+    },
+    "znsxdctwtt": {
+      "id": "znsxdctwtt",
+      "doi": {
+        "id": "10.17632/znsxdctwtt.1",
+        "status": "allocated",
+        "prefix": "10.17632"
+      },
+      "name": "Dhan-Shomadhan: A Dataset of Rice Leaf Disease Classification for Bangladeshi Local Rice",
+      "description": "1. Dhan-Shomadhan: A datasets of 5 different harmful diseases of rice leaf called Brown Spot, Leaf Scaled, Rice Blast, Rice Turngo, Steath Blight.\n\n2. Dhan-Shomadhan datasets contains 1106 picture in two different background variation named field background picture and white background picture. \n\n3. Dhan-Shomadhan datasets can use for rice leaf diseases classification, diseases detection using Computer Vision and Pattern Recognition for different rice leaf disease.",
+      "version": 1,
+      "contributors": [
+        {
+          "institution": {
+            "name": "Daffodil International University"
+          },
+          "profile_id": "05fd317b-b1ed-3861-b59f-9da3daa0cc79",
+          "first_name": "Md Fahad",
+          "last_name": "Hossain"
+        },
+        {
+          "institution": {
+            "name": "Independent University, Bangladesh"
+          },
+          "first_name": "Sheikh ",
+          "last_name": "Abujar "
+        },
+        {
+          "institution": {
+            "name": "Daffodil International University"
+          },
+          "first_name": "Sheak Rashed Haider ",
+          "last_name": "Noori"
+        },
+        {
+          "institution": {
+            "name": "University of Liberal Arts Bangladesh"
+          },
+          "first_name": "Syed Akhter ",
+          "last_name": "Hossain"
+        }
+      ],
+      "versions": [
+        {
+          "version": 1,
+          "available": true,
+          "publish_date": "2021-04-06T07:16:13.099Z"
+        }
+      ],
+      "articles": [],
+      "categories": [
+        {
+          "id": "data.elsevier.com/vocabulary/OmniScience/Concept-249523435",
+          "label": "Image Capture"
+        },
+        {
+          "id": "data.elsevier.com/vocabulary/OmniScience/Concept-249563859",
+          "label": "Rice"
+        },
+        {
+          "id": "data.elsevier.com/vocabulary/OmniScience/Concept-256995533",
+          "label": "Recognition"
+        }
+      ],
+      "institutions": [
+        {
+          "id": "0ad97c43-5173-56e6-bbe6-46dad5323862",
+          "name": "Daffodil International University",
+          "ror_id": "https://ror.org/052t4a858"
+        }
+      ],
+      "metrics": {
+        "views": 0,
+        "file_downloads": 0,
+        "file_previews": 0
+      },
+      "available": true,
+      "size": 2233826529,
+      "owner": {
+        "institution": {
+          "name": "Daffodil International University"
+        },
+        "profile_id": "05fd317b-b1ed-3861-b59f-9da3daa0cc79",
+        "first_name": "Md Fahad",
+        "last_name": "Hossain"
+      },
+      "channel": "WEB",
+      "owner_id": "05fd317b-b1ed-3861-b59f-9da3daa0cc79",
+      "publish_date": "2021-04-06T07:16:13.099Z",
+      "data_licence": {
+        "id": "01d9c749-3c4d-4431-9df3-620b2dcfe144",
+        "description": "You can share, copy and modify this dataset so long as you give appropriate credit, provide a link to the CC BY license, and indicate if changes were made, but you may not do so in a way that suggests the rights holder has endorsed you or your use of the dataset. Note that further permission may be required for any content within the dataset that is identified as belonging to a third party.",
+        "url": "http://creativecommons.org/licenses/by/4.0",
+        "category": "Creative",
+        "short_name": "CC BY 4.0",
+        "full_name": "Creative Commons Attribution 4.0 International"
+      },
+      "related_links": [],
+      "funders": [],
+      "customer_id": "7377952c-6404-4428-bbfc-77242cfc301e",
+      "modified_on": "2021-04-06T07:16:13.099Z",
+      "created_on": "2021-04-05T18:20:24.022Z",
+      "confidential": false,
+      "links": {
+        "view": "https://data.mendeley.com/datasets/znsxdctwtt"
+      },
+      "repository": {
+        "id": "MENDELEY_DATA",
+        "name": "Mendeley Data"
+      },
+      "file_count": 1107,
+      "total_mb": 2130.34,
+      "sample_files": [
+        {
+          "filename": "bs_wb_0.jpg",
+          "size_mb": 1.98,
+          "url": "https://data.mendeley.com/public-files/datasets/znsxdctwtt/files/fa797127-1fd9-40e4-a5ef-518ca56871e4/file_downloaded"
+        },
+        {
+          "filename": "bs_wb_1.jpg",
+          "size_mb": 1.87,
+          "url": "https://data.mendeley.com/public-files/datasets/znsxdctwtt/files/b9aada7e-e448-48f2-8ce9-970ab0c0112a/file_downloaded"
+        },
+        {
+          "filename": "bs_wb_10.jpg",
+          "size_mb": 1.76,
+          "url": "https://data.mendeley.com/public-files/datasets/znsxdctwtt/files/be82abc1-7632-4414-bd8a-c5e04e1f0406/file_downloaded"
+        },
+        {
+          "filename": "bs_wb_11.jpg",
+          "size_mb": 1.63,
+          "url": "https://data.mendeley.com/public-files/datasets/znsxdctwtt/files/f6853608-817e-45ea-9a0b-252c6666f5fa/file_downloaded"
+        },
+        {
+          "filename": "bs_wb_12.jpg",
+          "size_mb": 1.75,
+          "url": "https://data.mendeley.com/public-files/datasets/znsxdctwtt/files/842c3b42-ef64-41ee-aa5a-e411b818b270/file_downloaded"
+        }
+      ]
+    }
+  }
+}

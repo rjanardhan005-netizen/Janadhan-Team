@@ -1,0 +1,11 @@
+{
+  "tested": 12940,
+  "routed": 376,
+  "graded_routed": 202,
+  "graded_wrong_to_right": 11,
+  "graded_right_to_wrong": 6,
+  "max_abs_difference": 5.960464477539062e-07,
+  "identical_stages": true,
+  "identical_disease_logits": true,
+  "reversed_map_refused": true
+}

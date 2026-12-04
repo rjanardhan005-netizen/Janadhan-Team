@@ -1,0 +1,47 @@
+{
+  "assistant_name": "PhytoSim AI",
+  "model_identifier": "PhytoSim-AKM-v3",
+  "version": "3.0.0-cpt-sft",
+  "developer": "Janardhan-Team",
+  "research_project": "PhytoSim",
+  "base_model": {
+    "name": "MiniMind-3",
+    "repo": "https://huggingface.co/jingyaogong/minimind-3",
+    "upstream_repo": "https://github.com/jingyaogong/minimind",
+    "author": "jingyaogong",
+    "license": "Apache-2.0",
+    "architecture": "Qwen3ForCausalLM (Decoder-Only GQA + RoPE + SwiGLU + QK-Norm)",
+    "parameters": 63912192,
+    "vocab_size": 6400
+  },
+  "specialization": "Agricultural intelligence and plant pathology",
+  "crops_covered": [
+    "apple",
+    "chilli",
+    "corn",
+    "cotton",
+    "grape",
+    "groundnut",
+    "orange",
+    "peach",
+    "potato",
+    "rice",
+    "soybean",
+    "strawberry",
+    "tomato"
+  ],
+  "training_hardware": "NVIDIA RTX 4050 Laptop GPU, 6GB VRAM",
+  "deployment": "Local, offline-capable",
+  "knowledge_integration": [
+    "CVDDM",
+    "MCCE",
+    "AKM",
+    "DPSM",
+    "Hybrid RAG"
+  ],
+  "training_attribution": {
+    "from_scratch": false,
+    "method": "Agricultural Continued Pretraining (CPT) + ChatML Identity & Domain Supervised Fine-Tuning (SFT)",
+    "statement": "Original base weights pretrained by jingyaogong (MiniMind-3, Apache-2.0). Domain adaptation, agricultural CPT, ChatML SFT, identity specialization, and CVDDM/MCCE/DPSM/RAG integration developed by Janardhan-Team."
+  }
+}

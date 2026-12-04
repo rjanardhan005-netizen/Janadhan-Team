@@ -1,0 +1,122 @@
+{
+  "split_counts": {
+    "train": {
+      "ungraded_diseased": 51013,
+      "ungraded_healthy": 16047,
+      "graded": 1143,
+      "of_healthy_ambiguous_rice_stage1": 109
+    },
+    "val": {
+      "ungraded_diseased": 9568,
+      "ungraded_healthy": 3117,
+      "graded": 244,
+      "of_healthy_ambiguous_rice_stage1": 24
+    },
+    "test": {
+      "ungraded_diseased": 9578,
+      "ungraded_healthy": 3113,
+      "graded": 249,
+      "of_healthy_ambiguous_rice_stage1": 24
+    }
+  },
+  "source_grade_counts": {
+    "train/cotton/bacterial_blight": {
+      "critical": 13,
+      "mild": 33,
+      "moderate": 36
+    },
+    "train/cotton/leaf_curl_virus": {
+      "critical": 7,
+      "mild": 5,
+      "moderate": 3
+    },
+    "train/cotton/fusarium_wilt": {
+      "critical": 7,
+      "mild": 15,
+      "moderate": 12
+    },
+    "train/rice/sheath_blight": {
+      "critical": 68,
+      "mild": 513,
+      "moderate": 246,
+      "severe": 185
+    },
+    "val/cotton/bacterial_blight": {
+      "critical": 3,
+      "mild": 7,
+      "moderate": 7
+    },
+    "val/cotton/leaf_curl_virus": {
+      "critical": 2,
+      "mild": 2,
+      "moderate": 1
+    },
+    "val/cotton/fusarium_wilt": {
+      "critical": 2,
+      "mild": 2,
+      "moderate": 2
+    },
+    "val/rice/sheath_blight": {
+      "critical": 15,
+      "mild": 109,
+      "moderate": 53,
+      "severe": 39
+    },
+    "test/cotton/bacterial_blight": {
+      "critical": 3,
+      "mild": 10,
+      "moderate": 7
+    },
+    "test/cotton/leaf_curl_virus": {
+      "critical": 2,
+      "mild": 2,
+      "moderate": 1
+    },
+    "test/cotton/fusarium_wilt": {
+      "critical": 2,
+      "mild": 2,
+      "moderate": 3
+    },
+    "test/rice/sheath_blight": {
+      "critical": 15,
+      "mild": 110,
+      "moderate": 53,
+      "severe": 39
+    }
+  },
+  "missing_or_changed_graded_files": [],
+  "cross_split_distinct_values": {
+    "id": 0,
+    "dup_group_id": 0,
+    "sha256": 0,
+    "processed_sha256": 0,
+    "dhash": 0
+  },
+  "baxade_tomato": {
+    "folder_counts": {
+      "0%": 553,
+      "0.1%-10%": 360,
+      "11%-25%": 430,
+      "26%-50%": 345,
+      "51%+": 716
+    },
+    "exact_raw_hash_split_or_other": {
+      "train": 1365,
+      "unmatched": 483,
+      "val": 278,
+      "test": 278
+    },
+    "exact_match_diseases": {
+      "healthy": 384,
+      "late_blight": 1537
+    },
+    "conflicting_hashes": 4
+  },
+  "citrusUAT": {
+    "Images": 953,
+    "Masks": 953,
+    "ROIs": 953
+  },
+  "potato_jpg": 1561,
+  "diamos_named_files": []
+}

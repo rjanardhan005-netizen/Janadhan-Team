@@ -1,0 +1,69 @@
+{
+  "stage": "pretrain",
+  "synthetic_test": false,
+  "snapshot": {
+    "manifest": "7378e5e58347f2e43583120a74b38c6f036d69bffa93a09ed99fd8a8863ae9d1",
+    "stage": "pretrain",
+    "counts": {
+      "train": {
+        "documents": 143631
+      },
+      "val": {
+        "documents": 9900
+      },
+      "test": {
+        "documents": 9661
+      }
+    },
+    "images": null,
+    "prior_manifest": null,
+    "taxonomy": null
+  },
+  "field": "token_budget",
+  "candidates": [
+    {
+      "size": 512,
+      "accumulation": 8,
+      "units": 22368,
+      "units_per_second": 7638.146888814197,
+      "cuda_peak_reserved_mib": 1132.0,
+      "sampled_board_peak_mib": 1425,
+      "board_total_mib": 6141,
+      "samples": 47,
+      "headroom_mib": 4716
+    },
+    {
+      "size": 1024,
+      "accumulation": 4,
+      "units": 22368,
+      "units_per_second": 15276.476357032014,
+      "cuda_peak_reserved_mib": 1198.0,
+      "sampled_board_peak_mib": 1526,
+      "board_total_mib": 6141,
+      "samples": 19,
+      "headroom_mib": 4615
+    },
+    {
+      "size": 2048,
+      "accumulation": 2,
+      "units": 21088,
+      "units_per_second": 20658.511609900328,
+      "cuda_peak_reserved_mib": 1398.0,
+      "sampled_board_peak_mib": 1726,
+      "board_total_mib": 6141,
+      "samples": 14,
+      "headroom_mib": 4415
+    }
+  ],
+  "selected": {
+    "size": 2048,
+    "accumulation": 2,
+    "units": 21088,
+    "units_per_second": 20658.511609900328,
+    "cuda_peak_reserved_mib": 1398.0,
+    "sampled_board_peak_mib": 1726,
+    "board_total_mib": 6141,
+    "samples": 14,
+    "headroom_mib": 4415
+  }
+}

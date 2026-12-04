@@ -1,0 +1,53 @@
+{
+  "tokenizer_used": "data\\manifests\\akm_bpe_8192.tokenizer.json",
+  "vocab_size": 8192,
+  "pretrain_records": {
+    "train": 143631,
+    "val": 9900,
+    "eval": 9661
+  },
+  "pretrain_tokens_bpe8192": {
+    "train": 53264336,
+    "val": 3688016,
+    "eval": 3577065
+  },
+  "pretrain_total_tokens_bpe8192": 60529417,
+  "pretrain_total_words": 40468907,
+  "sft_records": {
+    "train": 28466,
+    "val": 2710,
+    "eval": 2711
+  },
+  "sft_tokens_bpe8192": {
+    "train": 3260286,
+    "val": 310229,
+    "eval": 312211
+  },
+  "sft_total_tokens_bpe8192": 3882726,
+  "sft_total_words": 1811681,
+  "combined_total_tokens_bpe8192": 64412143,
+  "combined_total_words": 42280588,
+  "processed_jsonl_mb": 309.43,
+  "tokens_by_source_bpe8192": {
+    "wikipedia_en": 437450,
+    "BAAI/IndustryCorpus_agriculture": 60091967,
+    "KisanVaani/agriculture-qa-english-only": 131702,
+    "talhakk/agriculture-qa": 901560,
+    "manifesta/verified-agronomy-17k": 2849464
+  },
+  "crop_mention_counts": {
+    "apple": 2310,
+    "chilli": 1562,
+    "corn": 19465,
+    "cotton": 5026,
+    "grape": 1969,
+    "groundnut": 963,
+    "orange": 3793,
+    "peach": 617,
+    "potato": 4056,
+    "rice": 9039,
+    "soybean": 5317,
+    "strawberry": 765,
+    "tomato": 3446
+  }
+}

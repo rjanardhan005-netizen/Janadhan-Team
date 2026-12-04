@@ -1,0 +1,26 @@
+{
+  "checkpoint": "runs\\akm-freeze01\\sft-run\\best.pt",
+  "eval_file": "data\\processed\\text\\sft_eval.jsonl",
+  "sample_count": 100,
+  "akm_direct": {
+    "count": 100.0,
+    "bleu_4": 0.2487418077576218,
+    "rouge_l": 0.4597672260776397,
+    "bertscore_precision": 0.7930436104536056,
+    "bertscore_recall": 0.778684357702732,
+    "bertscore_f1": 0.7855370132759202
+  },
+  "akm_plus_rag": {
+    "count": 100.0,
+    "bleu_4": 0.03795827988485268,
+    "rouge_l": 0.044072652398920685,
+    "bertscore_precision": 0.45933685630559923,
+    "bertscore_recall": 0.453542475104332,
+    "bertscore_f1": 0.45617446743307455
+  },
+  "rag_status_counts": {
+    "rejected_unsupported": 90,
+    "akm_grounded": 4,
+    "fallback_retrieved_evidence_akm_ungrounded": 6
+  }
+}

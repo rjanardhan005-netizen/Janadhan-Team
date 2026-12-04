@@ -1,0 +1,44 @@
+{
+  "synthetic_compute_test": true,
+  "device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "torch": "2.5.1+cu121",
+  "vision_classes": 26,
+  "optimizer_steps": 60,
+  "config": {
+    "severity_mode": "grade",
+    "vision_size": 224,
+    "vision_batch": 4,
+    "context": 256,
+    "token_budget": 1024,
+    "vocab_size": 8192,
+    "width": 576,
+    "layers": 12,
+    "heads": 9,
+    "accumulation": 4,
+    "learning_rate": 0.0003,
+    "epochs": 8,
+    "patience": 2,
+    "checkpoint_blocks": true,
+    "seed": 417
+  },
+  "results": {
+    "vision": {
+      "units": 960,
+      "seconds": 7.8430146999889985,
+      "units_per_second": 122.40191262185785,
+      "sampled_rss_mib": 1319.1796875,
+      "cuda_peak_allocated_mib": 269.32421875,
+      "cuda_peak_reserved_mib": 286.0,
+      "trainable_parameters": 4215348
+    },
+    "pretrain": {
+      "units": 245760,
+      "seconds": 10.794170400011353,
+      "units_per_second": 22767.845132381968,
+      "sampled_rss_mib": 1546.6171875,
+      "cuda_peak_allocated_mib": 1067.763671875,
+      "cuda_peak_reserved_mib": 1140.0,
+      "trainable_parameters": 52732800
+    }
+  }
+}

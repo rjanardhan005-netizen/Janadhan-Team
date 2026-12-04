@@ -1,0 +1,644 @@
+{
+  "shards": [
+    {
+      "path": "data\\processed\\text_v3\\pretrain_train_part_000.jsonl",
+      "bytes": 269384341,
+      "counts": {
+        "docs": 143631,
+        "text_bytes": 223249327,
+        "heldout_document_matches": 0,
+        "duplicates": 0,
+        "exact_question_as_whole_doc": 0,
+        "toy_phrase_docs": 6
+      },
+      "sources": {
+        "wikipedia_en": 1112,
+        "BAAI/IndustryCorpus_agriculture": 142519
+      },
+      "licenses": {
+        "CC-BY-SA-4.0": 1112,
+        "Apache-2.0": 142519
+      }
+    },
+    {
+      "path": "data\\processed\\text_v3\\pretrain_train_part_001.jsonl",
+      "bytes": 536944770,
+      "counts": {
+        "docs": 74786,
+        "text_bytes": 510660827,
+        "heldout_document_matches": 0,
+        "duplicates": 0,
+        "exact_question_as_whole_doc": 0,
+        "toy_phrase_docs": 12
+      },
+      "sources": {
+        "BAAI/IndustryCorpus_agriculture": 74786
+      },
+      "licenses": {
+        "Apache-2.0": 74786
+      }
+    },
+    {
+      "path": "data\\processed\\text_v3\\pretrain_train_part_002.jsonl",
+      "bytes": 536925895,
+      "counts": {
+        "docs": 74850,
+        "text_bytes": 510304733,
+        "heldout_document_matches": 0,
+        "duplicates": 0,
+        "exact_question_as_whole_doc": 0,
+        "toy_phrase_docs": 8
+      },
+      "sources": {
+        "BAAI/IndustryCorpus_agriculture": 74850
+      },
+      "licenses": {
+        "Apache-2.0": 74850
+      }
+    },
+    {
+      "path": "data\\processed\\text_v3\\pretrain_train_part_003.jsonl",
+      "bytes": 536936654,
+      "counts": {
+        "docs": 72465,
+        "text_bytes": 511140479,
+        "heldout_document_matches": 0,
+        "duplicates": 0,
+        "exact_question_as_whole_doc": 0,
+        "toy_phrase_docs": 9
+      },
+      "sources": {
+        "BAAI/IndustryCorpus_agriculture": 72465
+      },
+      "licenses": {
+        "Apache-2.0": 72465
+      }
+    },
+    {
+      "path": "data\\processed\\text_v3\\pretrain_train_part_004.jsonl",
+      "bytes": 536930903,
+      "counts": {
+        "docs": 69749,
+        "text_bytes": 511943765,
+        "heldout_document_matches": 0,
+        "duplicates": 0,
+        "exact_question_as_whole_doc": 0,
+        "toy_phrase_docs": 8
+      },
+      "sources": {
+        "BAAI/IndustryCorpus_agriculture": 69749
+      },
+      "licenses": {
+        "Apache-2.0": 69749
+      }
+    },
+    {
+      "path": "data\\processed\\text_v3\\pretrain_train_part_005.jsonl",
+      "bytes": 536925512,
+      "counts": {
+        "docs": 67155,
+        "text_bytes": 512762082,
+        "heldout_document_matches": 0,
+        "duplicates": 0,
+        "exact_question_as_whole_doc": 0,
+        "toy_phrase_docs": 7
+      },
+      "sources": {
+        "BAAI/IndustryCorpus_agriculture": 67155
+      },
+      "licenses": {
+        "Apache-2.0": 67155
+      }
+    },
+    {
+      "path": "data\\processed\\text_v3\\pretrain_train_part_006.jsonl",
+      "bytes": 348737788,
+      "counts": {
+        "docs": 42586,
+        "text_bytes": 333346638,
+        "heldout_document_matches": 0,
+        "duplicates": 0,
+        "exact_question_as_whole_doc": 0,
+        "toy_phrase_docs": 5
+      },
+      "sources": {
+        "BAAI/IndustryCorpus_agriculture": 42586
+      },
+      "licenses": {
+        "Apache-2.0": 42586
+      }
+    },
+    {
+      "path": "data\\processed\\text_v3\\pretrain_train_part_007.jsonl",
+      "bytes": 536882185,
+      "counts": {
+        "docs": 60220,
+        "text_bytes": 514838336,
+        "heldout_document_matches": 0,
+        "duplicates": 0,
+        "exact_question_as_whole_doc": 0,
+        "toy_phrase_docs": 25
+      },
+      "sources": {
+        "BAAI/IndustryCorpus_agriculture": 19378,
+        "BAAI/IndustryCorpus2_agriculture_high": 40842
+      },
+      "licenses": {
+        "Apache-2.0": 60220
+      }
+    },
+    {
+      "path": "data\\processed\\text_v3\\pretrain_train_part_008.jsonl",
+      "bytes": 536863397,
+      "counts": {
+        "docs": 44396,
+        "text_bytes": 519324398,
+        "heldout_document_matches": 0,
+        "duplicates": 0,
+        "exact_question_as_whole_doc": 0,
+        "toy_phrase_docs": 6
+      },
+      "sources": {
+        "BAAI/IndustryCorpus2_agriculture_high": 44396
+      },
+      "licenses": {
+        "Apache-2.0": 44396
+      }
+    },
+    {
+      "path": "data\\processed\\text_v3\\pretrain_train_part_009.jsonl",
+      "bytes": 536891979,
+      "counts": {
+        "docs": 42886,
+        "text_bytes": 519729518,
+        "heldout_document_matches": 0,
+        "duplicates": 0,
+        "exact_question_as_whole_doc": 0,
+        "toy_phrase_docs": 6
+      },
+      "sources": {
+        "BAAI/IndustryCorpus2_agriculture_high": 42886
+      },
+      "licenses": {
+        "Apache-2.0": 42886
+      }
+    },
+    {
+      "path": "data\\processed\\text_v3\\pretrain_train_part_010.jsonl",
+      "bytes": 14691314,
+      "counts": {
+        "docs": 1116,
+        "text_bytes": 14242343,
+        "heldout_document_matches": 0,
+        "duplicates": 0,
+        "exact_question_as_whole_doc": 0
+      },
+      "sources": {
+        "BAAI/IndustryCorpus2_agriculture_high": 1116
+      },
+      "licenses": {
+        "Apache-2.0": 1116
+      }
+    }
+  ],
+  "samples": [
+    [
+      "pretrain_train_part_000.jsonl",
+      130760,
+      "pt_0148613",
+      "Although the sharecropping system was primarily a post-Civil War development, it did exist in antebellum Mississippi, especially in the northeastern part of the state, an area with few slaves or plantations, and most likely existed in Tennessee.\n\nSharecropping, along with tenant farming, was a dominant form in the cotton South from the 1870s to the 1950s, am"
+    ],
+    [
+      "pretrain_train_part_000.jsonl",
+      47026,
+      "pt_0053256",
+      "\"Nobody else in the world is growing algae like we are.\" By using renewable energy technologies, Reeves has been able to cut energy costs and energy consumption by 95 percent, he said. The process is simple. It starts in the lab, where algae is cultivated in petri dishes. It is then transferred to the nursery, or the green stage, where the algae is put into "
+    ],
+    [
+      "pretrain_train_part_000.jsonl",
+      116961,
+      "pt_0132853",
+      "In Indonesia and Malaysia, as Demand for Palm Oil Grows, so do Environmental, Labor Concerns Project overview\nLong a preferred cooking ingredient in developing countries, palm oil is now in greater demand in Western markets because of its low price and long shelf life. Image by Jason Motlagh. Malaysia, 2012. How \"Green\" Biofuel is Destroying the Malaysian Ra"
+    ],
+    [
+      "pretrain_train_part_000.jsonl",
+      40620,
+      "pt_0046090",
+      "New Iowa Dairy Princess Hails from Oelwein\nLogan Worden, 19, of Oelwein was crowned the 59th Iowa Dairy Princess at the Iowa State Fairgrounds on the eve of the fair’s opening (Wed., Aug. 8). Worden, daughter of Dennis and Joan Worden, will use the title to make connections with consumers over the coming year, helping them to understand the dedication of dai"
+    ],
+    [
+      "pretrain_train_part_000.jsonl",
+      55476,
+      "pt_0062922",
+      "What consumers really love is Lady Alice's flavor and cooking qualities. The heirloom-like Lady Alice apple is similar to a fine wine – flavorful and complex. The apples are harvested in the fall, stored and sold to consumers at their flavor peak. They are characterized by pinkish red striped over a banana-yellow background and sweet, crisp, dense flesh with"
+    ],
+    [
+      "pretrain_train_part_000.jsonl",
+      58472,
+      "pt_0066275",
+      "\"There are so many visions of sustainability that you would think they couldn't live on the same stage, and yet we're going to try to have them on the same stage today.\" Thus began a \"crash course in sustainability,\" as Corby put it, featuring four panelists from the worlds of agricultural policy, the organic foods industry, and biotechnology: Sarah Stokes A"
+    ],
+    [
+      "pretrain_train_part_001.jsonl",
+      37040,
+      "baai_v3_rank_250.jsonl_58727",
+      "Greenwashing Corn: Industrial Ag Tries to Bolster its Tarnished Image\nDonald Carr\nThe Republic of Awesome\nStarting this week (June 1) in Washington, DC, the National Corn Growers Association and its affiliated state associations are rolling out a $1 million ad campaign to boost corn's tarnished image. It's targeted at lawmakers in the nation's capital, the p"
+    ],
+    [
+      "pretrain_train_part_001.jsonl",
+      24344,
+      "baai_v3_rank_250.jsonl_38398",
+      "Follow @@mwilson1977\nCompetition Workshop Takes Closer Look At Farm And Retail Margins\nHolder says Justice Department can's solve all of ag's problems.\nPublished on: Dec 9, 2010\nWASHINGTON, D.C. - American farmers can't expect antitrust enforcement to solve every problem said Eric Holder, U.S. Attorney General, in opening comments at today's USDA/Department "
+    ],
+    [
+      "pretrain_train_part_001.jsonl",
+      39602,
+      "baai_v3_rank_250.jsonl_62256",
+      "FAO/WFP CROP AND FOOD SECURITY ASSESSMENT MISSION TO THE SYRIAN ARAB REPUBLIC, 5 July 2013 (edited)\n[Source: FAO, full PDF document: (LINK). Extract, edited.] S P E C I A L R E P O R T - FAO/WFP CROP AND FOOD SECURITY ASSESSMENT MISSION TO THE SYRIAN ARAB REPUBLIC, 5 July 2013 FOOD AND AGRICULTURE ORGANIZATION OF THE UNITED NATIONS, ROME / WORLD FOOD PROGRAM"
+    ],
+    [
+      "pretrain_train_part_001.jsonl",
+      20354,
+      "baai_v3_rank_250.jsonl_32400",
+      "Division of Library & Information Services | Florida Department of State | About Us |\nAll Collections Florida Photographic Collection Video\nCall and Brevard Family Papers Confederate Pension Applications Florida Broadsides Florida Folklife Collection Spanish Land Grants World War I Service Cards WPA Church Records\nThe Florida Memory Blog Home > Blog\nCategory"
+    ],
+    [
+      "pretrain_train_part_001.jsonl",
+      57763,
+      "baai_v3_rank_250.jsonl_96194",
+      "Meet the farmers of South Durham Farmers’ Market\nJamica Ashley\nProduce at the South Durham Farmers' Market.\nPart of buying food locally is getting to know the farmers who grow it.\nGuests at the South Regional Library branch Sunday had the opportunity to do just that as farmers who sell each week at the South Durham Farmers’ Market talked about what they do a"
+    ],
+    [
+      "pretrain_train_part_001.jsonl",
+      60901,
+      "baai_v3_rank_250.jsonl_102429",
+      "Helpful? Lawn Mowing Season\nMy quest for a greener lawn mowing option\nPosted on Jun 21 2012 by Alex Wilson Image 1 of 4\nBlack & Decker's 36-volt battery-powered electric mower is top-rated by Consumer Reports.\nI’ve never liked mowing the lawn. And it’s not just because of the gasoline used in the process.\nLawns carry huge environmental burdens in this countr"
+    ],
+    [
+      "pretrain_train_part_002.jsonl",
+      69712,
+      "baai_v3_rank_250.jsonl_302911",
+      "COTTON SPIN: Will the boom in U.S. cotton exports continue? Apr 21, 2017 USDA announces 2017 cotton loan rate differentials Apr 18, 2017 With new farm bill looming, next agriculture census critically important Apr 17, 2017 2020 Strategic Plan Positions Peanuts for Optimistic Future Apr 19, 2017 Peanut program should survive but needs fine tuning\nRon Smith 1 "
+    ],
+    [
+      "pretrain_train_part_002.jsonl",
+      38328,
+      "baai_v3_rank_250.jsonl_210681",
+      "Person of interest located in hit-and-run Auglaize County under flash flood watch County mulls solar savings You are hereHome » Time to listen\nTime to listen CELINA — For the past year, the Ohio Department of Agriculture’s administrators have spent a lot of their time — listening.\nThey listened to farmers as well as representatives of commodity groups, Farm "
+    ],
+    [
+      "pretrain_train_part_002.jsonl",
+      139,
+      "baai_v3_rank_250.jsonl_130450",
+      "Georgia labor report requests federal help\nPaul Hollis\n• Surveys and studies conducted since the passage of the Georgia labor law have revealed farm labor shortages and negative economic impacts.\n• Though none of the findings mention the law specifically, many farmers complained that House Bill 87 frightened away immigrant workers, resulting in some crops ro"
+    ],
+    [
+      "pretrain_train_part_002.jsonl",
+      14392,
+      "baai_v3_rank_250.jsonl_158200",
+      "> News > Shipping Profiles > AMHPAC girds for tomato battle AMHPAC girds for tomato battle Resize text 0 Comments\n11/16/2012 03:17:00 PMMike Hornick\nIn recent years La Asociación Mexicana de Horticultura Protegida (AMHPAC) has devoted its main energies to getting its own house in order. Issues such as traceability, food safety and social responsibility were "
+    ],
+    [
+      "pretrain_train_part_002.jsonl",
+      49439,
+      "baai_v3_rank_250.jsonl_236844",
+      "Bieber Inducted Into Hereford Hall of Fame\nDownload Press Release\nKANSAS CITY, Mo. — Ken Bieber of K&B Herefords, Onida, S.D., was inducted into the Hereford Hall of Fame Nov. 2 in Kansas City during the American Hereford Association (AHA) Annual Membership Meeting. The Hall of Fame honor annually recognizes breeders who’ve dynamically influenced the directi"
+    ],
+    [
+      "pretrain_train_part_002.jsonl",
+      3301,
+      "baai_v3_rank_250.jsonl_135823",
+      "April 2011 Archive for The Truth about Trade\nA Kenyan's Determination to Fight Malnutrition\nBy Gilbert Arap Bor – Kapseret, Kenya (www.truthabouttrade.org)\nOne of the paradoxes of food security is that an obese person also can be malnourished.\nWe often associate food insecurity with a lack of calories. This is its classic and most obvious form. In the most e"
+    ],
+    [
+      "pretrain_train_part_003.jsonl",
+      20456,
+      "baai_v3_rank_250.jsonl_405802",
+      "Award of Distinction\nExcellence in Extension\nExcellence in Industry\nExcellence in International Service Award\nExcellence in Regulatory Affairs and Crop Security\nRuth Allen Award\nHewitt Award\nHutchins Award\nKeen Award\nSyngenta Award\nPast Awardees\nAPS > Membership > Awards > Fellows > Steven A. Lommel\nSteven A. Lommel\nSteven A. Lommel was born August 6, 1956, "
+    ],
+    [
+      "pretrain_train_part_003.jsonl",
+      46917,
+      "baai_v3_rank_252.jsonl_55821",
+      "Mega-dairies: Farming solution or big problem?By Matt Ford, for CNN Does the mega-dairy plan sour the debate over farming practices? STORY HIGHLIGHTSProposed dairy with over 8,000 cows in UK could be first in western EuropeConcerns that \"factory farm\" will impact animal welfare and create pollutionCompany that proposed dairy say it is supported by many local"
+    ],
+    [
+      "pretrain_train_part_003.jsonl",
+      57795,
+      "baai_v3_rank_252.jsonl_115157",
+      "Florida Division of Plant Industry 's Images\nOrganization: Florida Department of Agriculture and Consumer Services Country: United States Web: The Division of Plant Industry is the regulatory agency within the Florida Department of Agriculture and Consumer Services that is responsible for protecting Florida’s native and commercially-grown plants from harmful"
+    ],
+    [
+      "pretrain_train_part_003.jsonl",
+      1339,
+      "baai_v3_rank_250.jsonl_323136",
+      "Zeachem signs long-term feedstock agreement for poplar residue\nBy Kris Bevill | May 17, 2011ZeaChem Inc. has signed a long-term feedstock agreement with GreenWood Tree Farm Fund LP for its first commercial-scale cellulosic biorefinery. Poplar tree residuals provided from GTFF, which is managed by GreenWood Resources Inc., will provide the majority of the fee"
+    ],
+    [
+      "pretrain_train_part_003.jsonl",
+      65047,
+      "baai_v3_rank_252.jsonl_150568",
+      "EOA Links\nAgriculture in Alabama\nUSDA National Agricultural Statistics Service\n> Home >> Business and Industry >> Agriculture and Horticulture >> Greenhouse and Floral Production in Alabama\nGreenhouse and Floral Production in Alabama\nGreenhouse production in Alabama began during the first half of the twentieth century by individuals with farming backgrounds "
+    ],
+    [
+      "pretrain_train_part_003.jsonl",
+      55139,
+      "baai_v3_rank_252.jsonl_96420",
+      "Cyrus McCormick Biography for Kids\nCyrus McCormick was an American inventor and businessman. McCormick was born on February 15, 1809 in Rockbridge County, VA. McCormick is remembered in history for his invention of the mechanical reaper, a machine that could cut and gather crops quickly. He is also remembered being the founder of the McCormick Harvesting Com"
+    ],
+    [
+      "pretrain_train_part_004.jsonl",
+      15713,
+      "baai_v3_rank_252.jsonl_319761",
+      "Martin: Season to yield better harvests\nAug 20, 2013 | 2633 views | 0 | 353 | | —File Photo/Tribune-Courier\nLincoln Martin looks out on a soybean field near his office in Marshall County.\nBy Chris WilcoxTribune-Courier News Reportereditor@tribunecourier.comWhile western Kentucky’s growing season is behind schedule because of an unusually wet spring that dela"
+    ],
+    [
+      "pretrain_train_part_004.jsonl",
+      11010,
+      "baai_v3_rank_252.jsonl_277545",
+      "Not Yet Rated Monday - August 07, 2006\nFrom: Cleveland, OH\nRegion: Midwest\nTopic: Wildflowers\nTitle: More on bluebonnets\nAnswered by: Nan Hampton and Dean Garrett QUESTION:\nCan you grow Texas bluebonnets in Madison, OH which is right near Lake Erie? ANSWER:\nThere are six species of the genus Lupinus in Texas. All are officially the state flower. If another s"
+    ],
+    [
+      "pretrain_train_part_004.jsonl",
+      17780,
+      "baai_v3_rank_252.jsonl_328520",
+      "Commons Sitting\nFYLDE WATER BOARD BILL [Lords] (By Order)\nHC Deb 04 July 1956 vol 555 cc1458-74\nOrder for Second Reading read.\nMotion made, and Question proposed, That the Bill be now read a Second time.\nMr. G. B. Drayson\n(Skipton)\nThe reason my I objected to the Bill receiving an unopposed Second Reading on Monday was because it contains matters of vital im"
+    ],
+    [
+      "pretrain_train_part_004.jsonl",
+      31940,
+      "baai_v3_rank_252.jsonl_408027",
+      "Beef safety audit passes muster\nDetails remain but ban may end in June; U.S. to allow checks by Yumi Wijers-Hasegawa\nMay 20, 2006 Article history\nThe U.S. has resolved most of Japan’s concerns about U.S. beef processors, Japanese government officials said Friday, clearing the way for Japan to lift its import ban on U.S. beef.\nAlthough no date has been set, g"
+    ],
+    [
+      "pretrain_train_part_004.jsonl",
+      23140,
+      "baai_v3_rank_252.jsonl_351262",
+      "New York Farmers are Responding to the Census – Are You?\nWBNG News\nUpdated Feb 11, 2013 at 4:52 PM EST\nALBANY, N.Y. (WBNG Binghamton) -- New York farmers and ranchers are not missing an opportunity to have their voices heard and their farms represented in the 2012 Census of Agriculture.\nA news release issued Monday says:\nAccording to the U.S. Department of A"
+    ],
+    [
+      "pretrain_train_part_004.jsonl",
+      58400,
+      "baai_v3_rank_253.jsonl_172505",
+      "Bend raw milk producers free to advertise\n| State agency won’t enforce ban on advertising raw milk\nRawMilk-p1 041714\nAndy Tullis / The Bulletin\nJeff Severson, co-owner of Hope Springs Dairy, hand milks a 3-year-old Jersey milk cow named Bessie at his dairy farm in Bend.\nClick here to enlarge images\nrawmilk-sp1 041714\nJeff Severson makes a sign advertising ra"
+    ],
+    [
+      "pretrain_train_part_005.jsonl",
+      623,
+      "baai_v3_rank_253.jsonl_312210",
+      "Filing period set for conservation boards\nRachael Van Horn\nWoodward County agricultural producer Jerry Hunter is mainly a cattleman.\nOh, he's got a little irrigation and does some forage and feed grass sowing for his cattle to graze. Yet for the most part, Hunter said he spends his time with his cow-calf and stocker operation.\nBut really, Hunter does a lot m"
+    ],
+    [
+      "pretrain_train_part_005.jsonl",
+      16505,
+      "baai_v3_rank_253.jsonl_446883",
+      "Print01 Nov 2013\nMalawi Food Security Outlook October 2013 to March 2014\nFamine Early Warning System Network\nKEY MESSAGES\n• In most of the south, the lean period will start in October as normal but areas of the central and northern regions began the lean period three months earlier than normal as a result of poor rainfall and poor harvests in the 2012/13 sea"
+    ],
+    [
+      "pretrain_train_part_005.jsonl",
+      52508,
+      "baai_v3_rank_254.jsonl_430296",
+      "Senator addresses agriculture, economic challenges\nNational Corn Growers Association | Updated: 04/13/2012 Resize text 1 Comment\nU.S. Senator Roy Blunt, R-Mo., shared his thoughts on today's political environment with St. Louis Agribusiness Club members and guests at a lunch, co-sponsored by the National Corn Growers Association (NCGA). NCGA CEO Rick Tolman "
+    ],
+    [
+      "pretrain_train_part_005.jsonl",
+      25928,
+      "baai_v3_rank_254.jsonl_77701",
+      "Noble brothers look forward to Farm Toy Show, Feb. 11\nBy February 1, 2012 at 8:33 am\nBy Liz Verley, Staff Writer Russ Noble of Long Prairie attended his first Farm Toy Show in 1988. For 23 years he continued the tradition and on Feb. 11, Russ will be once again be a vendor at the show’s 24th event. in Sauk Centre.\nBrothers Russ (left) and Bill Noble of Long "
+    ],
+    [
+      "pretrain_train_part_005.jsonl",
+      25140,
+      "baai_v3_rank_254.jsonl_71893",
+      "Toni's Farm and Food Roundup\nSurvey on Health Insurance for Farmers\nFarm Labor Reality Tour brings a clear message: Fa...\nToni’s Farm and Food Roundup\nFarm Aid, Alaska-Style\nFarm Aid Music Monday (Presidents' Day Edition), S...\nFoodCorps thrives in its second year of service\nFarm Aid Music Monday, Starring Kenny Rogers\nSaying goodbye to my CSA\nPreheat to 350"
+    ],
+    [
+      "pretrain_train_part_005.jsonl",
+      35302,
+      "baai_v3_rank_254.jsonl_216420",
+      "Search Jan. 22, 2013\nDairy Farmers of America settles price-fixing suitBy: Peggy LoweDairy Farmers of America settled an anti-trust lawsuit Tuesday for $158.6 million, ending a long-running case that accused the country’s largest dairy cooperative of creating a monopoly in the Southeast, driving prices down for its own farmers and forcing many out of busines"
+    ],
+    [
+      "pretrain_train_part_006.jsonl",
+      20023,
+      "baai_v3_rank_256.jsonl_139030",
+      "In Presidents Conference loss, did J Street win fight for mainstream acceptance?\nBy Ron KampeasMay 1, 2014 7:22pm A sign welcomes attendees at J Street’s 2013 national conference in Washington. (Courtesy of J Street)\nWASHINGTON (JTA) — J Street wasn’t welcomed under the umbrella, but it hasn’t been left out alone in the rain.\nJ Street’s failed effort to join"
+    ],
+    [
+      "pretrain_train_part_006.jsonl",
+      17066,
+      "baai_v3_rank_256.jsonl_42903",
+      "Geographical Indications and Designations of Origin\nThis Regulation establishes the rules for protecting designations of origin and geographical indications for agricultural products and foodstuffs intended for human consumption.\nCouncil Regulation (EC) No 510/2006 of 20 March 2006 on the protection of geographical indications and designations of origin for "
+    ],
+    [
+      "pretrain_train_part_006.jsonl",
+      28209,
+      "baai_v3_rank_256.jsonl_252697",
+      "Tomato Blight impact\nTopic: Tomato Blight impact (Read 1351 times)\nBurntFingers\nLocation: South Central NJ\nMy son, nephew and me\nHere in NJ and NY State we are experiencing a tomato blight. How is it going elsewhere? Has the cool damp weather caused you a problem as well. I noticed a problem with fungi on my grapevines.refer to : and \n« Last Edit: July 21, 2"
+    ],
+    [
+      "pretrain_train_part_006.jsonl",
+      17717,
+      "baai_v3_rank_256.jsonl_61014",
+      "> The Omnivore's Dilemma: A Natural History of Four Meals\nSummary More ▻ Homework Help\nThe Omnivore's Dilemma: A Natural History of Four Meals Summary\nGoing to the grocery store can be an exercise in guilt. You know—or think you know—that you should buy free-range eggs, organic celery, and grass-fed beef. But should you pay attention to the labels or to the "
+    ],
+    [
+      "pretrain_train_part_006.jsonl",
+      15179,
+      "baai_v3_rank_255.jsonl_454393",
+      "The Culture of Food and Drink\nTravel By Mouth\nPreserving Maine’s Farms\nby: Louisa Kasdon\nin: Agriculture\n10.13.11 -\nIn Cape Elizabeth, Maine, Penny Jordan can point with pride to the farmhouse where she, her father and her grandmother were all born. After a career in corporate health care, Penny returned to the farm at age 40 to help her dad and brother buil"
+    ],
+    [
+      "pretrain_train_part_006.jsonl",
+      34333,
+      "baai_v3_rank_256.jsonl_345962",
+      "No farm bill leaves uncertainty for farmers\nUniversity of Missouri Extension | Updated: 10/08/2012 Resize text 6 Comments\nCOLUMBIA, Mo.-Congress adjourned until after the November elections without action on a new farm bill. That presents farmers with a great deal of uncertainty moving forward. University of Missouri Extension agricultural economist Scott Br"
+    ],
+    [
+      "pretrain_train_part_007.jsonl",
+      57237,
+      "ic2_v3_rank_00744_36061",
+      "PlantsAnnual Plants & FlowersAnnual Flowers Legality of Poppy Pods\nLegality of Poppy Pods\nThe rounded, urn-shaped pods of the opium poppy (Papaver somniferum) are the source of opium and its derivatives, heroin, morphine, codeine and laudanum. Used therapeutically, the latter three drugs are valuable for sedation and the relief of pain. However, because of t"
+    ],
+    [
+      "pretrain_train_part_007.jsonl",
+      60188,
+      "ic2_v3_rank_00744_46356",
+      "1. Introduction {#s0005}\n===============\n\n1.1. Adapting agriculture in view of a changing landscape {#s0010}\n---------------------------------------------------------\n\nGlobally, there is a call to increase food production through sustainable practices, to counter the effects of climate change, rising population, land-use change, and deterioration of natural "
+    ],
+    [
+      "pretrain_train_part_007.jsonl",
+      7518,
+      "baai_v3_rank_251.jsonl_156641",
+      "Pineapple Del Monte testing genetically modified pineapple\nBy Coral Beach\nApril 26, 2013 | 4:35 pm EDT\nGenetically modified pineapple grown in Costa Rica by Del Monte Fresh Produce Co. Inc. gained the approval of the U.S. Department of Agriculture earlier this year.\nHowever, according to a statement from Del Monte officials April 26, the new pineapple variet"
+    ],
+    [
+      "pretrain_train_part_007.jsonl",
+      39983,
+      "ic2_v3_rank_01895_126809",
+      "Archive for December, 2010\n\nHappy New Year everyone and thank you for reading my blog! I hope you will continue to read what I write about ancient foods. I hope to bring you more on my mead making, and sourdough bread with ancient grains this year( I now have a grain mill for grinding). I also hope to make ancient Egyptian beer this year!\n\nI thought if you h"
+    ],
+    [
+      "pretrain_train_part_007.jsonl",
+      35196,
+      "ic2_v3_rank_01895_93692",
+      "PepsiCo Opens Food and Beverage R&D Center in Shanghai to Drive Innovation and Growth Across AsiaTuesday, November 13, 2012 2:23 AM\nExpected to significantly increase pace of PepsiCo's innovation throughout the region Further strengthens PepsiCo's ability to develop locally relevant products by tailoring global brands to local tastes Supports PepsiCo's plan "
+    ],
+    [
+      "pretrain_train_part_007.jsonl",
+      7285,
+      "baai_v3_rank_251.jsonl_148797",
+      "What Is Organic Food?\nA lot of parties—notably farmers, distributors, retailers, consumers, government agencies, and environmentalists—have an interest in the answer to the question \"What is organic food?\"\nBy Mort Mather August/September 1998\nBrad Partin and his dog Cody survey their crops.\nPAUL BOUSQUET\nTaste Test of the Week: Kopali Organics Snack\nWe're tr"
+    ],
+    [
+      "pretrain_train_part_008.jsonl",
+      19130,
+      "ic2_v3_rank_00745_16159",
+      "Drought \nAn E&E Special Report\nBack to Drought index page.\nWATER: Stakes high as Supreme Court weighs intervention in N.M.-Texas dispute April Reese, E&E reporter\nGreenwire: Tuesday, March 12, 2013\nSANTA FE, N.M. -- By the time the Rio Grande reaches the New Mexico-Texas state line, it's more puddle than river.\nTexas blames groundwater pumping in New Mexico "
+    ],
+    [
+      "pretrain_train_part_008.jsonl",
+      23798,
+      "ic2_v3_rank_00745_34089",
+      "Fungal diversity of Norway spruce litter: effects of site conditions and premature leaf fall caused by bark beetle outbreak.\nFungi play an important role in leaf litter decomposition due to their ability to break down the lignocellulose matrix, which other organisms are unable to digest. However, little is known regarding the factors affecting components of "
+    ],
+    [
+      "pretrain_train_part_008.jsonl",
+      32147,
+      "ic2_v3_rank_00745_74921",
+      "Iron deficiency is one of the most common human nutritional disorders in the world today (Yip, R. (1994) J. Nutr. 124: 1479S-1490S). Indeed, iron is an essential nutrient for virtually all organisms because it plays a critical role in important biochemical processes such as respiration and photosynthesis. Although abundant in nature, iron is often available "
+    ],
+    [
+      "pretrain_train_part_008.jsonl",
+      3958,
+      "ic2_v3_rank_00744_58872",
+      "Opinions: Foreign Aid Lessons From Britain; Food Security; Global Fund Investigation; U.S. Food Aid Cuts; Africa Needs Trade \" \" The Henry J. Kaiser Family Foundation\nHomeGlobal Health PolicyKaiser Daily Global Health Policy ReportFebruary 23, 2011 Opinions: Foreign Aid Lessons From Britain; Food Security; Global Fund Investigation; U.S. Food Aid Cuts; Afric"
+    ],
+    [
+      "pretrain_train_part_008.jsonl",
+      13974,
+      "ic2_v3_rank_00744_99153",
+      "Mulch\n\nA mulch is a layer of material applied to the surface of soil. Reasons for applying mulch include conservation of soil moisture, improving fertility and health of the soil, reducing weed growth and enhancing the visual appeal of the area.\n\nA mulch is usually, but not exclusively, organic in nature. It may be permanent (e.g. plastic sheeting) or tempor"
+    ],
+    [
+      "pretrain_train_part_008.jsonl",
+      38725,
+      "ic2_v3_rank_00745_107918",
+      "Formation and Infectivity of Oospores of Pseudoperonospora cubensis, the Causal Agent of Downy Mildew in Cucurbits.\nThe oomycete Pseudoperonospora cubensis attacks members of the Cucurbitaceae, causing severe foliage damage especially to cucumber and melon. Recently, new pathotypes of this oomycete appeared in Israel (2) and Italy (1) and highly aggressive i"
+    ],
+    [
+      "pretrain_train_part_009.jsonl",
+      40045,
+      "ic2_v3_rank_00747_116111",
+      "Few events are as important to global understanding of human-induced environmental change as the American Dust Bowl. This application requests support to explore the relationship between environment and population loss in the American grasslands by developing a rich integration of information on human- environment systems. It extends a focus on measuring ind"
+    ],
+    [
+      "pretrain_train_part_009.jsonl",
+      19603,
+      "ic2_v3_rank_00747_2331",
+      "JEPSON\nA Series of Workshops on Botanical and Ecological Subjects 2004\nBASIC BOTANY\nIntroduction to the Plant Kingdom\nJohn McMurray\nLocation: Valley Life Sciences Building, UC Berkeley\nThis workshop will introduce students to the remarkably diverse and species-rich group of organisms known as green plants. It will emphasize features (both reproductive and ve"
+    ],
+    [
+      "pretrain_train_part_009.jsonl",
+      5337,
+      "ic2_v3_rank_00746_42973",
+      "Effect of Desiccants and Herbicides on Germination of Pseudosclerotia and Development of Apothecia of Monilinia vaccinii-corymbosi.\nPseudosclerotia (infected, mummified fruit) are the only source of primary inoculum of Monilinia vaccinii-corymbosi, the causal agent of mummy berry disease of blueberry. Laboratory applications of potential inhibitors of carpog"
+    ],
+    [
+      "pretrain_train_part_009.jsonl",
+      29152,
+      "ic2_v3_rank_00747_65068",
+      "NewsWorldWorld Politics The toxic 'wonder plant' that split world food summit\nPeter Popham\n@peterpopham\nWednesday 4 June 2008 23:00 BST\nIt's no beauty queen - the stems are long, scrawny and leafless and the pods dangle from the twigs like scorched testicles. Untreated, the seeds are so poisonous that as few as three can kill, while even a small amount induc"
+    ],
+    [
+      "pretrain_train_part_009.jsonl",
+      3353,
+      "ic2_v3_rank_00746_33465",
+      "Industry Global Food Security Index adds adjustment factor\nBy DuPont\nOctober 17, 2012 | 8:56 am EDT\nDuPont announced an enhancement to the Global Food Security Index that captures the impact of changes in global food prices at the national level where price fluctuations are felt most directly.\nCommissioned by DuPont and developed by the Economist Intelligenc"
+    ],
+    [
+      "pretrain_train_part_009.jsonl",
+      42616,
+      "ic2_v3_rank_00748_9624",
+      "Fish And Spices Top List of Imported Foods That Make Us Sick\nShare Tweet E-mail Comments Print By editor Originally published on Wed March 14, 2012 4:58 pm\nMore than 75 percent of the fish consumed in the U.S. is imported.\nDisease outbreaks with imported foods are on the rise, and fish and spices are the foods most likely to cause problems. It's not that imp"
+    ],
+    [
+      "pretrain_train_part_010.jsonl",
+      72,
+      "ic2_v3_rank_00748_11702",
+      "Crosstalk and differential response to abiotic and biotic stressors reflected at the transcriptional level of effector genes from secondary metabolism.\nPlant secondary metabolism significantly contributes to defensive measures against adverse abiotic and biotic cues. To investigate stress-induced, transcriptional alterations of underlying effector gene famil"
+    ],
+    [
+      "pretrain_train_part_010.jsonl",
+      415,
+      "ic2_v3_rank_00748_13497",
+      "Tequila Nation: Mexico Reckons With Its Complicated Spirit Share Tweet E-mail Comments Print By The Kitchen Sisters Originally published on Thu June 26, 2014 4:54 pm\nBlue agaves grow in a plantation for the production of tequila in Arandas, Jalisco state, Mexico, in December 2010. In the past 20 years, tequila has become fashionable all over the world, demon"
+    ],
+    [
+      "pretrain_train_part_010.jsonl",
+      382,
+      "ic2_v3_rank_00748_13261",
+      "List of subjects | Sources | Feedback THE AMERICAN INDIANS\nThe first Americans\nThe first American farmers\nThe first American civilizations\nThe people of north America\nPre-Columbian Indians\nTHE AMERICAN INDIANS Timeline\ne-books HistoryWorld�s\nPocket History Series\nWorld War I $3.43 £2.08\nWorld War II $3.72 £2.29\nMaya, Aztecs, Incas $3.56 £2.13\nEnjoy the Famou"
+    ],
+    [
+      "pretrain_train_part_010.jsonl",
+      4,
+      "ic2_v3_rank_00748_11566",
+      "Phenolic acids in foods: an overview of analytical methodology.\nPhenolic acids are aromatic secondary plant metabolites, widely spread throughout the plant kingdom. Existing analytical methods for phenolic acids originated from interest in their biological roles as secondary metabolites and from their roles in food quality and their organoleptic properties. "
+    ],
+    [
+      "pretrain_train_part_010.jsonl",
+      958,
+      "ic2_v3_rank_00748_18553",
+      "In order to protect the Venus Fly Trap and to preserve its importance and value, several steps need to be done.\nConservation Ad\nThe First Step is to raise awareness. Without the masses of the operation, and the help of the people, the objective will not be accomplished. There should be a society or organization that specifies the protect of the Venus Fly Tra"
+    ],
+    [
+      "pretrain_train_part_010.jsonl",
+      697,
+      "ic2_v3_rank_00748_16001",
+      "Biometric approach in selecting plants for phytoaccumulation of uranium.\nThis paper promotes the biometric classification system of plant cultivars, unique characteristics, in terms of the uranium (U) uptake, primarily in the function of the application for phytoremediation. It is known that the degree of adoption of U depends on the plant species and its mo"
+    ]
+  ],
+  "example_toy_hits": [
+    [
+      "pretrain_train_part_000.jsonl",
+      205,
+      "pt_0000216"
+    ],
+    [
+      "pretrain_train_part_000.jsonl",
+      206,
+      "pt_0000217"
+    ],
+    [
+      "pretrain_train_part_000.jsonl",
+      10205,
+      "pt_0011583"
+    ],
+    [
+      "pretrain_train_part_000.jsonl",
+      69629,
+      "pt_0079054"
+    ],
+    [
+      "pretrain_train_part_000.jsonl",
+      72354,
+      "pt_0082142"
+    ],
+    [
+      "pretrain_train_part_000.jsonl",
+      113949,
+      "pt_0129453"
+    ],
+    [
+      "pretrain_train_part_001.jsonl",
+      2124,
+      "baai_v3_rank_250.jsonl_2941"
+    ],
+    [
+      "pretrain_train_part_001.jsonl",
+      22575,
+      "baai_v3_rank_250.jsonl_35657"
+    ]
+  ]
+}

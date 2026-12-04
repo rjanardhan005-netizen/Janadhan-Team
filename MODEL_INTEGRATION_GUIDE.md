@@ -1,21 +1,14 @@
-# Future adapter integration
+# PhytoSim AI — Model Integration Guide
 
-Implement infer(request) returning backend.gateway.Result. Register that instance under its component in a deployment-specific gateway initialization. Import runtime packages only when the operator explicitly enables that deployment. Providers may be local Python, PyTorch, ONNX, GGUF-compatible HTTP, LM Studio, Ollama or an OpenAI-compatible service. Shipped configuration is disabled.
+## 1. Self-Contained Model Layout (`PhytoSim-AI/models/`)
+- `models/cvddm/best.pt` — Trained `PaperCVDDM` vision + 5-stage CORAL severity checkpoint (`382.44 MB`).
+- `models/akm/Qwen3.5-2B-Q4_K_M.gguf` — External Apache 2.0 `Qwen/Qwen3.5-2B` quantized GGUF loaded via embedded `llama-cpp-python`.
 
-An executable test-only example is test_adapter_contract_example in tests/test_fieldwork.py. The following complete fixture uses the production wire types without weights or a remote provider.
+## 2. Adaptive Low-Memory Runtime (`PHYTOSIM_MEMORY_PROFILE`)
+- `4gb`: `n_ctx=1024`, `n_gpu_layers=0`, `max_tokens=256`, `rag_limit=3`, sequential model unloading + deterministic KG fallback.
+- `6gb`: `n_ctx=1536`, `n_gpu_layers=12`, `max_tokens=384`, `rag_limit=4`.
+- `8_12gb`: `n_ctx=2048`, `n_gpu_layers=20`, `max_tokens=512`, `rag_limit=5`, hybrid retrieval.
+- `16gb_plus`: `n_ctx=4096`, `n_gpu_layers=-1` (full RTX 4050 offload), `max_tokens=640`, `rag_limit=6`.
 
-```python
-from backend.gateway import Request, Result
-
-class TestOnlyLanguage:
-    def infer(self, request: Request) -> Result:
-        assert request.component == "AKM"
-        return Result(component="AKM", model_id="fixture", model_version="test",
-                      available=True, status="complete", duration_ms=0,
-                      outputs={"text":"fixture", "citations":[]}, error_code=None,
-                      provenance="Unit test fixture")
-
-assert TestOnlyLanguage().infer(Request(component="AKM", inputs={"messages":[]})).available
-```
-
-Future providers must resolve private asset IDs under the authenticated account, validate both directions against /api/schemas, specify input normalization and native units, propagate errors, and record checkpoint provenance. Server adapters may implement the /health handshake. The shipped assistant's SSE contract emits retrieval and done events. A future text provider should extend the contract with token and cancellation events.
+## 3. Non-LLM Mode Toggle
+Set `PHYTOSIM_DISABLE_LLM=1` (or run inside CPU-only `.venv`) to disable `AKM` while keeping CVDDM/MCCE/DPSM/Treatment/KG search operational.

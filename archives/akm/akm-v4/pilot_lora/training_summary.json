@@ -1,0 +1,15 @@
+{
+  "base_model": "C:\\Users\\Janardhan\\Desktop\\Project\\models\\Qwen3-0.6B",
+  "train_examples": 1600,
+  "val_examples": 400,
+  "steps": 100,
+  "epochs": 1,
+  "tokens_processed": 265690,
+  "elapsed_seconds": 648.0,
+  "avg_tok_s": 410.0,
+  "peak_vram_mib": 2388.0,
+  "start_val_loss": 3.30682,
+  "best_val_loss": 1.26939,
+  "oom_events": 0,
+  "nan_skips": 0
+}

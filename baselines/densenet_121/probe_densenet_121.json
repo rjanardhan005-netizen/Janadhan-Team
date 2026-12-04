@@ -1,0 +1,48 @@
+{
+  "model": "densenet_121",
+  "device": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+  "candidates": [
+    {
+      "micro_batch": 32,
+      "accumulation": 1,
+      "img_per_sec": 164.78,
+      "peak_vram_mib": 2594.0,
+      "safe": true
+    },
+    {
+      "micro_batch": 16,
+      "accumulation": 2,
+      "img_per_sec": 145.99,
+      "peak_vram_mib": 1414.0,
+      "safe": true
+    },
+    {
+      "micro_batch": 8,
+      "accumulation": 4,
+      "img_per_sec": 115.54,
+      "peak_vram_mib": 738.0,
+      "safe": true
+    },
+    {
+      "micro_batch": 4,
+      "accumulation": 8,
+      "img_per_sec": 69.2,
+      "peak_vram_mib": 458.0,
+      "safe": true
+    },
+    {
+      "micro_batch": 2,
+      "accumulation": 16,
+      "img_per_sec": 38.95,
+      "peak_vram_mib": 338.0,
+      "safe": true
+    }
+  ],
+  "selected": {
+    "micro_batch": 32,
+    "accumulation": 1,
+    "img_per_sec": 164.78,
+    "peak_vram_mib": 2594.0,
+    "safe": true
+  }
+}

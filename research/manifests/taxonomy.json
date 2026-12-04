@@ -1,0 +1,136 @@
+{
+  "apple": [
+    "apple_scab",
+    "black_rot",
+    "cedar_apple_rust",
+    "complex_disease",
+    "frog_eye_leaf_spot",
+    "healthy",
+    "powdery_mildew"
+  ],
+  "chilli": [
+    "bacterial_spot",
+    "cercospora_leaf_spot",
+    "healthy",
+    "mites_and_thrips",
+    "nutrient_deficiency",
+    "powdery_mildew",
+    "spot",
+    "yellow_leaf"
+  ],
+  "corn": [
+    "abiotic_stress",
+    "aphids_p",
+    "common_rust",
+    "curvularia_leaf_spot",
+    "fall_armyworm",
+    "gray_leaf_spot",
+    "healthy",
+    "maize_stripe",
+    "northern_leaf_blight"
+  ],
+  "cotton": [
+    "alternaria_leaf_spot",
+    "bacterial_blight",
+    "fusarium_wilt",
+    "healthy",
+    "herbicide_damage",
+    "jassid_damage",
+    "leaf_curl_virus",
+    "leaf_reddening",
+    "leaf_variegation",
+    "verticillium_wilt"
+  ],
+  "grape": [
+    "bacterial_leaf_spot",
+    "black_rot",
+    "downy_mildew",
+    "esca_black_measles",
+    "healthy",
+    "isariopsis_leaf_spot",
+    "powdery_mildew"
+  ],
+  "groundnut": [
+    "alternaria_leaf_spot",
+    "healthy",
+    "leaf_spot",
+    "rosette",
+    "rust"
+  ],
+  "orange": [
+    "citrus_leafminer",
+    "greasy_spot",
+    "healthy",
+    "huanglongbing",
+    "iron_deficiency",
+    "magnesium_deficiency",
+    "manganese_deficiency",
+    "nitrogen_deficiency",
+    "red_scale",
+    "red_scale_sequelae",
+    "texas_mite",
+    "zinc_deficiency"
+  ],
+  "peach": [
+    "bacterial_spot",
+    "healthy"
+  ],
+  "potato": [
+    "bacterial_disease",
+    "early_blight",
+    "fungal_disease",
+    "healthy",
+    "late_blight",
+    "nematode",
+    "pest_damage",
+    "viral_disease"
+  ],
+  "rice": [
+    "bacterial_blight",
+    "brown_spot",
+    "healthy",
+    "insect_damage",
+    "leaf_blast",
+    "leaf_scald",
+    "rice_leaffolder",
+    "rice_stripe",
+    "sheath_blight",
+    "tungro"
+  ],
+  "soybean": [
+    "bacterial_blight",
+    "cercospora_leaf_blight",
+    "healthy",
+    "soybean_rust",
+    "sudden_death_syndrome"
+  ],
+  "strawberry": [
+    "dark_spot",
+    "drought_stress",
+    "fruit_rot",
+    "healthy",
+    "leaf_scorch",
+    "powdery_mildew"
+  ],
+  "tomato": [
+    "alternaria_and_mite",
+    "bacterial_spot",
+    "bacterial_wilt",
+    "blossom_end_rot",
+    "early_blight",
+    "fusarium_wilt",
+    "healthy",
+    "late_blight",
+    "leaf_mold",
+    "leafminer",
+    "mosaic_virus",
+    "nutrient_excess",
+    "pod_borer",
+    "septoria_leaf_spot",
+    "spider_mites",
+    "sunburn",
+    "target_spot",
+    "viral_disease",
+    "yellow_leaf_curl_virus"
+  ]
+}

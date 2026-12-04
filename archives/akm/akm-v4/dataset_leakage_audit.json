@@ -1,0 +1,138 @@
+{
+  "pilot_train.jsonl": {
+    "file": "pilot_train.jsonl",
+    "count": 1600,
+    "categories": {
+      "evidence_grounded_qa": 500,
+      "retrieval_and_routing": 150,
+      "hallucination_abstention": 200,
+      "agricultural_scientific_qa": 400,
+      "structured_outputs": 100,
+      "cvddm_mcce_dpsm_integration": 150,
+      "conversation_preservation": 100
+    },
+    "licenses": {
+      "Europe PMC Open Access": 35,
+      "Apache-2.0": 385,
+      "CC-BY-SA-4.0": 285,
+      "MIT": 226,
+      "Public University Extension Educational Resource": 47,
+      "CC": 345,
+      "PubMed/Europe PMC Indexed Abstract (Fair Research Citation)": 23,
+      "UC ANR Public Educational Resource (non-commercial research)": 65,
+      "CC-BY-4.0": 161,
+      "CC-BY-NC-SA-4.0 / CGIAR Open Access": 23,
+      "Public Educational": 2,
+      "CC-ZERO": 2,
+      "CC-BY-NC-SA-3.0 IGO (FAO Open Access)": 1
+    },
+    "bad_licenses": 0,
+    "empty_answers": 0,
+    "exact_eval_leakage": 0,
+    "high_jaccard_eval_pairs": 0,
+    "high_jaccard_samples": [],
+    "top_sources": {
+      "AgMMU_v1 (USDA Extension)": 345,
+      "msu-ceco/agxqa_v1 (train)": 226,
+      "SQuAD 2.0 (train unanswerable)": 200,
+      "PhytoSim Orchestration Policy": 150,
+      "PhytoSim + PlantExpertVQA": 115,
+      "PhytoSim Structured Schema": 100,
+      "HuggingFaceTB/smol-smoltalk": 98,
+      "SQuAD 2.0 (train answerable)": 85,
+      "UC IPM (UC ANR)": 65,
+      "Europe PMC / Peer-Reviewed Journal": 58,
+      "PlantExpertVQA Disease KB": 44,
+      "PhytoSim CVDDM/MCCE/DPSM Integration": 35,
+      "Cornell University Cooperative Extension": 25,
+      "CGIAR IRRI Rice Knowledge Bank": 23,
+      "Clemson Cooperative Extension HGIC": 22
+    }
+  },
+  "expanded_train.jsonl": {
+    "file": "expanded_train.jsonl",
+    "count": 5044,
+    "categories": {
+      "evidence_grounded_qa": 2000,
+      "conversation_preservation": 253,
+      "hallucination_abstention": 704,
+      "agricultural_scientific_qa": 1600,
+      "cvddm_mcce_dpsm_integration": 224,
+      "retrieval_and_routing": 157,
+      "structured_outputs": 106
+    },
+    "licenses": {
+      "MIT": 857,
+      "Apache-2.0": 572,
+      "CC-BY-SA-4.0": 1079,
+      "CC-BY-NC-SA-4.0 / CGIAR Open Access": 80,
+      "CC": 1426,
+      "PubMed/Europe PMC Indexed Abstract (Fair Research Citation)": 86,
+      "UC ANR Public Educational Resource (non-commercial research)": 241,
+      "CC-BY-4.0": 323,
+      "Public University Extension Educational Resource": 220,
+      "Europe PMC Open Access": 149,
+      "Public University Extension Open Educational Resource": 3,
+      "CC-ZERO": 3,
+      "Public Educational": 2,
+      "CC-BY-NC-SA-3.0 IGO (FAO Open Access)": 3
+    },
+    "bad_licenses": 0,
+    "empty_answers": 0,
+    "exact_eval_leakage": 0,
+    "high_jaccard_eval_pairs": 0,
+    "high_jaccard_samples": [],
+    "top_sources": {
+      "AgMMU_v1 (USDA Extension)": 1426,
+      "msu-ceco/agxqa_v1 (train)": 857,
+      "SQuAD 2.0 (train unanswerable)": 700,
+      "SQuAD 2.0 (train answerable)": 379,
+      "HuggingFaceTB/smol-smoltalk": 250,
+      "UC IPM (UC ANR)": 241,
+      "Europe PMC / Peer-Reviewed Journal": 235,
+      "PhytoSim + PlantExpertVQA": 172,
+      "PhytoSim Orchestration Policy": 157,
+      "PlantExpertVQA Disease KB": 146,
+      "Cornell University Cooperative Extension": 125,
+      "PhytoSim Structured Schema": 106,
+      "Clemson Cooperative Extension HGIC": 95,
+      "CGIAR IRRI Rice Knowledge Bank": 80,
+      "PhytoSim CVDDM/MCCE/DPSM Integration": 52
+    }
+  },
+  "val.jsonl": {
+    "file": "val.jsonl",
+    "count": 400,
+    "categories": {
+      "agricultural_scientific_qa": 227,
+      "evidence_grounded_qa": 173
+    },
+    "licenses": {
+      "CC": 195,
+      "MIT": 108,
+      "CC-BY-SA-4.0": 51,
+      "CC-BY-4.0": 29,
+      "Public University Extension Open Educational Resource": 2,
+      "Public University Extension Educational Resource": 2,
+      "UC ANR Public Educational Resource (non-commercial research)": 6,
+      "Europe PMC Open Access": 3,
+      "PubMed/Europe PMC Indexed Abstract (Fair Research Citation)": 4
+    },
+    "bad_licenses": 0,
+    "empty_answers": 0,
+    "exact_eval_leakage": 0,
+    "high_jaccard_eval_pairs": 0,
+    "high_jaccard_samples": [],
+    "top_sources": {
+      "AgMMU_v1 (USDA Extension)": 195,
+      "msu-ceco/agxqa_v1 (train)": 108,
+      "SQuAD 2.0 (train answerable)": 51,
+      "PlantExpertVQA Disease KB": 29,
+      "Europe PMC / Peer-Reviewed Journal": 7,
+      "UC IPM (UC ANR)": 6,
+      "University of Georgia Cooperative Extension": 2,
+      "Cornell University Cooperative Extension": 1,
+      "Clemson Cooperative Extension HGIC": 1
+    }
+  }
+}

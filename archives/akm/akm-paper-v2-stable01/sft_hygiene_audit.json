@@ -1,0 +1,54 @@
+{
+  "splits": {
+    "train": {
+      "rows": 31522,
+      "boxed_math_templates": 11244,
+      "non_agri_rows": 14400,
+      "rag_eval_leak": 0,
+      "sample1500_max_src_len": 116,
+      "sample1500_exceed_256": 0,
+      "sample1500_tgt_gt_256": 5,
+      "top_sources": {
+        "talhakk/agriculture-qa": 15496,
+        "manifesta/verified-agronomy-17k": 11244,
+        "KisanVaani/agriculture-qa-english-only": 1726,
+        "UC IPM (UC ANR)": 1695,
+        "Europe PMC / Peer-Reviewed Journal": 456
+      }
+    },
+    "val": {
+      "rows": 2710,
+      "boxed_math_templates": 1084,
+      "non_agri_rows": 1282,
+      "rag_eval_leak": 0,
+      "sample1500_max_src_len": 222,
+      "sample1500_exceed_256": 0,
+      "sample1500_tgt_gt_256": 8,
+      "top_sources": {
+        "talhakk/agriculture-qa": 1481,
+        "manifesta/verified-agronomy-17k": 1084,
+        "KisanVaani/agriculture-qa-english-only": 145
+      }
+    },
+    "eval": {
+      "rows": 2711,
+      "boxed_math_templates": 1075,
+      "non_agri_rows": 1279,
+      "rag_eval_leak": 0,
+      "sample1500_max_src_len": 212,
+      "sample1500_exceed_256": 0,
+      "sample1500_tgt_gt_256": 8,
+      "top_sources": {
+        "talhakk/agriculture-qa": 1482,
+        "manifesta/verified-agronomy-17k": 1075,
+        "KisanVaani/agriculture-qa-english-only": 154
+      }
+    }
+  },
+  "context_fit": {
+    "serialized_len": 152,
+    "fits_256": true,
+    "preserves_current_question": true,
+    "preserves_evidence_tag": true
+  }
+}

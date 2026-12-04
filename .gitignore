@@ -1,5 +1,6 @@
 # Python & Virtual Environments
 .venv/
+.venv*
 venv/
 env/
 __pycache__/
@@ -26,6 +27,13 @@ backups/
 *.db-wal
 test-results/
 validation/browser-workspace*/
+validation/frontend-e2e-*/
+validation/qa-browser*/
+validation/severity-*/
+knowledge/rag_v4/*.index
+*.index
+reports/research/MASTER_INDEPENDENT_AUDIT/COMPLETE_PROJECT_INVENTORY.csv
+training/scripts/v4/llama_cpp_tools/
 
 # Secrets & Environment Files
 .env
@@ -58,6 +66,8 @@ models/**/*.gguf
 data/
 runs/
 experiments/
+research/samples/
+research/datasets/
 *.tar
 *.tar.gz
 *.tgz

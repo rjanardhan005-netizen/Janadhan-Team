@@ -1,0 +1,87 @@
+from audit_appendices import *
+from docx import Document
+from docx.shared import Inches,Pt,RGBColor
+from docx.oxml import OxmlElement
+from docx.oxml.ns import qn
+from docx.enum.text import WD_ALIGN_PARAGRAPH
+C=lambda i:'\n\n'.join(chap[i-1][1])
+chap[8][1].append('Training applies resized random cropping, horizontal/vertical flips, affine scaling/rotation, color jitter and Gaussian noise. Evaluation resizes deterministically. Both paths normalize with ImageNet channel statistics. See src/phytosim_v2/augmentations.py.')
+def part(n,ids):writepart(n,chap[ids[0]-1][0],'\n\n'.join(C(i) for i in ids))
+part('EXECUTIVE_SUMMARY.md',[1,27]);part('DATASET_QUALITY_AUDIT.md',[6,7]);part('MODEL_ARCHITECTURE_COMPARISON.md',[8,9,10,11,16]);part('TRAINING_FORENSIC_REPORT.md',[12,13,20]);part('CONVERSATIONAL_INTELLIGENCE_AUDIT.md',[14,15,17]);part('PRIORITIZED_ACTION_PLAN.md',[25,24,26])
+missing=[('Vision','Per-image logits, severity provenance, class predictions, actual checkpoint hash and site identifiers','Current held-out JSON contains aggregate metrics; subgroup and calibration results cannot be reconstructed.'),('MCCE','Paired measured image/environment rows and independently adjudicated cause labels','All eight numeric manifest columns are empty.'),('AKM','Controlled Q/K, LR and initialization ablations; held-out self/cross-attention logits','Several changes were applied together; telemetry norms do not isolate attention mechanisms.'),('Conversation','Expert answer rubric, diverse held-out dialogues and per-answer citation entailment','Current held-out SFT examples contain no multi-turn conversations.'),('RAG','Independent natural-query benchmark with document judgments and more unsupported examples','Template queries and five negative cases limit external validity.'),('DPSM','Independent treatment cohorts, grouped uncertainty intervals and forecast MAE for each intervention','Two arms have next-visit RMSE; the other scenario outputs are simulations.'),('Hardware','Failed-run full per-step GPU utilization series, clocks and process-attributed power; matched batch-1 latency','Token throughput alone cannot recover thermal throttling or inference latency.'),('Reproducibility','Root Git revision, trusted immutable checkpoint digests, independent restore and score replay','ZIP inspection and source fingerprints verify only part of the execution chain.')]
+writepart('MISSING_EVIDENCE_REGISTER.md','Missing evidence','\n\n'.join('**'+a+'** — '+b+'. '+z for a,b,z in missing))
+rd=[('Paper compliance','Partial; incompatible AKM budget and unmatched manuscript cohorts.'),('Datasets','Frozen image classification splits usable; grade coverage sparse, domain relevance mixed, numeric environment absent.'),('CVDDM','Supported for a within-cohort classification demonstration; field performance open.'),('MCCE','Implemented hypothesis generator, empirical attribution unresolved.'),('AKM v1','Trained and evaluated; direct factual chat demonstrably unreliable.'),('AKM v2','Early bounded learning established; long-horizon convergence, SFT and independent factual QA open.'),('Conversation','Free conversation fails basic factual and follow-up examples.'),('RAG','Demonstrable local retrieval and abstention; expected-document recall remains limited.'),('DPSM','Two arms retrospectively evaluated; continuous forecasts lose to persistence.'),('Application','Source routes available; cold-start acceptance and inference compatibility unverified here.'),('Reproducibility','Split counts, architecture arithmetic, cache and evidence hashes available; checkpoint-to-result lineage incomplete.'),('Final demonstration','Proceed with held-out vision, cited retrieval and explicitly retrospective scenarios.')]
+writepart('FINAL_PROJECT_READINESS.md','Readiness for December 2','\n\n'.join('**'+a+'** — '+b for a,b in rd)+'\n\n'+C(27))
+# Each paper row uses a specific mapping when the wording matches a verified requirement.
+rules=[
+(r'≈50|~50|50 million|50M parameter','Mathematically inconsistent','V1 matches scale; 6+6 v2 is 111,823,872 before Q/K gains.',refs[2],'Amend the joint size and architecture specification.'),
+(r'84,376|59,063|12,656|12,657|70% split|15% split','Partially achieved','94,072 manifest rows; 68,203/12,929/12,940.',raw,'Publish original image IDs and align split membership.'),
+(r'13 (crop|species)|crop species \| 13','Verified','13 distinct crop labels across the frozen splits.',raw,'Keep cohort and taxonomy attached to the count.'),
+(r'39 class|39 disease|classification classes \| 39|38 diseases','Partially achieved','108 composite classes; 39-label slice uses global argmax.',refs[1],'Train and evaluate on the original 39-class cohort.'),
+(r'AlexNet|VGG16|ResNet.?50|DenseNet.?121|MobileNetV3|ViT.?B|Swin.?Tiny|EfficientNet-B3 \|','Not reproducible','Registry exists; matched trained baseline results unavailable.','scripts/train_v2/baseline_registry.py','Obtain matched splits, predictions and latency protocol.'),
+(r'0\.48|0\.39|0\.42|0\.37|78\.6%|82\.4%|80\.7%|83\.1%','Not reproducible','Local five-stage evaluation scores next-visit fraction RMSE for two arms.',dps,'Match horizon, normalization, trial cohort and interventions.'),
+(r'4\.2\s?GB','Partially achieved','Train UTF-8 text fields total 4.681542446 GB with mixed domain content.','corpus-measurements.json','Align content provenance and byte definition.'),
+(r'768|12 encoder|attention heads \| 12','Verified','Paper v2 uses width 768, 12 heads and 6+6 blocks.','configs/paper_v2.json:29–34','Report the resulting parameter count.'),
+(r'five severity|5 ordinal|severity stages|five.stage|stage \| definition','Partially achieved','Five ordinal stages implemented; genuine diseased labels are sparse.',refs[1],'Disaggregate inferred healthy stage and observed grades.'),
+(r'cause|bayesian|environmental variables|nutrient|soil moisture','Implemented but unvalidated','Seven-category model with observed masks and tempered Gaussian evidence.',refs[3],'Validate with paired environment and reference labels.'),
+(r'markov|transition matrix|disease progression|intervention','Partially achieved','Five-state simulator, held-site-season comparison for two arms.',refs[5],'Compare with persistence across independent studies.'),
+(r'224|dropout \| 0.30|gradient clipping \| 1.0|epochs \| 100|epoch limit \| 100|optimizer \| AdamW|learning rate \| 1|weight decay \| 1|10 epochs patience|batch size \| 32|mixed precision \| enabled','Verified','Vision configuration supplies the stated setting; batch 32 is effective (8×4); epoch limit is a ceiling.','configs/paper_v2.json:3–27','Distinguish configuration and actual completed epochs.')]
+matrix=[]
+for row in csv.DictReader((O/'manuscript-extracts.csv').open(encoding='utf-8-sig')):
+    for statement in re.split(r'(?<=[.!?])\s+(?=[A-Z])|\n(?=[A-Z])',row['text']):
+        t=statement.strip()
+        if len(t)<6:continue
+        # A mixed long paragraph cannot be declared verified by a single keyword.
+        match=next((k for k in rules if re.search(k[0],t,re.I)),None) if len(t)<400 else None
+        if match:
+            _,status,actual,ref,action=match
+            if status=='Verified' and len(t)>130:status='Partially achieved'
+        else:status,actual,ref,action='Not reproducible','No clause-specific reproduction established.','manuscript-extracts.csv; see named component chapters','Resolve the original protocol, data or evidence; nontechnical text is contextual.'
+        matrix.append((row['version'],row['locator'],t,actual,ref,'Different cohort/protocol or unavailable evidence' if status!='Verified' else 'Confirmed within the stated implementation scope',status,action))
+csvout('PAPER_CLAIM_VERIFICATION.csv',['edition','locator','paper statement or contextual text','implementation','supporting evidence','difference','verification status','corrective action'],matrix)
+groups=[('Architecture',refs[2],'Compare actual tensor shapes, masks and tied parameters on fixed inputs.','Restore known architecture config and tokenizer pair.'),('Numerics',good+'/stability_gate_prechecks.json; '+bad+'/metrics_steps.jsonl','Compare raw norm and CE in FP32/BF16 on identical tokens.','Roll back to a finite snapshot, inspect attention and optimizer state.'),('Tokenizer',bad+'/tokenizer_v3_16384.json','Check vocabulary hash, special IDs, round trip and representative domain terms.','Use the tokenizer stored with the checkpoint.'),('Data',raw+'; corpus-measurements.json','Check split identity, normalized hashes, source groups and sample labels.','Rebuild a versioned split and exclude disputed examples.'),('Objective','src/phytosim_v2/akm_encdec.py:342–388','Check target shift, pads, and token-weighted CE with uneven lengths.','Correct batching and restart from a compatible state.'),('Optimizer',good+'/metrics_steps.jsonl; scripts/train_v2/train_akm_v2_stable.py:356–383','Inspect pre/post-clip norms, scheduler steps and finite optimizer state.','Recover the preceding finite optimizer state.'),('Systems',good+'/telemetry_state.json; REPRODUCIBILITY_MANIFEST.json','Inspect durable writes, free space, temperatures and restored-step parity.','Resume in an isolated run using the last verified checkpoint.'),('Learning',good+'/metrics_evals.jsonl; stability_gate_prechecks.json','Compare held-out CE and blinded free responses on matched snapshots.','Revert release selection to the last qualified checkpoint.'),('Conversation',good+'/track_a_conversational_eval.json; sft-measurements.json','Score direct and grounded answers separately on held-out dialogues.','Use cited retrieval or abstention for unsupported responses.'),('Deployment','app/streamlit_app.py:297–401; configs/paper_v2.json','Exercise each route and record actual checkpoint and evidence source.','Select a verified artifact or disable the affected route.')]
+specific={1:'Arithmetic independently reproduced.',3:'Six encoder and six decoder blocks in source.',4:'768 / 12 = 64.',5:'Rotation is limited to self-attention.',6:'Causal mask present in source; adversarial input-output rerun deferred.',7:'Source padding mask supported.',9:'Tied output projection in source.',13:'Gain overhead equals 2,304 parameters.',18:'Historical FP32/BF16 CE differs by 0.0001 on one batch.',31:'Independent 66-excerpt review found considerable peripheral content.',32:'92 train documents contain the toy-character phrase.',33:'Zero exact normalized train duplicates.',34:'Near duplicates unresolved by exact whole-text checks.',35:'No exact held-out document match; embedded passages remain open.',37:'A keyword hit alone cannot establish relevance.',40:'Six seeded excerpts per shard reviewed.',41:'Independent length-only reconstruction yields 537,181,086 targets.',42:'BOS and continuation[:-1] predict the continuation.',45:'Microbatch means across accumulation are not necessarily equal to aggregate token mean.',46:'Telemetry records token budget 2048 and accumulation 4.',49:'Uniform CE 9.704; sample unigram is a historical estimate.',53:'LR recorded per step in both runs.',57:'Clipped norm is inferred; actual postclip measurement absent.',59:str(st['skipped_updates'])+' skipped updates at cutoff.',63:'Measured wall-time rate recorded at frozen cutoff.',64:'DINO logger has temperature and power; active repair does not expose a full equivalent series.',66:'Read-only checkpoint ZIP metadata present; integrity of tensor values unverified.',68:'No independent interrupted-versus-uninterrupted trajectory replay.',71:'Historical precheck reaches CE 0.0189 at step 100.',75:'Bounded validation CE falls across successive evaluations.',76:'Saved greedy answers repeat generic content.',79:'Diversity improves on one recurring prompt, factual answer still absent.',81:'31,522 training cases; held-out splits have no multi-turn cases.',83:'11,244 boxed targets independently counted.',85:'Track A photosynthesis response is wrong.',86:'Follow-up on photosynthesis changes subject.',88:'Saved price query rejected by wrapper.',89:'NLG evaluation includes six evidence fallbacks, four grounded outputs.',92:'Held-out DINO test JSON present.',93:'All eight numeric columns empty.',94:'Persistence has lower continuous RMSE in both arms.',95:'90/100 rejected in NLG evaluation.',96:'Synchronous generation and truncated context in UI source.',97:'No matched-token, matched-corpus v1/v2 factual comparison.',98:'Parameter budget conflict verified algebraically.',99:'No root Git revision; partial SHA-256 coverage.',100:'Bounded demo justified; general deployment unresolved.'}
+risks=[]
+for ln,z in enumerate(txt('MASTER_100_STEP_AUDIT.md').splitlines(),1):
+    m=re.match(r'(\d+)\. \*\*(.+?):\*\* ' + r'\x60([^\x60]+)\x60\s*[—-]\s*(.*)',z)
+    if not m:
+        m=re.match(r'(\d+)\. \*\*(.+?):\*\* (.+?)(?: — (.*)|\.$)',z)
+    if not m:continue
+    i=int(m[1]);title=m[2];owner,ref,test,recover=groups[(i-1)//10]
+    risks.append([i,title+' fails or its evidence is overinterpreted',m[3],specific.get(i,'Historical assertion only; independent runtime confirmation deferred.'),m[4],ref+'; MASTER_100_STEP_AUDIT.md:'+str(ln),'Observed' if i in [32,45,57,85,86,93,94,98] else 'Unquantified', 'High' if i in [6,34,35,44,45,57,66,68,85,93,94,98,100] else 'Material',test,'Require component-specific evidence for '+title.lower()+' before promotion.',recover,'Repeat '+title.lower()+' check against pinned input and checkpoint.',owner])
+for j,(owner,artifact,why) in enumerate(missing,101):
+    risks.append([j,artifact+' unavailable','Additional',why,why,'MISSING_EVIDENCE_REGISTER.md','Observed','High','Check artifact provenance and units.','Gate the dependent research claim on '+artifact+'.','Withdraw dependent claim and collect missing evidence.','Recompute the dependent result on held-out inputs.',owner])
+csvout('FAILURE_MODE_REGISTER.csv',['id','failure mode','prior disposition','independent finding','prior evidence or suspected cause','source','likelihood','severity','detection','prevention','recovery','regression','owner'],risks)
+assert len(risks)==108,len(risks)
+# Main publication. Pages use thematic grouping and shared Word/PDF content.
+pages=[[1,2],[3,4],[5,6],[7],[8,9],[10,11],[12],[13],[14,15],[16,17],[18,19],[20],[21,22,23],[24,25,26],[27,28,29]]
+figures={4:[('crops.png','Figure 1. Image rows by crop across the three frozen splits.')],5:[('system.png','Figure 2. Implemented components and selected data paths.')],7:[('failed.png','Figure 3. Failed AKM run. The raw gradient axis is logarithmic.')],8:[('repair.png','Figure 4. Repaired AKM optimizer telemetry within the audit cutoff.'),('validation.png','Figure 5. Bounded validation loss at recorded evaluation gates.')],11:[('vision.png','Figure 6. DINO validation accuracy by completed epoch.')]}
+chap[7][1][0]=chap[7][1][0].replace('Figure 1','Figure 2')
+table=[['Evaluation','Cases','Accuracy','Macro-F1'],['DINO • 108 labels','12,940','94.52%','85.80%'],['DINO • 39-label slice','8,617','95.58%','95.45%'],['Ordinal stage','3,362','97.35%','—']]
+figures[12]=[('worker.png','Figure 7. Recorded GPU utilization and temperature on DINO.')]
+figures[15]=[('encoder-decoder.png','Figure 8. Paper-track AKM with shared embeddings and disjoint prefix/continuation.')]
+book='PHYTOSIM_MASTER_RESEARCH_REPORT'
+md(book+'.md','# PhytoSim AI | Independent research audit\n\n1 December 2026 • Evidence cutoff at repaired AKM step '+str(n)+'\n\n## Contents\n\n'+'\n'.join(f'{i}. {x[0]}' for i,x in enumerate(chap,1))+'\n\n'+'\n\n'.join('\n\n'.join('## '+str(i)+'. '+chap[i-1][0]+'\n\n'+C(i) for i in pg)+'\n\n'+'\n\n'.join('!['+cap+'](figures/'+f+')' for f,cap in figures.get(k,[]))+('\n\nTable 1. Held-out evaluation.\n\n| Evaluation | Cases | Accuracy | Macro-F1 |\n|---|---:|---:|---:|\n'+'\n'.join('| '+' | '.join(row)+' |' for row in table[1:]) if k==11 else '') for k,pg in enumerate(pages,1)))
+d=Document();sec=d.sections[0];sec.top_margin=Inches(.62);sec.bottom_margin=Inches(.60);sec.left_margin=sec.right_margin=Inches(.82)
+normal=d.styles['Normal'];normal.font.name='Calibri';normal.font.size=Pt(11.5);normal.paragraph_format.space_after=Pt(6)
+sec.header.paragraphs[0].text='PHY T O S I M   /   RESEARCH ENGINEERING                                    INDEPENDENT AUDIT   •   2026'
+foot=sec.footer.paragraphs[0];foot.alignment=WD_ALIGN_PARAGRAPH.RIGHT;foot.add_run('PhytoSim AI     /     ');field=OxmlElement('w:fldSimple');field.set(qn('w:instr'),'PAGE');foot._p.append(field)
+d.add_heading('PhytoSim AI',0);d.add_heading('Independent research audit',1);d.add_paragraph('1 December 2026   •   Evidence cutoff at AKM step '+f'{n:,}');d.add_paragraph(C(1));d.add_heading('Contents',2)
+t=d.add_table(rows=0,cols=2)
+for idx in range(15):
+    cells=t.add_row().cells
+    for col,num in enumerate((idx+1,idx+16)):
+        if num<=29:cells[col].text=f'{num:02d}   {chap[num-1][0]}'
+for k,pg in enumerate(pages,1):
+    if k==1:d.add_page_break()
+    for i in pg:
+        d.add_heading(f'{i:02d}   '+chap[i-1][0],2)
+        for par in chap[i-1][1]:d.add_paragraph(par)
+    if k==11:
+        d.add_paragraph('Table 1. Held-out evaluation on the frozen cohort.',style='Caption');t=d.add_table(rows=0,cols=4);t.style='Light Shading Accent 1'
+        for row in table:
+            for cell,val in zip(t.add_row().cells,row):cell.text=val
+    for f,cap in figures.get(k,[]):
+        d.add_picture(str(O/'figures'/f),width=Inches(4.95 if k==8 else 4.15 if k==15 else 5.9));d.paragraphs[-1].paragraph_format.keep_with_next=True;d.add_paragraph(cap,style='Caption')
+d.save(O/(book+'.docx'))
+

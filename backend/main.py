@@ -11,7 +11,8 @@ from sqlalchemy.exc import IntegrityError
 from alembic.config import Config as MigrationConfig
 from alembic import command
 from backend.db import *
-from backend.services import seed,search,simulate,image_payload,weather,export_rows,validate
+from backend.services import seed,search,simulate,image_payload,weather,export_rows,validate,build_env_vector
+from backend.treatment import recommend_management
 from backend import gateway,reports,aggregates
 @asynccontextmanager
 async def lifespan(app):
@@ -103,7 +104,18 @@ def logout(req:Request,res:Response,db=DB):
     db.execute(delete(sessions).where(sessions.c.token==digest(req.cookies.get('phyto',''))));res.delete_cookie('phyto');return {'ok':True}
 @app.get('/api/health')
 def health(db=DB):
-    db.execute(select(1));return {'service':'phytosim-fieldwork','database':engine.dialect.name,'status':'ready','inference':'disabled','time':now()}
+    db.execute(select(1))
+    engines=gateway.engine_status()
+    return {
+        'service': 'phytosim-fieldwork',
+        'database': engine.dialect.name,
+        'status': 'ready',
+        'inference': 'enabled' if engines['cvddm']['available'] else 'disabled',
+        'llm': 'enabled' if engines['akm']['available'] else 'disabled',
+        'akm_available': bool(engines['akm']['available']),
+        'engines': engines,
+        'time': now(),
+    }
 def table(k):
     if k not in records:raise HTTPException(404,'Unknown collection')
     return records[k]
@@ -150,7 +162,25 @@ def remove(k:str,i:str,db=DB,u=U):
 def summary(db=DB,u=U):
     return {k:db.scalar(select(func.count()).select_from(t).where(t.c.owner==u['id'])) for k,t in records.items()}
 @app.get('/api/catalog')
-def catalog(db=DB):return {'crops':list(db.scalars(select(crops.c.name).order_by(crops.c.name))),'diseases':list(db.execute(select(diseases).order_by(diseases.c.crop,diseases.c.name)).mappings())}
+def catalog(db=DB):
+    crop_list=list(db.scalars(select(crops.c.name).order_by(crops.c.name)))
+    disease_list=list(db.execute(select(diseases).order_by(diseases.c.crop,diseases.c.name)).mappings())
+    return {
+        'crops':crop_list,
+        'diseases':disease_list,
+        'coverage':{
+            'catalog_crops':len(crop_list),
+            'catalog_pairs':len(disease_list),
+            'vision_trained_classes':108,
+            'untrained_catalog_pairs':max(0,len(disease_list)-108),
+            'note':'PaperCVDDM vision model is trained on 108 (crop, disease) classes across 13 crops; remaining catalog pairs are supported in deterministic knowledge and treatment retrieval.',
+        },
+    }
+@app.get('/api/history')
+def history(limit:int=Query(50,ge=1,le=500),offset:int=Query(0,ge=0),db=DB,u=U):
+    t=records['risk_assessments']
+    rows=list(db.execute(select(t).where(t.c.owner==u['id']).order_by(t.c.created.desc(),t.c.id).limit(limit).offset(offset)).mappings())
+    return {'items':rows,'count':len(rows)}
 @app.get('/api/knowledge')
 def knowledge(q:str='',crop:str='',db=DB,u=U):return search(db,u['id'],q,crop)
 class Document(BaseModel):
@@ -183,14 +213,52 @@ def image(i:str,db=DB,u=U):
 class Message(BaseModel):
     text:str=Field(min_length=1,max_length=4000)
     attachment:str|None=None
+def _chat_context(db,i:str,m:Message,u):
+    owned(db,'conversations',i,u)
+    diag_ctx=None
+    if m.attachment:
+        scan_row=owned(db,'scans',m.attachment,u)
+        ra=db.execute(select(records['risk_assessments']).where(records['risk_assessments'].c.owner==u['id']).order_by(records['risk_assessments'].c.created.desc()).limit(20)).mappings().all()
+        for r in ra:
+            p=r['payload'] or {}
+            if p.get('scan_id')==m.attachment:
+                diag_ctx=p;break
+        if diag_ctx is None:
+            sp=scan_row['payload'] or {}
+            diag_ctx={'vision':{'crop':sp.get('crop'),'disease':sp.get('disease'),'confidence':sp.get('confidence'),'severity_stage':sp.get('severity')}}
+    hist_rows=db.execute(select(records['messages']).where(records['messages'].c.owner==u['id'],records['messages'].c.parent_id==i).order_by(records['messages'].c.created.desc()).limit(4)).mappings().all()
+    history=[]
+    for hr in reversed(hist_rows):
+        hp=hr['payload'] or {}
+        if hp.get('query'):history.append({'role':'user','content':str(hp['query'])})
+        if hp.get('answer'):history.append({'role':'assistant','content':str(hp['answer'])})
+    return diag_ctx,history
+
 @app.post('/api/chat/{i}')
 def chat(i:str,m:Message,db=DB,u=U):
-    owned(db,'conversations',i,u)
-    if m.attachment:owned(db,'scans',m.attachment,u)
-    hits=search(db,u['id'],m.text,limit=5);cites=[{k:r[k] for k in ('id','title','source','url','body')} for r in hits]
-    msg=add(db,'messages',u['id'],m.text[:160],{'query':m.text,'mode':'Knowledge search','references':cites,'attachment':m.attachment},i)
+    from backend.akm_engine import generate_answer
+    diag_ctx,history=_chat_context(db,i,m,u)
+    res=generate_answer(m.text,diagnosis_context=diag_ctx,history=history)
+    cites=res['citations']
+    msg=add(db,'messages',u['id'],m.text[:160],{'query':m.text,'answer':res['answer'],'mode':res['mode'],'model':res['model'],'llm_used':res['llm_used'],'profile':res['profile'],'latency_ms':res['latency_ms'],'references':cites,'evidence_packet':res['evidence_packet'],'attachment':m.attachment},i)
     for r in cites:add(db,'citations',u['id'],r['title'],r,msg['id'])
     return msg
+
+@app.post('/api/chat/{i}/stream')
+def chat_stream(i:str,m:Message,db=DB,u=U):
+    from fastapi.responses import StreamingResponse
+    from backend.akm_engine import stream_answer
+    diag_ctx,history=_chat_context(db,i,m,u)
+    def _gen():
+        final=None
+        for ev in stream_answer(m.text,diagnosis_context=diag_ctx,history=history):
+            if ev['type']=='done':
+                final=ev
+                msg=add(db,'messages',u['id'],m.text[:160],{'query':m.text,'answer':ev['answer'],'mode':f"Hybrid KG + {ev['model']}" if ev['llm_used'] else 'Hybrid KG (Non-LLM Fallback)','model':ev['model'],'llm_used':ev['llm_used'],'references':ev['citations'],'evidence_packet':ev['evidence_packet'],'attachment':m.attachment},i)
+                for r in ev['citations']:add(db,'citations',u['id'],r['title'],r,msg['id'])
+                ev['message_id']=msg['id']
+            yield f"data: {json.dumps(ev)}\n\n"
+    return StreamingResponse(_gen(),media_type='text/event-stream')
 @app.get('/api/contracts')
 def contracts():return gateway.contracts
 @app.post('/api/gateway',response_model=gateway.Result)
@@ -200,10 +268,254 @@ def infer(a:gateway.Request,db=DB,u=U):
     from pydantic import ValidationError
     try:schemas[a.component][0].model_validate(a.inputs)
     except ValidationError as e:raise HTTPException(422,str(e))
-    if a.component in ('CVDDM','MCCE'):owned(db,'scans',a.inputs['image_id'],u)
-    result=gateway.registry[a.component].infer(a)
+    req=a
+    if a.component in ('CVDDM','MCCE'):
+        scan_row=owned(db,'scans',a.inputs['image_id'],u)
+        if gateway.TORCH_AVAILABLE:
+            enriched=dict(a.inputs)
+            if a.component=='CVDDM':
+                enriched['_image_path']=str(DATA/'images'/u['id']/(scan_row['payload']['sha256']+'.jpg'))
+            elif a.component=='MCCE':
+                if not enriched.get('crop') and scan_row['payload'].get('crop'):enriched['crop']=scan_row['payload']['crop']
+                if not enriched.get('disease') and scan_row['payload'].get('disease'):enriched['disease']=scan_row['payload']['disease']
+            req=gateway.Request(schema_version=a.schema_version,component=a.component,inputs=enriched)
+    result=gateway.registry[a.component].infer(req)
     if result.status=='complete':schemas[a.component][1].model_validate(result.outputs)
     return result
+
+def _resolve_field_id(db,u,field_id:str|None,crop_hint:str|None=None)->str:
+    if field_id:
+        owned(db,'fields',field_id,u)
+        return field_id
+    existing=db.execute(select(records['fields'].c.id).where(records['fields'].c.owner==u['id']).limit(1)).scalar()
+    if existing:return existing
+    farm_row=add(db,'farms',u['id'],'Default Farm',{})
+    has_crop=bool(crop_hint and db.execute(select(crops).where(crops.c.name==crop_hint)).first())
+    field_row=add(db,'fields',u['id'],'Default Field',{'crop':crop_hint} if has_crop else {},farm_row['id'])
+    return field_row['id']
+
+@app.post('/api/pipeline/diagnose')
+async def pipeline_diagnose(req:Request,db=DB,u=U):
+    from PIL import Image
+    t_total=time.perf_counter()
+    ctype=(req.headers.get('content-type') or '').lower()
+    file_obj=None
+    scan_id=None
+    field_id=None
+    crop_box=None
+    days_raw=14
+    fetch_weather=False
+    env_dict:dict|None=None
+
+    if 'application/json' in ctype:
+        try:body=await req.json()
+        except Exception:raise HTTPException(422,'Invalid JSON body')
+        if not isinstance(body,dict):raise HTTPException(422,'Expected JSON object')
+        scan_id=body.get('scan_id')
+        field_id=body.get('field_id')
+        crop_box=body.get('crop_box') or body.get('crop')
+        days_raw=body.get('days',14)
+        fetch_weather=bool(body.get('fetch_weather',False))
+        raw_env=body.get('env')
+        if raw_env is not None and not isinstance(raw_env,dict):raise HTTPException(422,'env must be a JSON object')
+        env_dict=raw_env
+    else:
+        form=await req.form()
+        maybe_file=form.get('file')
+        if hasattr(maybe_file,'read'):file_obj=maybe_file
+        scan_id=form.get('scan_id') or None
+        field_id=form.get('field_id') or None
+        crop_box=form.get('crop_box') or form.get('crop') or None
+        days_raw=form.get('days',14)
+        fw_raw=form.get('fetch_weather',False)
+        fetch_weather=str(fw_raw).strip().lower() in ('1','true','yes','on') if isinstance(fw_raw,str) else bool(fw_raw)
+        env_raw=form.get('env')
+        if env_raw:
+            try:parsed_env=json.loads(env_raw) if isinstance(env_raw,str) else env_raw
+            except Exception:raise HTTPException(422,'Invalid env JSON')
+            if not isinstance(parsed_env,dict):raise HTTPException(422,'env must be a JSON object')
+            env_dict=parsed_env
+        else:
+            env_keys=('temperature_c','temperature_C','humidity_pct','rainfall_mm_24h','rain_mm','soil_moisture_vwc_pct','moisture_pct','ph','pH','n_mg_kg','N_mg_kg','p_mg_kg','P_mg_kg','k_mg_kg','K_mg_kg','region','season','lat','lon')
+            collected={k:form.get(k) for k in env_keys if form.get(k) not in (None,'')}
+            env_dict=collected or None
+
+    if isinstance(days_raw,bool):raise HTTPException(422,'days must be an integer between 1 and 365')
+    try:days=int(days_raw)
+    except (TypeError,ValueError):raise HTTPException(422,'days must be an integer between 1 and 365')
+    if not 1<=days<=365:raise HTTPException(422,'days must be between 1 and 365')
+
+    env_vector=build_env_vector(env_dict,fetch_weather=fetch_weather)
+
+    if not gateway.TORCH_AVAILABLE:
+        raise HTTPException(503,'Vision inference unavailable: PyTorch runtime not installed')
+    if not gateway.get_checkpoint_path().exists():
+        raise HTTPException(503,'Vision inference unavailable: CVDDM checkpoint not found')
+
+    if field_id:
+        owned(db,'fields',field_id,u)
+
+    image_info:dict
+    filename_title='Image'
+    is_new_upload=False
+    if file_obj is not None:
+        raw=await file_obj.read(10*1024**2+1)
+        data,image_info=image_payload(raw,crop_box)
+        folder=DATA/'images'/u['id']
+        folder.mkdir(parents=True,exist_ok=True)
+        img_path=folder/(image_info['sha256']+'.jpg')
+        image_info['duplicate']=img_path.exists()
+        if not img_path.exists():img_path.write_bytes(data)
+        filename_title=Path(getattr(file_obj,'filename',None) or 'Image').name[:200]
+        is_new_upload=True
+    elif scan_id:
+        scan_row=owned(db,'scans',str(scan_id),u)
+        image_info=dict(scan_row['payload'])
+        img_path=DATA/'images'/u['id']/(image_info['sha256']+'.jpg')
+        if not img_path.exists():raise HTTPException(404,'Scan image file unavailable')
+        filename_title=scan_row['title']
+    else:
+        raise HTTPException(422,'Provide either an image file or a scan_id')
+
+    t_cv=time.perf_counter()
+    try:
+        with Image.open(img_path) as im:
+            cvddm_raw=gateway.run_cvddm_image(im)
+    except (OSError,ValueError,TypeError) as exc:
+        raise HTTPException(422,f'Invalid or unreadable image: {exc}')
+    cv_ms=round((time.perf_counter()-t_cv)*1000,2)
+
+    t_mc=time.perf_counter()
+    mcce_out=gateway.run_mcce_analysis(
+        crop=cvddm_raw['crop'],
+        disease=cvddm_raw['disease'],
+        disease_logits=cvddm_raw['disease_logits'],
+        visual_latent=cvddm_raw['latent'],
+        env_values=env_vector['values'],
+        region=env_vector['region'],
+        season=env_vector['season'],
+        classes=gateway.get_cvddm_predictor().classes,
+    )
+    mc_ms=round((time.perf_counter()-t_mc)*1000,2)
+
+    reliable=cvddm_raw.get('severity_reliable') is True and not cvddm_raw['abstained']
+    note=None if reliable else cvddm_raw.get('severity_note') or 'Severity unavailable'
+    mcce_out.update(severity_reliable=reliable, severity_note=note, severity_used=False)
+    t_tr=time.perf_counter()
+    sev_idx=int(cvddm_raw['severity_level']) if 'severity_level' in cvddm_raw else int(round(float(cvddm_raw['severity_fraction'])*4))
+    treatment_out=recommend_management(
+        crop=cvddm_raw['crop'],
+        disease=cvddm_raw['disease'],
+        severity_stage=sev_idx if reliable else None,
+        env=env_vector,
+        db=db,
+    )
+    tr_ms=round((time.perf_counter()-t_tr)*1000,2)
+
+    t_dp=time.perf_counter()
+    clean_env={k:float(v) for k,v in env_vector['values'].items() if v is not None}
+    dpsm_out=gateway.run_dpsm_simulation(
+        initial_stage_probs=[float(x) for x in cvddm_raw['severity_stage_probs']],
+        days=days,
+        env_values=clean_env or None,
+    ) if reliable else {
+        'status':'withheld', 'days':days, 'initial_expected_severity':None,
+        'scenarios':{}, 'scenario_comparisons':{}, 'fallback_used':False,
+        'limitations_disclaimer':'Forecast withheld. '+note,
+    }
+    dpsm_out.update(severity_reliable=reliable, severity_note=note)
+    dp_ms=round((time.perf_counter()-t_dp)*1000,2)
+
+    vision_summary={
+        'crop':cvddm_raw['crop'],
+        'disease':cvddm_raw['disease'],
+        'confidence':round(float(cvddm_raw['confidence']),6),
+        'top2_margin':round(float(cvddm_raw['top2_margin']),6),
+        'abstained':bool(cvddm_raw['abstained']),
+        'uncertainty_reason':cvddm_raw.get('uncertainty_reason'),
+        'top3':cvddm_raw['top3'],
+        'severity_stage':cvddm_raw['severity_stage'],
+        'severity_grade':str(cvddm_raw['severity_grade']),
+        'severity_level':sev_idx,
+        'severity_source':cvddm_raw.get('severity_source','unknown'),
+        'severity_reliable':reliable,
+        'severity_note':note,
+        'severity_fraction':round(float(cvddm_raw['severity_fraction']),6),
+        'severity_stage_probs':[round(float(x),6) for x in cvddm_raw['severity_stage_probs']],
+        'used_environment':bool(cvddm_raw.get('used_environment',False)),
+        'checkpoint':cvddm_raw.get('checkpoint'),
+        'note':cvddm_raw.get('note'),
+    }
+
+    resolved_field=_resolve_field_id(db,u,field_id,cvddm_raw['crop'])
+    image_info['diagnosis']=f"{cvddm_raw['crop']} - {cvddm_raw['disease']}"
+    image_info['crop']=cvddm_raw['crop']
+    image_info['disease']=cvddm_raw['disease']
+    image_info['confidence']=vision_summary['confidence']
+    image_info.update(severity_reliable=reliable, severity_note=note)
+    image_info['severity']=cvddm_raw['severity_stage'] if reliable else 'Unverified'
+    image_info['severity_grade']=vision_summary['severity_grade'] if reliable else None
+    image_info['abstained']=vision_summary['abstained']
+    image_info['pipeline_version']='1.0'
+
+    if is_new_upload:
+        scan_record=add(db,'scans',u['id'],filename_title,image_info,resolved_field)
+        add(db,'uploaded_images',u['id'],scan_record['title'],image_info,scan_record['id'])
+        saved_scan_id=scan_record['id']
+    else:
+        t_scans=records['scans']
+        db.execute(update(t_scans).where(t_scans.c.id==str(scan_id),t_scans.c.owner==u['id']).values(payload=image_info))
+        saved_scan_id=str(scan_id)
+
+    diag_title=f"{cvddm_raw['crop']}: {cvddm_raw['disease']} ({image_info['severity']})"
+    diag_payload={
+        'scan_id':saved_scan_id,
+        'pipeline_version':'1.0',
+        'llm_used':False,
+        'vision':vision_summary,
+        'environment':env_vector,
+        'mcce':{
+            'severity_used':False, 'severity_reliable':reliable, 'severity_note':note,
+            'causal_posteriors':mcce_out['causal_posteriors'],
+            'top_factors':mcce_out['top_factors'],
+            'uncertainty_entropy':mcce_out['uncertainty_entropy'],
+            'environmental_risk':mcce_out['environmental_risk'],
+            'explanation':mcce_out['explanation'],
+        },
+        'treatment':{
+            'status':treatment_out['status'],
+            'summary':treatment_out['management']['summary'],
+            'citation_count':len(treatment_out['citations']),
+            'dosages_generated':treatment_out['dosage_policy']['dosages_generated'],
+        },
+        'dpsm':{
+            'status':dpsm_out.get('status','complete'), 'severity_reliable':reliable, 'severity_note':note,
+            'days':dpsm_out['days'],
+            'recommended_mode':dpsm_out.get('recommended_mode'),
+            'fallback_used':dpsm_out.get('fallback_used'),
+            'initial_expected_severity':dpsm_out['initial_expected_severity'],
+            'scenario_comparisons':dpsm_out['scenario_comparisons'],
+        },
+    }
+    diag_record=add(db,'risk_assessments',u['id'],diag_title[:220],diag_payload,resolved_field)
+    audit(db,u,'Completed pipeline diagnosis')
+
+    total_ms=round((time.perf_counter()-t_total)*1000,2)
+    return {
+        'pipeline_version':'1.0',
+        'llm_used':False,
+        'akm':{'available':False,'status':'unavailable'},
+        'scan_id':saved_scan_id,
+        'field_id':resolved_field,
+        'diagnosis_record_id':diag_record['id'],
+        'timings_ms':{'cvddm':cv_ms,'mcce':mc_ms,'treatment':tr_ms,'dpsm':dp_ms,'total':total_ms},
+        'image':image_info,
+        'environment':env_vector,
+        'vision':vision_summary,
+        'mcce':mcce_out,
+        'treatment':treatment_out,
+        'dpsm':dpsm_out,
+    }
 @app.post('/api/configuration')
 def config(a:gateway.Config,db=DB,u=U):
     if a.endpoint:

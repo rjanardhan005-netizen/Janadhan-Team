@@ -1,0 +1,50 @@
+[
+  {
+    "model": "alexnet",
+    "path": "C:\\Users\\Janardhan\\Desktop\\Project\\runs\\received\\DINO\\PhytoSim-Baselines-01\\runs\\DINO\\baselines\\alexnet\\best.pt",
+    "size_mb": 657.44,
+    "sha256": "ee29556bb9c0d5de5550821f306675ca7f9b05e45cda0ec8ce047b71d9e664a8"
+  },
+  {
+    "model": "densenet_121",
+    "path": "C:\\Users\\Janardhan\\Desktop\\Project\\runs\\received\\DINO\\PhytoSim-Baselines-01\\runs\\DINO\\baselines\\densenet_121\\best.pt",
+    "size_mb": 81.63,
+    "sha256": "a0db3a7b287eabe2772634795cadd0a4cd5c715b058cb13cb06c0442be621854"
+  },
+  {
+    "model": "efficientnet_b3",
+    "path": "C:\\Users\\Janardhan\\Desktop\\Project\\runs\\received\\DINO\\PhytoSim-Baselines-01\\runs\\DINO\\baselines\\efficientnet_b3\\best.pt",
+    "size_mb": 125.05,
+    "sha256": "e996d44235327118e0ff51b166027567d5f8578c19e02a399f90f7a9efcd3afd"
+  },
+  {
+    "model": "mobilenetv3",
+    "path": "C:\\Users\\Janardhan\\Desktop\\Project\\runs\\received\\DINO\\PhytoSim-Baselines-01\\runs\\DINO\\baselines\\mobilenetv3\\best.pt",
+    "size_mb": 49.98,
+    "sha256": "3665775efb8d478cb91ffa0499655cf3744664e495356a21ca1e4639456ded42"
+  },
+  {
+    "model": "resnet_50",
+    "path": "C:\\Users\\Janardhan\\Desktop\\Project\\runs\\received\\DINO\\PhytoSim-Baselines-01\\runs\\DINO\\baselines\\resnet_50\\best.pt",
+    "size_mb": 271.96,
+    "sha256": "6d4ad6f9474894ee23c0d29dade432ec4ac0fc44ef9c7e6232e3dff2b2ea4506"
+  },
+  {
+    "model": "swin_tiny",
+    "path": "C:\\Users\\Janardhan\\Desktop\\Project\\runs\\received\\DINO\\PhytoSim-Baselines-01\\runs\\DINO\\baselines\\swin_tiny\\best.pt",
+    "size_mb": 316.27,
+    "sha256": "d2f2c14d1c6068ec249caad4a88597518e61b85f5cf1843a39f365d2998d6ad2"
+  },
+  {
+    "model": "vgg16",
+    "path": "C:\\Users\\Janardhan\\Desktop\\Project\\runs\\received\\DINO\\PhytoSim-Baselines-01\\runs\\DINO\\baselines\\vgg16\\best.pt",
+    "size_mb": 1541.59,
+    "sha256": "afab4c2f0a037e0efb0ffee469b70f321ce481c676cdaee1639e6f024735ac1b"
+  },
+  {
+    "model": "vit_b_16",
+    "path": "C:\\Users\\Janardhan\\Desktop\\Project\\runs\\received\\DINO\\PhytoSim-Baselines-01\\runs\\DINO\\baselines\\vit_b_16\\best.pt",
+    "size_mb": 982.99,
+    "sha256": "a687daf2547ae46a9c6e1638b11913b5ebde2e460db9222406520625b9d64146"
+  }
+]

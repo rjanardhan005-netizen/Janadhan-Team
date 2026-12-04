@@ -1,0 +1,608 @@
+{
+  "downloaded_zenodo_trials": [
+    {
+      "record_id": 15077508,
+      "doi": "10.5281/zenodo.15077508",
+      "title": "Replication Data for: Infection Risk-Based Application of Plant Resistance Inducers for the Control of Downy and Powdery Mildews in Vineyards",
+      "license": "cc-by-4.0",
+      "creators": [
+        "Fedele, Giorgia",
+        "Rossi, Vittorio"
+      ],
+      "publication_date": "2025-03-24",
+      "related_identifiers": [
+        {
+          "identifier": "10.3390/agronomy13122959",
+          "relation": "isPartOf",
+          "resource_type": "publication-article",
+          "scheme": "doi"
+        }
+      ],
+      "files_downloaded": [
+        {
+          "file": "NT_UCSC_RIs_AUDPC.csv",
+          "size": 1406
+        },
+        {
+          "file": "NT_UCSC_RIs_DiseaseIncidenceSeverityTreatment.csv",
+          "size": 1294
+        },
+        {
+          "file": "NT_UCSC_RIs_WeatherdataYear3.csv",
+          "size": 7436
+        },
+        {
+          "file": "NT_UCSC_RIs_WeatherdataYear2.csv",
+          "size": 7425
+        },
+        {
+          "file": "NT_UCSC_RIs_DiseaseIncidenceSeverity.csv",
+          "size": 1688
+        },
+        {
+          "file": "NT_UCSC_RIs_WeatherdataYear1.csv",
+          "size": 6981
+        },
+        {
+          "file": "Readme.txt",
+          "size": 16778
+        }
+      ]
+    },
+    {
+      "record_id": 6520484,
+      "doi": "10.5281/zenodo.6520484",
+      "title": "Data from 89 fungicide trials on apple scab across Europe 2008-2018",
+      "license": "cc-by-4.0",
+      "creators": [
+        "Holst, Niels"
+      ],
+      "publication_date": "2022-05-05",
+      "related_identifiers": [],
+      "files_downloaded": [
+        {
+          "file": "basf-apple-scab.txt",
+          "size": 181008
+        },
+        {
+          "file": "basf-apple-scab-map.png",
+          "size": 4037510
+        },
+        {
+          "file": "basf-apple-scab.Rdata",
+          "size": 25740
+        },
+        {
+          "file": "setup.R",
+          "size": 1719
+        },
+        {
+          "file": "basf-apple-scab.R",
+          "size": 321
+        }
+      ]
+    },
+    {
+      "record_id": 6352735,
+      "doi": "10.5281/zenodo.6352735",
+      "title": "Data from 18 fungicide trials on potato late blight in UK and Ireland 2013-2017",
+      "license": "cc-by-4.0",
+      "creators": [
+        "Holst, Niels",
+        "Donner, Matthias"
+      ],
+      "publication_date": "2022-03-14",
+      "related_identifiers": [],
+      "files_downloaded": [
+        {
+          "file": "corteva-potato-late-blight.R",
+          "size": 288
+        },
+        {
+          "file": "corteva-potato-late-blight.Rdata",
+          "size": 310853
+        },
+        {
+          "file": "setup.R",
+          "size": 1719
+        },
+        {
+          "file": "corteva-potato-late-blight.txt",
+          "size": 6421616
+        },
+        {
+          "file": "corteva-potato-late-blight-map.png",
+          "size": 1694576
+        }
+      ]
+    },
+    {
+      "record_id": 5011313,
+      "doi": "10.5061/dryad.2463f63",
+      "title": "Data from: Meta-analysis of yield response of foliar fungicide-treated hybrid corn in the United States and Ontario, Canada",
+      "license": "cc-zero",
+      "creators": [
+        "Wise, Kiersten A.",
+        "Smith, Damon L.",
+        "Freije, Anna",
+        "Mueller, Daren S.",
+        "Kandel, Yuba"
+      ],
+      "publication_date": "2019-06-06",
+      "related_identifiers": [
+        {
+          "identifier": "10.1371/journal.pone.0217510",
+          "relation": "isCitedBy",
+          "scheme": "doi"
+        }
+      ],
+      "files_downloaded": [
+        {
+          "file": "Raw Data for Corn Fungicide Meta-Analysis.xlsx",
+          "size": 406610
+        },
+        {
+          "file": "2019 CDWG Meta-Analysis QoI SET_METRIC.sas",
+          "size": 14318
+        },
+        {
+          "file": "2019 CDWG Meta-Analysis FULL SET_METRIC.sas",
+          "size": 68469
+        },
+        {
+          "file": "2019 CDWG Meta-Analysis DMI+QoI SET_METRIC.sas",
+          "size": 43293
+        }
+      ]
+    },
+    {
+      "record_id": 15081264,
+      "doi": "10.5281/zenodo.15081264",
+      "title": "Raw Data for the Integrative Morphophysiological Assessment of Soybean Lines in Evaluating Leaf Rust Resistance",
+      "license": "cc-by-4.0",
+      "creators": [
+        "Karyawati, Anna Satyana"
+      ],
+      "publication_date": "2025-03-25",
+      "related_identifiers": [],
+      "files_downloaded": [
+        {
+          "file": "Raw Data.xlsx",
+          "size": 63027
+        }
+      ]
+    },
+    {
+      "record_id": 13346022,
+      "doi": "10.11591/ijece.v14i5.pp6023-6035",
+      "title": "Empowering crop cultivation: harnessing internet of things for smart agriculture monitoring",
+      "license": "cc-by-4.0",
+      "creators": [
+        "Jamil Abedalrahim Jamil Alsayaydeh",
+        "Mohd Faizal Yusof",
+        "Mithilanandini S. Magenthiran",
+        "Rostam Affendi Hamzah",
+        "Izadora Mustaffa"
+      ],
+      "publication_date": "2024-07-09",
+      "related_identifiers": [],
+      "files_downloaded": [
+        {
+          "file": "smart_agriculture_monitoring_dataset.xlsx",
+          "size": 28735
+        }
+      ]
+    }
+  ],
+  "extra_zenodo_severity_env_search": [
+    {
+      "query": "PlantSeg",
+      "id": 18214758,
+      "doi": "10.5281/zenodo.18214758",
+      "title": "Agri-Foundation-145k: A Unified Large-Scale Dataset for Agricultural Disease Detection",
+      "license": "cc-by-4.0",
+      "total_mb": 10409.59,
+      "files": [
+        "agri_foundation_v1.zip"
+      ],
+      "desc": "<p>Agri-Foundation-145k is a unified benchmark for plant disease detection comprising 144,751 images across 215 distinct classes, aggregated from 8 open-access sources (PlantVillage, PlantDoc, New Plant Diseases, Tomato Leaf, Cassava, Wheat, PlantSeg, and PlantWild). The dataset features standardize"
+    },
+    {
+      "query": "PlantSeg",
+      "id": 22900377,
+      "doi": "10.5281/zenodo.22900377",
+      "title": "Gastric Neuroimmune Spatial Analysis: Derived Data",
+      "license": "cc-by-4.0",
+      "total_mb": 354.79,
+      "files": [
+        "epithelial_masks.zip",
+        "null_distributions.zip",
+        "structural_results.zip",
+        "extracted.zip",
+        "figures_png.zip",
+        "README_zenodo.md"
+      ],
+      "desc": "<p>Derived data for the 3D confocal analysis of nerve, eosinophil and mast cell spatial relationships in human gastric antrum mucosa (Levine et al., J Leukoc Biol 2026, doi:10.1093/jleuko/qiag058). Contains extracted nerve filament and cell coordinates (parquet), PlantSeg epithelial masks, 10,000-pe"
+    },
+    {
+      "query": "severity level tomato leaf disease",
+      "id": 5557313,
+      "doi": "10.5281/zenodo.5557313",
+      "title": "DiaMOS Plant Dataset: A Dataset for Diagnosis and Monitoring Plant Disease",
+      "license": "cc-by-4.0",
+      "total_mb": 13124.7,
+      "files": [
+        "Pear.zip",
+        "Description_DIaMOS_Plant_dataset.pdf"
+      ],
+      "desc": "<p>DiaMOS Plant, is a dataset for&nbsp;diagnosis and monitoring plant disease, collected in the field, consisting of 3505 images, depicting 4 leaf diseases with 4 level of severity and 4 fruit stages.</p>\n\n<p>&nbsp;</p>\n\n<p>Cite as:</p>\n\n<p>Fenu, G.; Malloci, F.M. DiaMOS Plant: A Dataset for Diagnos"
+    },
+    {
+      "query": "severity level tomato leaf disease",
+      "id": 14020689,
+      "doi": "10.5281/zenodo.14020689",
+      "title": "Tomato-leaf-disease-detection",
+      "license": "cc-by-4.0",
+      "total_mb": 0.08,
+      "files": [
+        "Tomato-leaf-disease-detection--main.zip"
+      ],
+      "desc": ""
+    },
+    {
+      "query": "severity level tomato leaf disease",
+      "id": 4987839,
+      "doi": "10.5061/dryad.9p8cz8wbs",
+      "title": "Phylogenetic relatedness among Cladosporium leaf endophytes predicts their ability to reduce the severity of a poplar leaf rust disease",
+      "license": "cc-zero",
+      "total_mb": 0.46,
+      "files": [
+        "Experiment2_data_for_analyses.txt",
+        "README",
+        "Multigene_tree.tre",
+        "Multigene_alignment.fasta",
+        "Gene_partitions",
+        "Experiment1_negative_control_data.txt"
+      ],
+      "desc": "<p>More closely related organisms are expected to function more similarly than distantly related organisms due to shared ancestry and functional trait heritability. However, there have been few tests of this hypothesis for fungal leaf endophytes, which can modify host plant disease severity by a var"
+    },
+    {
+      "query": "severity level tomato leaf disease",
+      "id": 22973274,
+      "doi": "10.5281/zenodo.22973274",
+      "title": "O'SIMLIK KASALLIKLARI VA ULARNING OG'IRLIK DARAJASINI CHUQUR O'QITISH ASOSIDA ANIQLASH USULLARI: G'O'ZA MISOLIDA QIYOSIY TAHLIL",
+      "license": "cc-by-4.0",
+      "total_mb": 0.33,
+      "files": [
+        "1080-1084.pdf"
+      ],
+      "desc": "<p class=\"MsoNormal\">Ushbu ishda 2017&ndash;2025-yillarda e&rsquo;lon qilingan beshta ilmiy tadqiqot asosida o&lsquo;simlik, xususan, g&lsquo;o&lsquo;za kasalliklarini va ularning og&lsquo;irlik darajasini chuqur o&lsquo;qitish yordamida aniqlash usullari qiyosiy tahlil qilindi. Usullar tasvir daraj"
+    },
+    {
+      "query": "severity level tomato leaf disease",
+      "id": 14260277,
+      "doi": "10.5281/zenodo.14260277",
+      "title": "Data from Yellow Sigatoka monitoring methods in the subtropical climate of southern Brazil",
+      "license": "cc-by-4.0",
+      "total_mb": 0.05,
+      "files": [
+        "figura 1 data variables sigatoka 2012-2014.xls",
+        "figura 3 data yls comercial areas 2016-2018.xlsx",
+        "figura 2 data gross sum comercial areas 2016-2018.xlsx"
+      ],
+      "desc": "<h2>Description of the data and file structure</h2>\n<p>In this study four methods of disease monitoring were tested under field conditions: Biological Pre Warning (BPW); Stage of Evolution (SE); youngest Leaf Spotted (YLS); Infection Index (II). The BPW system evaluates the youngest leaves (2, 3, an"
+    },
+    {
+      "query": "severity level rice leaf disease",
+      "id": 15817084,
+      "doi": "10.5281/zenodo.15817084",
+      "title": "Rice Leaf Disease",
+      "license": "cc-by-4.0",
+      "total_mb": 464.72,
+      "files": [
+        "Rice Leaf Disease Dataset.zip"
+      ],
+      "desc": "<p>The Rice Leaf Disease Dataset is a clean and improved form of the Rice_Data_3 (which was found on [Kaggle](https://www.kaggle.com/datasets/ummershakeel/rice-data-3)), which had few and imbalanced images. Via data augmentation through Python Augmentor library, we increased and balanced the data in"
+    },
+    {
+      "query": "severity level rice leaf disease",
+      "id": 24481484,
+      "doi": "10.5281/zenodo.24481484",
+      "title": "BLD Leaf Physiology",
+      "license": "cc-by-4.0",
+      "total_mb": 122.22,
+      "files": [
+        "Tree_3_L1-6.jpg",
+        "Tree_3_L7-12.jpg",
+        "Tree_2_L7-12.jpg",
+        "Tree_2_L1-6.jpg",
+        "Tree_4_5_6_7.jpg",
+        "Tree_1_L1-12.jpg"
+      ],
+      "desc": "<p>Data sets associated with the publication: Physiological impacts of beech leaf disease across a gradient of symptom severity among understory American beech.</p>"
+    },
+    {
+      "query": "severity level potato blight",
+      "id": 23220080,
+      "doi": "10.5281/zenodo.23220080",
+      "title": "AGROECOLOGICAL CHARACTERISTICS OF LATE BLIGHT DEVELOPMENT AND RESISTANCE OF POTATO CULTIVARS IN CROP PRODUCTION",
+      "license": "cc-by-4.0",
+      "total_mb": 0.24,
+      "files": [
+        "522-529.pdf"
+      ],
+      "desc": "<p class=\"MsoNormal\">This article examines the resistance of potato (Solanum tuberosum L.) cultivars to late blight caused by Phytophthora infestans and the agroecological characteristics that determine disease development in crop-production systems. The study was designed as a structured qualitativ"
+    },
+    {
+      "query": "severity level potato blight",
+      "id": 18965731,
+      "doi": "10.5281/zenodo.18965731",
+      "title": "Nitro-oxidative status of Phytophthora infestans exposed to copper",
+      "license": "cc-by-4.0",
+      "total_mb": 0.04,
+      "files": [
+        "Nitro-oxidative status.xlsx"
+      ],
+      "desc": "<p>The data obtained in the frame of research concerning the effect of copper (Cu) on <em>Phytophthora infestans</em> (Mont.) de Bary, the main cause of potato late blight. The studies were performed on two pathogen isolates, <em>i.e</em>., avirulent (Avr) MP946 and virulent vr MP324, in reference t"
+    },
+    {
+      "query": "severity level potato blight",
+      "id": 17553016,
+      "doi": "10.5281/zenodo.17553016",
+      "title": "Irish Potato Leaf Image Dataset (Healthy, Early Blight, Late Blight)",
+      "license": "cc-by-4.0",
+      "total_mb": 37498.81,
+      "files": [
+        "HEALTHY_1.zip",
+        "HEALTHY_2.zip",
+        "HEALTHY_3.zip",
+        "HEALTHY_5.zip",
+        "HEALTHY_4.zip",
+        "HEALTHY_6.zip"
+      ],
+      "desc": "<p>The irish potato image dataset was created to support research in diagnosing potato diseases. It includes images of healthy plants as well as those affected by Early and Late Blight. Our goal is to develop end-to-end tools that help farmers identify diseases early and boost potato crop productivi"
+    },
+    {
+      "query": "severity level potato blight",
+      "id": 22059910,
+      "doi": "10.5281/zenodo.22059910",
+      "title": "Supporting data for \"Stage-wise detection of late blight in field-grown potato: a comparative evaluation of deep learning object detectors\"",
+      "license": "cc-by-4.0",
+      "total_mb": 146.6,
+      "files": [
+        "Stage-wise_Late_Blight_Supporting_Data_Repository.zip"
+      ],
+      "desc": "<p>Supporting data for the manuscript &ldquo;Stage-wise detection of late blight in field-grown potato: a comparative evaluation of deep learning object detectors.&rdquo; The repository contains 1,561 field-acquired potato images and processed numerical data underlying the figures and tables reporte"
+    },
+    {
+      "query": "severity level potato blight",
+      "id": 5521310,
+      "doi": "10.5281/zenodo.5521310",
+      "title": "Late blight resistance in potato conferred by Rpi-Smira2/R8",
+      "license": "cc-by-4.0",
+      "total_mb": 0.06,
+      "files": [
+        "WP3 Blatnik et al 2022_Plants 11_1319.xlsx"
+      ],
+      "desc": "<p>The data are related to Figure 7 of the publication Blatnik et al. (2022) Late blight resistance conferred by <em>Rpi-Smira2/R8</em> in potato genotypes<em> in vitro</em> depends on the genetic background, published in Plants 11: 1319 (https://doi.org/10.3390/plants11101319)</p>\n\n<p>The data repr"
+    },
+    {
+      "query": "severity level potato blight",
+      "id": 5000048,
+      "doi": "10.5061/dryad.m7n7f",
+      "title": "Data from: The coexistence of generalist and specialist clonal lineages in natural populations of the Irish Famine pathogen Phytophthora infestans explains local adaptation to potato and tomato",
+      "license": "cc-zero",
+      "total_mb": 0.09,
+      "files": [
+        "Phytophthora infestans genotypes.xlsx",
+        "Phytophthora infestans phenotypes.xlsx"
+      ],
+      "desc": "Phytophthora infestans, causing late blight on Solanaceae, is a serious threat to potato and tomato crops worldwide. P. infestans populations sampled on either potato or tomato differ in genotypes and pathogenicity, suggesting niche exclusion in the field. We hypothesized that such niche separation "
+    },
+    {
+      "query": "crop disease weather sensor dataset",
+      "id": 20506603,
+      "doi": "10.5281/zenodo.20506603",
+      "title": "A high-resolution gridded dataset of water footprints for China's major food crops from 2001 to 2020",
+      "license": "cc-by-4.0",
+      "total_mb": 19.2,
+      "files": [
+        "ChinaCropWF 10km.rar"
+      ],
+      "desc": "<p>This dataset integrates multi-source remote sensing products with high-resolution crop distribution and phenological datasets within a comprehensive water footprint accounting framework. Using this integrated framework, we developed ChinaCropWF, a nationwide dataset with a spatial resolution of 1"
+    },
+    {
+      "query": "crop disease weather sensor dataset",
+      "id": 17970104,
+      "doi": "10.5281/zenodo.17970104",
+      "title": "AGIcam Dataset: In-Field IoT Sensor Data for Wheat Phenotyping and Yield Prediction",
+      "license": "cc-by-4.0",
+      "total_mb": 10799.46,
+      "files": [
+        "AGIcam17.zip",
+        "Winter_wheat_data.csv",
+        "Spring_wheat_data.csv",
+        "AGIcam8.zip"
+      ],
+      "desc": "<p><strong>Description</strong>:</p>\n<p>AGIcam is an affordable, solar-powered Raspberry Pi-based IoT sensor system designed for high-frequency, plot-level data acquisition. Data from the AGIcam system were used to develop time-series models of wheat yield using machine learning (Random Forest) and "
+    },
+    {
+      "query": "crop disease weather sensor dataset",
+      "id": 23297388,
+      "doi": "10.5281/zenodo.23297388",
+      "title": "Data from Radiometer (RAD) measurements at Paris \u2013 Saint F\u00e9lix (PASTFE) from 2023-02-03 to 2024-03-26 [L0]",
+      "license": "cc-by-4.0",
+      "total_mb": 0.0,
+      "files": [],
+      "desc": "<div class=\"ui grid\">\n<div class=\"row ui accordion affiliations\">\n<div class=\"sixteen wide mobile twelve wide tablet thirteen wide computer column\">\n<p>Combined and unfiltered logger data from radiometer measurements of global shortwave irradiance and longwave irradiance at Saint F&eacute;lix (D&eac"
+    },
+    {
+      "query": "crop disease weather sensor dataset",
+      "id": 11366485,
+      "doi": "10.5281/zenodo.11366485",
+      "title": "Weather-related Disease Prediction Dataset",
+      "license": "cc-by-4.0",
+      "total_mb": 0.67,
+      "files": [
+        "Weather-related disease prediction.csv"
+      ],
+      "desc": "<p>This dataset integrates medical symptoms and weather conditions to facilitate research into the prediction of diseases influenced by meteorological factors. The data spans a range of weather parameters alongside reported medical symptoms from a sizable number of anonymized individuals.</p>\n<p>&nb"
+    },
+    {
+      "query": "crop disease weather sensor dataset",
+      "id": 20786880,
+      "doi": "10.5281/zenodo.20786880",
+      "title": "Wheat Registration Trial Data for Czech Republic, Hungary, France, and Switzerland in ICASA Format for the Period 2003\u20132018",
+      "license": "cc-by-4.0",
+      "total_mb": 49.91,
+      "files": [
+        "ReadMe.txt",
+        "Dataset.zip"
+      ],
+      "desc": "<p>This dataset contains experiment descriptions, crop management data, soil data, weather data, and crop data (including phenology and crop yield) for official wheat Value for Cultivation or Use (VCU) trials conducted in the Czech Republic, Hungary, France, and Switzerland over the period 2003&ndas"
+    },
+    {
+      "query": "crop disease weather sensor dataset",
+      "id": 15262264,
+      "doi": "10.5281/zenodo.15262264",
+      "title": "UB_Gallecs_20PilotFields: Data from the survey on 20 pilots fields undergoing the transition to organic farming under Mediterranean climate (Gallecs, Barcelona, Spain)",
+      "license": "cc-by-nc-nd-4.0",
+      "total_mb": 0.0,
+      "files": [],
+      "desc": "<p>This dataset is part of the database compiled as an outcome of Work Area 1 in project&nbsp;<a href=\"https://zenodo.org/communities/oyup_2428/records?q=&amp;l=list&amp;p=1&amp;s=10&amp;sort=newest\" target=\"_blank\" rel=\"noopener\">OrganicYieldsUP</a>. Variable definitions can be found <a href=\"https"
+    }
+  ],
+  "oa_dpsm_papers_count": 13,
+  "oa_dpsm_papers": [
+    {
+      "pmcid": "PMC9654290",
+      "pmid": "36365274",
+      "doi": "10.3390/plants11212821",
+      "title": "Activity of Aqueous Extracts from Native Plants of the Yucatan Peninsula against Fungal Pathogens of Tomato In Vitro and from &lt;i&gt;Croton chichenensis&lt;/i&gt; against &lt;i&gt;Corynespora cassiicola&lt;/i&gt; on Tomato.",
+      "year": "2022",
+      "journal": null,
+      "citedByCount": 5,
+      "abstract": "Plant extracts are a valuable alternative to control pathogens of horticultural crops. In the present study, four species of pathogenic fungi were isolated from leaf spots on <i>Solanum lycopersicum</i> and identified by traditional and molecular techniques as <i>Alternaria alternata</i> ITC24<i>, Corynespora cassiicola</i> ITC23, <i>Curvularia lunata</i> ITC22, and <i>Fusarium equiseti</i> ITC32. When 11 aqueous extracts from eight native plants of the Yucatan Peninsula were tested against the four fungi in vitro, the extract from <i>Croton chichenensis</i> roots was most active, inhibiting mycelial growth (79-100%), sporulation (100%), and conidial germination (71-100%) at 3% (<i>w/v</i>). A logarithmic-diagrammatic scale of the pathosystem <i>C. cassiicola-S. lycopersicum</i> was established and used to assess disease severity on inoculated tomato plants in a greenhouse after treatment with the aqueous extract from <i>C. chichenensis</i> roots at 12% (<i>w/v</i>). After 21 days, the disease severity was 57% lower than on the control without extract applied. This dose of the extract was not phytotoxic to tomato leaves and was compatible with the beneficial organisms <i>Bacillus subtilis</i> CBCK47 and <i>Trichodema asperellum</i> Ta13-17. The antifungal efficacy of <i>C. chichenensis</i> is highly promising for incorporation into integrated disease management of tomato crops."
+    },
+    {
+      "pmcid": "PMC10808435",
+      "pmid": "38274768",
+      "doi": "10.3389/fmicb.2023.1304205",
+      "title": "Understanding <i>Phakopsora pachyrhizi</i> in soybean: comprehensive insights, threats, and interventions from the Asian perspective.",
+      "year": "2023",
+      "journal": null,
+      "citedByCount": 18,
+      "abstract": "Soybean (<i>Glycine max</i> L.) is an important crop in Asia, accounting for 17% of global soybean cultivation. However, this crop faces formidable challenges from the devastating foliar disease, Asian Soybean Rust (ASR), caused by <i>Phakopsora pachyrhizi</i>, a biotrophic fungus with a broad host range, causing substantial yield losses (10-100%) in Asia. This comprehensive review consolidates knowledge on ASR, encompassing its impact, historical perspectives, genetic diversity, epidemic drivers, early detection, risk assessment, and sustainable management strategies of ASR in the region. ASR has expanded globally from Asia, reaching Africa and Americas, driven by wind-dispersed urediniospores. Genetic diversity studies reveal the complexity of <i>P. pachyrhizi</i>, with distinct populations exhibiting varying virulence patterns. Factors affecting ASR epidemics in Asia include host susceptibility, landscape connectivity, climate, and environmental conditions. Understanding the interplay of these factors is essential for early intervention and control of ASR in soybean fields. Effectively managing ASR can exploit the utilization of diverse intervention strategies, encompassing disease forecasting, automated early detection, disease resistance, fungicide application, and biological control. A pivotal aspect of successful, sustainable disease management lies in reducing the ASR pathogen virulence and preventing it from developing fungicide resistance, while the highpoint of effectiveness in disease control is attained through a synergistic approach, integrating various strategies. In summary, this comprehensive review provides insights into multifaceted approaches that contribute to the development of sustainable and economically impactful soybean production in the face of the persistent threat of ASR in Asia."
+    },
+    {
+      "pmcid": "PMC7723277",
+      "pmid": "33290389",
+      "doi": "10.1371/journal.pone.0241151",
+      "title": "Silicon builds resilience in strawberry plants against both strawberry powdery mildew Podosphaera aphanis and two-spotted spider mites Tetranychus urticae.",
+      "year": "2020",
+      "journal": null,
+      "citedByCount": 7,
+      "abstract": "Silicon is found in all plants and the accumulation of silicon can improve plant tolerance to biotic stress. Strawberry powdery mildew (Podosphaera aphanis) and two-spotted spider mite (Tetranychus urticae) are both detrimental to strawberry production worldwide. Two field trials were done on a UK commercial strawberry farm in 2014 and 2015, to assess the effects of silicon nutrient applied via the fertigation system on P. aphanis and T. urticae. The silicon treatments decreased the severity of both P. aphanis and T. urticae in two consecutive years on different cultivars. The percentage leaf area infected with P. aphanis mycelium from silicon treated plants were 2.19 (in 2014) and 0.41 (in 2015) compared with 3.08 (in 2014) and 0.57 (in 2015) from the untreated plants. The etiology of the pathogen as measured by the Area Under the Disease Progress Curve from silicon (with and without fungicides) treatments was 152.7 compared with 217.5 from non-silicon (with and without fungicides) treatments for the overall period of 2014-2015. The average numbers of T. urticae recorded on strawberry leaves were 1.43 (in 2014) and 1.83 (in 2015) in plants treated with silicon compared with 8.82 (in 2014) and 6.69 (in 2015) in untreated plants. The silicon contents of the leaves from the silicon alone treatment were 26.8 \u03bcg mg-1 (in 2014) and 22.2 \u03bcg mg-1 (in 2015) compared with 19.7 \u03bcg mg-1 (in 2014) and 21.4 \u03bcg mg-1 (in 2015) from the untreated. The silicon nutrient root application contributed to improved plant resilience against P. aphanis and T. urticae. Silicon could play an important role in broad spectrum control of pests and diseases in commercial strawberry production."
+    },
+    {
+      "pmcid": "PMC5362683",
+      "pmid": "27663684",
+      "doi": "10.1111/pbi.12641",
+      "title": "Identification and characterization of a fusarium head blight resistance gene TaACT in wheat QTL-2DL.",
+      "year": "2017",
+      "journal": null,
+      "citedByCount": 61,
+      "abstract": "Fusarium head blight (FHB) resistance in wheat is considered to be polygenic in nature. Cell wall fortification is one of the best resistance mechanisms in wheat against Fusarium graminearum which causes FHB. Metabolomics approach in our study led to the identification of a wide array of resistance-related (RR) metabolites, among which hydroxycinnamic acid amides (HCAAs), such as coumaroylagmatine and coumaroylputrescine, were the highest fold change RR metabolites in the rachis of a resistant near-isogenic line (NIL-R) upon F.\u00a0graminearum infection. Placement of these metabolites in the secondary metabolic pathway led to the identification of a gene encoding agmatine coumaroyl transferase, herein referred to as TaACT, as a candidate gene. Based on wheat survey sequence, TaACT was located within a FHB quantitative trait loci on chromosome 2DL (FHB QTL-2DL) between the flanking markers WMC245 and GWM608. Phylogenetic analysis suggested that TaACT shared closest phylogenetic relationship with an ACT ortholog in barley. Sequence analysis of TaACT in resistant and susceptible NILs, with contrasting levels of resistance to FHB, led to the identification of several single nucleotide polymorphisms (SNPs) and two inversions that may be important for gene function. Further, a role for TaACT in FHB resistance was functionally validated by virus-induced gene silencing (VIGS) in wheat NIL-R and based on complementation studies in Arabidopsis with act mutant background. The disease severity, fungal biomass and RR metabolite analysis confirmed TaACT as an important gene in wheat FHB QTL-2DL, conferring resistance to F.\u00a0graminearum."
+    },
+    {
+      "pmcid": "PMC5529406",
+      "pmid": "28798756",
+      "doi": "10.3389/fpls.2017.01294",
+      "title": "Aerial Warfare: A Volatile Dialogue between the Plant Pathogen <i>Verticillium longisporum</i> and Its Antagonist <i>Paenibacillus polymyxa</i>.",
+      "year": "2017",
+      "journal": null,
+      "citedByCount": 57,
+      "abstract": "Verticillium wilt caused by <i>Verticillium</i> spp. results in severe yield losses in a broad range of crops. <i>Verticillium</i> outbreaks are challenging to control, and exacerbated by increases in soil temperatures and drought associated with global warming. Employing natural antagonists as biocontrol agents offers a promising approach to addressing this challenge. <i>Paenibacillus polymyxa</i> Sb3-1 was proven to reduce the growth of <i>Verticillium longisporum</i> during <i>in vitro</i> experiments and was shown to promote the growth of oilseed rape seedlings infested with <i>V. longisporum</i>. Our novel approach combined <i>in vitro</i> and <i>in planta</i> methods with the study of the mode of interaction between Sb3-1 and <i>V. longisporum</i> EVL43 via their volatile organic compounds (VOCs). Volatile and soluble substances, produced by both microorganisms as a reaction to one another's VOCs, were detected by using both gas and liquid chromatography-mass spectrometry. <i>P. polymyxa</i> Sb3-1 continually produced antimicrobial and plant growth promoting VOCs, such as 2-nonanone and 3-hydroxy-2-butanone. Several other antimicrobial volatile substances, such as isoamyl acetate and durenol, were downregulated. The general metabolic activity of Sb3-1, including protein and DNA biotransformations, was upregulated upon contact with EVL43 VOCs. <i>V. longisporum</i> increased its production of antimicrobial substances, such as 1-butanol, and downregulated its metabolic activities upon exposure to Sb3-1 VOCs. Additionally, several stress response substances such as arabitol and protein breakdown products (e.g., L-Isoleucyl-L-glutamic acid), were increased in the co-incubated samples. The results obtained depict an ongoing dialog between these microorganisms resulting in growth inhibition, the slowing down of metabolism, and the cell death of <i>V. longisporum</i> due to contact with the <i>P. polymyxa</i> Sb3-1 VOCs. Moreover, the results indicate that VOCs make a substantial contribution to the interaction between pathogens and their natural antagonists and have the potential to control pathogens in a novel, environmentally friendly manner."
+    },
+    {
+      "pmcid": "PMC5207401",
+      "pmid": "28046054",
+      "doi": "10.1371/journal.pone.0169133",
+      "title": "Primary and Secondary Yield Losses Caused by Pests and Diseases: Assessment and Modeling in Coffee.",
+      "year": "2017",
+      "journal": null,
+      "citedByCount": 56,
+      "abstract": "The assessment of crop yield losses is needed for the improvement of production systems that contribute to the incomes of rural families and food security worldwide. However, efforts to quantify yield losses and identify their causes are still limited, especially for perennial crops. Our objectives were to quantify primary yield losses (incurred in the current year of production) and secondary yield losses (resulting from negative impacts of the previous year) of coffee due to pests and diseases, and to identify the most important predictors of coffee yields and yield losses. We established an experimental coffee parcel with full-sun exposure that consisted of six treatments, which were defined as different sequences of pesticide applications. The trial lasted three years (2013-2015) and yield components, dead productive branches, and foliar pests and diseases were assessed as predictors of yield. First, we calculated yield losses by comparing actual yields of specific treatments with the estimated attainable yield obtained in plots which always had chemical protection. Second, we used structural equation modeling to identify the most important predictors. Results showed that pests and diseases led to high primary yield losses (26%) and even higher secondary yield losses (38%). We identified the fruiting nodes and the dead productive branches as the most important and useful predictors of yields and yield losses. These predictors could be added in existing mechanistic models of coffee, or can be used to develop new linear mixed models to estimate yield losses. Estimated yield losses can then be related to production factors to identify corrective actions that farmers can implement to reduce losses. The experimental and modeling approaches of this study could also be applied in other perennial crops to assess yield losses."
+    },
+    {
+      "pmcid": "PMC3418262",
+      "pmid": "22912706",
+      "doi": "10.1371/journal.pone.0042520",
+      "title": "Functional and structural comparison of pyrrolnitrin- and iprodione-induced modifications in the class III histidine-kinase Bos1 of Botrytis cinerea.",
+      "year": "2012",
+      "journal": null,
+      "citedByCount": 54,
+      "abstract": "Dicarboximides and phenylpyrroles are commonly used fungicides against plant pathogenic ascomycetes. Although their effect on fungal osmosensing systems has been shown in many studies, their modes-of-action still remain unclear. Laboratory- or field-mutants of fungi resistant to either or both fungicide categories generally harbour point mutations in the sensor histidine kinase of the osmotic signal transduction cascade.In the present study we compared the mechanisms of resistance to the dicarboximide iprodione and to pyrrolnitrin, a structural analogue of phenylpyrrole fungicides, in Botrytis cinerea. Pyrrolnitrin-induced mutants and iprodione-induced mutants of B. cinerea were produced in vitro. For the pyrrolnitrin-induced mutants, a high level of resistance to pyrrolnitrin was associated with a high level of resistance to iprodione. For the iprodione-induced mutants, the high level of resistance to iprodione generated variable levels of resistance to pyrrolnitrin and phenylpyrroles. All selected mutants showed hypersensitivity to high osmolarity and regardless of their resistance levels to phenylpyrroles, they showed strongly reduced fitness parameters (sporulation, mycelial growth, aggressiveness on plants) compared to the parental phenotypes. Most of the mutants presented modifications in the osmosensing class III histidine kinase affecting the HAMP domains. Site directed mutagenesis of the bos1 gene was applied to validate eight of the identified mutations. Structure modelling of the HAMP domains revealed that the replacements of hydrophobic residues within the HAMP domains generally affected their helical structure, probably abolishing signal transduction. Comparing mutant phenotypes to the HAMP structures, our study suggests that mutations perturbing helical structures of HAMP2-4 abolish signal-transduction leading to loss-of-function phenotype. The mutation of residues E529, M427, and T581, without consequences on HAMP structure, highlighted their involvement in signal transduction. E529 and M427 seem to be principally involved in osmotic signal transduction."
+    },
+    {
+      "pmcid": "PMC8710829",
+      "pmid": "34520611",
+      "doi": "10.1111/pbi.13708",
+      "title": "Double-stranded RNA targeting fungal ergosterol biosynthesis pathway controls Botrytis cinerea and postharvest grey mould.",
+      "year": "2022",
+      "journal": null,
+      "citedByCount": 46,
+      "abstract": "Pathogenic fungi cause major postharvest losses. During storage and ripening, fruit becomes highly susceptible to fungi that cause postharvest disease. Fungicides are effective treatments to limit disease. However, due to increased public concern for their possible side effects, there is a need to develop new strategies to control postharvest fungal pathogens. Botrytis cinerea, a common postharvest pathogen, was shown to uptake small double-stranded RNA (dsRNA) molecules from the host plant. Such dsRNA can regulate gene expression through the RNA interference system. This work aimed to develop a synthetic dsRNA simultaneously targeting three essential transcripts active in the fungal ergosterol biosynthesis pathway (dsRNA-ERG). Our results show initial uptake of dsRNA in the emergence zone of the germination tube that spreads throughout the fungus and results in down-regulation of all three targeted transcripts. Application of dsRNA-ERG decreased B.\u2009cinerea germination and growth in in\u00a0vitro conditions and various fruits, leading to reduce grey-mould decay. The inhibition of growth or decay was reversed by the addition of ergosterol. While dual treatment with dsRNA-ERG and ergosterol-inhibitor fungicide reduced by 100-fold the required amount of fungicide to achieve the same protection rate. The application of dsRNA-ERG induced systemic protection as shown by decreased decay development at inoculation points distant from the treatment point in tomato and pepper fruits. Overall, this study suggests that dsRNA-ERG can effectively control B.\u2009cinerea growth and grey-mould development suggesting its efficacy as a future method for postharvest control of fungal pathogens."
+    },
+    {
+      "pmcid": "PMC4000203",
+      "pmid": "24770723",
+      "doi": "10.1371/journal.pone.0093192",
+      "title": "Inhibition of fungal plant pathogens by synergistic action of chito-oligosaccharides and commercially available fungicides.",
+      "year": "2014",
+      "journal": null,
+      "citedByCount": 46,
+      "abstract": "Chitosan is a linear heteropolymer consisting of \u03b2 1,4-linked N-acetyl-D-glucosamine (GlcNAc) and D-glucosamine (GlcN). We have compared the antifungal activity of chitosan with DPn (average degree of polymerization) 206 and FA (fraction of acetylation) 0.15 and of enzymatically produced chito-oligosaccharides (CHOS) of different DPn alone and in combination with commercially available synthetic fungicides, against Botrytis cinerea, the causative agent of gray mold in numerous fruit and vegetable crops. CHOS with DPn in the range of 15-40 had the greatest anti-fungal activity. The combination of CHOS and low dosages of synthetic fungicides showed synergistic effects on antifungal activity in both in vitro and in vivo assays. Our study shows that CHOS enhance the activity of commercially available fungicides. Thus, addition of CHOS, available as a nontoxic byproduct of the shellfish industry, may reduce the amounts of fungicides that are needed to control plant diseases."
+    },
+    {
+      "pmcid": "PMC7589372",
+      "pmid": "32358986",
+      "doi": "10.1111/pbi.13394",
+      "title": "Loss of function of CRT1a (calreticulin) reduces plant susceptibility to Verticillium longisporum in both Arabidopsis thaliana and oilseed rape (Brassica napus).",
+      "year": "2020",
+      "journal": null,
+      "citedByCount": 41,
+      "abstract": "Brassica napus is highly susceptible towards Verticillium longisporum (Vl43) with no effective genetic resistance. It is believed that the fungus reprogrammes plant physiological processes by up-regulation of so-called susceptibility factors to establish a compatible interaction. By transcriptome analysis, we identified genes, which were activated/up-regulated in rapeseed after Vl43 infection. To test whether one of these genes is functionally involved in the infection process and loss of function would lead to decreased susceptibility, we firstly challenged KO lines of corresponding Arabidopsis orthologs with Vl43 and compared them with wild-type plants. Here, we report that the KO of AtCRT1a results in drastically reduced susceptibility of plants to Vl43. To prove crt1a mutation also decreases susceptibility in B.\u00a0napus, we identified 10 mutations in a TILLING population. Three T3 mutants displayed increased resistance as compared to the wild type. To validate the results, we generated CRISPR/Cas-induced BnCRT1a mutants, challenged T2 plants with Vl43 and observed an overall reduced susceptibility in 3 out of 4 independent lines. Genotyping by allele-specific sequencing suggests a major effect of mutations in the CRT1a A-genome copy, while the C-genome copy appears to have no significant impact on plant susceptibility when challenged with Vl43. As revealed by transcript analysis, the loss of function of CRT1a results in activation of the ethylene signalling pathway, which may contribute to reduced susceptibility. Furthermore, this study demonstrates a novel strategy with great potential to improve plant disease resistance."
+    },
+    {
+      "pmcid": "PMC5177642",
+      "pmid": "28066380",
+      "doi": "10.3389/fmicb.2016.02062",
+      "title": "Dynamics in the Strawberry Rhizosphere Microbiome in Response to Biochar and <i>Botrytis cinerea</i> Leaf Infection.",
+      "year": "2016",
+      "journal": null,
+      "citedByCount": 41,
+      "abstract": "Adding biochar, the solid coproduct of biofuel production, to peat can enhance strawberry growth, and disease resistance against the airborne fungal pathogen <i>Botrytis cinerea</i>. Additionally, biochar can induce shifts in the strawberry rhizosphere microbiome. However, the moment that this biochar-mediated shift occurs in the rhizosphere is not known. Further, the effect of an above-ground infection on the strawberry rhizosphere microbiome is unknown. In the present study we established two experiments in which strawberry transplants (cv. Elsanta) were planted either in peat or in peat amended with 3% biochar. First, we established a time course experiment to measure the effect of biochar on the rhizosphere bacterial and fungal communities over time. In a second experiment, we inoculated the strawberry leaves with <i>B. cinerea</i>, and studied the impact of the infection on the rhizosphere bacterial community. The fungal rhizosphere community was stabilized after 1 week, except for the upcoming Auriculariales, whereas the bacterial community shifted till 6 weeks. An effect of the addition of biochar to the peat on the rhizosphere microbiome was solely measured for the bacterial community from week 6 of plant growth onwards. When scoring the plant development, biochar addition was associated with enhanced root formation, fruit production, and postharvest resistance of the fruits against <i>B. cinerea</i>. We hypothesize that the bacterial rhizosphere microbiome, but also biochar-mediated changes in chemical substrate composition could be involved in these events. Infection of the strawberry leaves with <i>B. cinerea</i> induced shifts in the bacterial rhizosphere community, with an increased bacterial richness. This disease-induced effect was not observed in the rhizospheres of the <i>B. cinerea</i>-infected plants grown in the biochar-amended peat. The results show that an above-ground infection has its effect on the strawberry rhizosphere microbiome, changing the bacterial interactions in the root-substrate interface. This infection effect on the bacterial rhizosphere microbiome seems to be comparable to, but less pronounced than the effect of biochar-addition to the peat. The biological meaning of these observations needs further research, but this study indicates that biochar and an above-ground pathogen attack help the plant to recruit rhizosphere microbes that may aid them in their plant growth and health."
+    },
+    {
+      "pmcid": "PMC7936408",
+      "pmid": "33676418",
+      "doi": "10.1186/s12866-021-02131-3",
+      "title": "Isolation and characterization of antagonistic Paenibacillus polymyxa HX-140 and its biocontrol potential against Fusarium wilt of cucumber seedlings.",
+      "year": "2021",
+      "journal": null,
+      "citedByCount": 39,
+      "abstract": "<h4>Objective</h4>The aim of this study is to evaluate the efficacy of the strain Paenibacillus polymyxa HX-140, isolated from the rhizosphere soil of rape, to control Fusarium wilt of cucumber seedlings caused by Fusarium oxysporum f. sp. cucumerinum.<h4>Results</h4>Strain HX-140 was able to produce protease, cellulase, \u03b2-1,3-glucanase and antifungal volatile organic compounds. An in vitro dual culture test showed that strain HX-140 exhibited broad spectrum antifungal activity against soil-borne plant pathogenic fungi. Strain HX-140 also reduced the infection of Fusarium wilt of cucumber seedlings by 55.6% in a greenhouse pot experiment. A field plot experiment confirmed the biocontrol effects and further revealed that antifungal activity was positively correlated with inoculum size by the root-irrigation method. Here, inoculums at 10<sup>6</sup> 10<sup>7</sup> and 10<sup>8</sup>\u2009cfu/mL of HX-140 bacterial suspension reduced the incidence of Fusarium wilt of cucumber seedling by 19.5, 41.1, and 50.9%, respectively.<h4>Conclusions</h4>Taken together, our results suggest that P. polymyxa HX-140 has significant potential in the control of Fusarium wilt and possibly other fungal diseases of cucumber."
+    },
+    {
+      "pmcid": "PMC5889011",
+      "pmid": "29385612",
+      "doi": "10.1093/jxb/ery021",
+      "title": "Potato late blight field resistance from QTL dPI09c is conferred by the NB-LRR gene R8.",
+      "year": "2018",
+      "journal": null,
+      "citedByCount": 39,
+      "abstract": "Following the often short-lived protection that major nucleotide binding, leucine-rich-repeat (NB-LRR) resistance genes offer against the potato pathogen Phytophthora infestans, field resistance was thought to provide a more durable alternative to prevent late blight disease. We previously identified the QTL dPI09c on potato chromosome 9 as a more durable field resistance source against late blight. Here, the resistance QTL was fine-mapped to a 186 kb region. The interval corresponds to a larger, 389 kb, genomic region in the potato reference genome of Solanum tuberosum Group Phureja doubled monoploid clone DM1-3 (DM) and from which functional NB-LRRs R8, R9a, Rpi-moc1, and Rpi_vnt1 have arisen independently in wild species. dRenSeq analysis of parental clones alongside resistant and susceptible bulks of the segregating population B3C1HP showed full sequence representation of R8. This was independently validated using long-range PCR and screening of a bespoke bacterial artificial chromosome library. The latter enabled a comparative analysis of the sequence variation in this locus in diverse Solanaceae. We reveal for the first time that broad spectrum and durable field resistance against P. infestans is conferred by the NB-LRR gene R8, which is thought to provide narrow spectrum race-specific resistance."
+    }
+  ]
+}

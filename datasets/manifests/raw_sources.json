@@ -1,0 +1,323 @@
+{
+  "plantvillage_github": {
+    "key": "plantvillage_github",
+    "kind": "github",
+    "repo_url": "https://github.com/spMohanty/PlantVillage-Dataset.git",
+    "sparse_paths": [
+      "raw/color"
+    ],
+    "license": "CC-BY-SA-3.0 / CC0 (PlantVillage)",
+    "crops": [
+      "apple",
+      "chilli",
+      "corn",
+      "grape",
+      "orange",
+      "peach",
+      "potato",
+      "soybean",
+      "strawberry",
+      "tomato"
+    ],
+    "status": "ok",
+    "path": "data\\raw\\images\\plantvillage_github"
+  },
+  "plantdoc_github": {
+    "key": "plantdoc_github",
+    "kind": "github",
+    "repo_url": "https://github.com/pratikkayal/PlantDoc-Dataset.git",
+    "sparse_paths": null,
+    "license": "CC-BY-4.0",
+    "crops": [
+      "apple",
+      "chilli",
+      "corn",
+      "grape",
+      "peach",
+      "potato",
+      "soybean",
+      "strawberry",
+      "tomato"
+    ],
+    "status": "ok",
+    "path": "data\\raw\\images\\plantdoc_github"
+  },
+  "hf_rice_india": {
+    "key": "hf_rice_india",
+    "kind": "hf",
+    "repo_id": "Project-AgML/rice_leaf_disease_classification_india",
+    "files": 2,
+    "license": "CC-BY-4.0",
+    "crops": [
+      "rice"
+    ],
+    "status": "ok",
+    "path": "data\\raw\\images\\hf_rice_india"
+  },
+  "hf_rice_dhan_shomadhan": {
+    "key": "hf_rice_dhan_shomadhan",
+    "kind": "hf",
+    "repo_id": "Project-AgML/Dhan-Shomadhan_rice_leaf_disease_classification",
+    "files": 3,
+    "license": "CC-BY-4.0",
+    "crops": [
+      "rice"
+    ],
+    "status": "ok",
+    "path": "data\\raw\\images\\hf_rice_dhan_shomadhan"
+  },
+  "hf_cotton_bd2_raw": {
+    "key": "hf_cotton_bd2_raw",
+    "kind": "hf",
+    "repo_id": "Project-AgML/cotton_leaf_disease_classification_bangladesh_2",
+    "files": 2,
+    "license": "CC-BY-4.0",
+    "crops": [
+      "cotton"
+    ],
+    "status": "ok",
+    "path": "data\\raw\\images\\hf_cotton_bd2_raw"
+  },
+  "hf_cotton_raw": {
+    "key": "hf_cotton_raw",
+    "kind": "hf",
+    "repo_id": "Project-AgML/cotton_leaf_disease_classification",
+    "files": 2,
+    "license": "CC-BY-NC-4.0",
+    "crops": [
+      "cotton"
+    ],
+    "status": "ok",
+    "path": "data\\raw\\images\\hf_cotton_raw"
+  },
+  "mendeley_cotton_severity": {
+    "key": "mendeley_cotton_severity",
+    "kind": "mendeley",
+    "dataset_id": "74jsdxtmx2",
+    "filename_filter": [
+      "Cotton-Original.zip"
+    ],
+    "license": "CC BY 4.0",
+    "crops": [
+      "cotton"
+    ],
+    "notes": "Contains severity annotations (mild, moderate, severe, critical)",
+    "status": "ok",
+    "path": "data\\raw\\images\\mendeley_cotton_severity",
+    "source": "Mendeley Data 74jsdxtmx2",
+    "doi": "10.17632/74jsdxtmx2.3",
+    "downloaded_files": 1
+  },
+  "hf_groundnut": {
+    "key": "hf_groundnut",
+    "kind": "hf",
+    "repo_id": "Project-AgML/groundnut_leaf_disease_classification",
+    "files": 3,
+    "license": "CC-BY-4.0",
+    "crops": [
+      "groundnut"
+    ],
+    "status": "ok",
+    "path": "data\\raw\\images\\hf_groundnut"
+  },
+  "hf_chilli_cold_raw": {
+    "key": "hf_chilli_cold_raw",
+    "kind": "hf",
+    "repo_id": "Project-AgML/COLD_chili_leaf_disease_classification",
+    "files": 2,
+    "license": "CC-BY-4.0",
+    "crops": [
+      "chilli"
+    ],
+    "status": "ok",
+    "path": "data\\raw\\images\\hf_chilli_cold_raw"
+  },
+  "hf_tomato_tom2024_raw": {
+    "key": "hf_tomato_tom2024_raw",
+    "kind": "hf",
+    "repo_id": "Project-AgML/TOM2024_disease_classification",
+    "files": 2,
+    "license": "CC-BY-4.0",
+    "crops": [
+      "tomato"
+    ],
+    "status": "ok",
+    "path": "data\\raw\\images\\hf_tomato_tom2024_raw"
+  },
+  "hf_potato": {
+    "key": "hf_potato",
+    "kind": "hf",
+    "repo_id": "Project-AgML/potato_leaf_disease_classification",
+    "files": 3,
+    "license": "CC-BY-4.0",
+    "crops": [
+      "potato"
+    ],
+    "status": "ok",
+    "path": "data\\raw\\images\\hf_potato"
+  },
+  "hf_corn_maize_raw": {
+    "key": "hf_corn_maize_raw",
+    "kind": "hf",
+    "repo_id": "Project-AgML/EfficientMaize_classification",
+    "files": 2,
+    "license": "CC-BY-4.0",
+    "crops": [
+      "corn"
+    ],
+    "status": "ok",
+    "path": "data\\raw\\images\\hf_corn_maize_raw"
+  },
+  "hf_grape": {
+    "key": "hf_grape",
+    "kind": "hf",
+    "repo_id": "Project-AgML/grape_leaf_disease_classification",
+    "files": 2,
+    "license": "CC-BY-4.0",
+    "crops": [
+      "grape"
+    ],
+    "status": "ok",
+    "path": "data\\raw\\images\\hf_grape"
+  },
+  "hf_rice_bangladesh_raw": {
+    "key": "hf_rice_bangladesh_raw",
+    "kind": "hf",
+    "repo_id": "Project-AgML/rice_disease_classification_bangladesh",
+    "files": 3,
+    "license": "CC-BY-4.0",
+    "crops": [
+      "rice"
+    ],
+    "status": "ok",
+    "path": "data\\raw\\images\\hf_rice_bangladesh_raw"
+  },
+  "mendeley_groundnut_sasmal": {
+    "key": "mendeley_groundnut_sasmal",
+    "kind": "mendeley",
+    "dataset_id": "x6x5jkk873",
+    "filename_filter": null,
+    "license": "CC BY 4.0",
+    "crops": [
+      "groundnut"
+    ],
+    "status": "ok",
+    "path": "data\\raw\\images\\mendeley_groundnut_sasmal",
+    "source": "Mendeley Data x6x5jkk873",
+    "doi": "10.17632/x6x5jkk873.2",
+    "downloaded_files": 1720
+  },
+  "zenodo_chilli_cercospora": {
+    "key": "zenodo_chilli_cercospora",
+    "kind": "zenodo",
+    "record_id": 13272039,
+    "filenames": [
+      "FINAL DATASET.zip"
+    ],
+    "license": "cc-by-4.0",
+    "crops": [
+      "chilli"
+    ],
+    "status": "ok",
+    "path": "data\\raw\\images\\zenodo_chilli_cercospora",
+    "source": "Zenodo 13272039",
+    "doi": "10.5281/zenodo.13272039",
+    "downloaded_files": 1
+  },
+  "zenodo_chilli_yellow": {
+    "key": "zenodo_chilli_yellow",
+    "kind": "zenodo",
+    "record_id": 23322122,
+    "filenames": [
+      "Yellow_Leaf_3283.zip",
+      "Health_Leaf_3283.zip"
+    ],
+    "license": "cc-by-4.0",
+    "crops": [
+      "chilli"
+    ],
+    "status": "ok",
+    "path": "data\\raw\\images\\zenodo_chilli_yellow",
+    "source": "Zenodo 23322122",
+    "doi": "10.5281/zenodo.23322122",
+    "downloaded_files": 2
+  },
+  "zenodo_grape_fieldvitis": {
+    "key": "zenodo_grape_fieldvitis",
+    "kind": "zenodo",
+    "record_id": 17307846,
+    "filenames": [
+      "fieldvitis.zip"
+    ],
+    "license": "cc-by-4.0",
+    "crops": [
+      "grape"
+    ],
+    "status": "ok",
+    "path": "data\\raw\\images\\zenodo_grape_fieldvitis",
+    "source": "Zenodo 17307846",
+    "doi": "10.5281/zenodo.17307846",
+    "downloaded_files": 1
+  },
+  "zenodo_strawberry_smartberry": {
+    "key": "zenodo_strawberry_smartberry",
+    "kind": "zenodo",
+    "record_id": 22056372,
+    "filenames": [
+      "SmartBerry Dataset.zip"
+    ],
+    "license": "cc-by-4.0",
+    "crops": [
+      "strawberry"
+    ],
+    "status": "ok",
+    "path": "data\\raw\\images\\zenodo_strawberry_smartberry",
+    "source": "Zenodo 22056372",
+    "doi": "10.5281/zenodo.22056372",
+    "downloaded_files": 1
+  },
+  "hf_apple_pp2021_sample": {
+    "key": "hf_apple_pp2021_sample",
+    "kind": "hf",
+    "repo_id": "timm/plant-pathology-2021",
+    "files": 5,
+    "license": "Apache-2.0",
+    "crops": [
+      "apple"
+    ],
+    "status": "ok",
+    "path": "data\\raw\\images\\hf_apple_pp2021_sample"
+  },
+  "zenodo_orange_citrusuat": {
+    "key": "zenodo_orange_citrusuat",
+    "kind": "zenodo",
+    "record_id": 8294078,
+    "filenames": [
+      "CitrusUAT_dataset.zip"
+    ],
+    "license": "cc-by-4.0",
+    "crops": [
+      "orange"
+    ],
+    "status": "ok",
+    "path": "data\\raw\\images\\zenodo_orange_citrusuat",
+    "source": "Zenodo 8294078",
+    "doi": "10.5281/zenodo.8294078",
+    "downloaded_files": 1
+  },
+  "mendeley_soybean_disease": {
+    "key": "mendeley_soybean_disease",
+    "kind": "mendeley",
+    "dataset_id": "6fhphxg297",
+    "filename_filter": null,
+    "license": "CC BY 4.0",
+    "crops": [
+      "soybean"
+    ],
+    "status": "ok",
+    "path": "data\\raw\\images\\mendeley_soybean_disease",
+    "source": "Mendeley Data 6fhphxg297",
+    "doi": "10.17632/6fhphxg297.2",
+    "downloaded_files": 499
+  }
+}

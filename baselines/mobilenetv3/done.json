@@ -1,0 +1,18 @@
+{
+  "model_key": "mobilenetv3",
+  "paper_name": "MobileNetV3",
+  "epochs_trained": 5,
+  "params_m": 4.34,
+  "trainable_parameters": 4340380,
+  "micro_batch": 32,
+  "accumulation": 1,
+  "t1_39_acc_pct": 96.217,
+  "t1_39_macro_f1_pct": 95.729,
+  "t2_108_acc_pct": 94.575,
+  "t2_108_macro_prec_pct": 87.103,
+  "t2_108_macro_rec_pct": 86.64,
+  "t2_108_macro_f1_pct": 86.294,
+  "latency_ms": 6.563,
+  "peak_gpu_mib": 1190.0,
+  "duration_s": 1552.0
+}

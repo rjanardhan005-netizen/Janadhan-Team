@@ -1,0 +1,83 @@
+{
+  "step": 5000,
+  "best_val_loss": 4.584157257025337,
+  "prompts": [
+    {
+      "prompt": "What is photosynthesis?",
+      "greedy": ", but it is not a good thing to do it. It is a good thing to do it. It is a good thing to do it. It is a good thing to do it. It is a good thing to do it.",
+      "sample_T0.8": " of the world's poorest and world food crisis. We are concerned about how we can increase the food supply and make things more food than that. I'm not interested in this movement. I think we are looking for more food to make it"
+    },
+    {
+      "prompt": "Why do tomato leaves turn yellow?",
+      "greedy": ".\nThe first time I was in the spring of the year, I was a very good thing. I was a very good thing. I was a good thing. I was a good thing. I was a good thing. I was",
+      "sample_T0.8": ", this plant is a very good thing to do it. It's a very difficult thing to find it if it wasn't a crop.\"\nAs the plant is doing it, it's a very good way to get it in. The"
+    },
+    {
+      "prompt": "What causes late blight in potatoes?",
+      "greedy": ", but it is not a good thing to do it. It is a good thing to do it. It is a good thing to do it. It is a good thing to do it. It is a good thing to do it.",
+      "sample_T0.8": " to be used in the United States (which is not known as the United States for the year.) The Duffy, which is the world's largest producer of rice, has become the largest exporter in the world. The third-generation farmer"
+    },
+    {
+      "prompt": "How does humidity affect fungal diseases?",
+      "greedy": ". The disease is a disease that is not a disease. It is a disease that is not a disease. It is a disease that is not a disease. It is a disease that is not a disease. It is a disease that is",
+      "sample_T0.8": ", if no one can use this it at some point (7) to 104 in the first year, it is important to improve the quality of the fruit and vegetables in the field. The most important part of this project is to improve"
+    },
+    {
+      "prompt": "Explain nitrogen deficiency in plants.",
+      "greedy": ".\nThe plants are also used to produce a variety of plants that are used to produce a plant that is used to produce a plant that is used to produce a plant that is used to produce a plant that is used to produce a plant",
+      "sample_T0.8": " plant in the field.\nMacidia is a plant for plant organisms and is the natural species of plants with it.\nThe native plants can be grown in a way of growing seeds. The plant is available to make it useful"
+    },
+    {
+      "prompt": "What causes powdery mildew?",
+      "greedy": ".\nThe first time you have to be in the field is to be a good thing for you to see if you are not going to be a good thing for you to get a good crop for your crop.\nThe first thing is",
+      "sample_T0.8": ". We have a lot of plants and are doing it. It's a good job of using a crop that is a whole part of this state and is a very high and low-yielding crop in the area. There's some of the"
+    },
+    {
+      "prompt": "How can farmers prevent plant diseases?",
+      "greedy": ", but it is not a good thing to do it. It is a good way to make it a good way to make it a good way to make it a good way to make it a good way to make it more profitable. It",
+      "sample_T0.8": ".\nIn 2009, the University of Minnesota’s Agricultural Research Service (FIC) was established at the University of Nebraska-Davis, a group of scientists to meet the benefits of a large scale industry. He is expected to encourage the"
+    },
+    {
+      "prompt": "What is root rot?",
+      "greedy": ", but it is not a good thing to do it. It is a good thing to do it. It is a good thing to do it. It is a good thing to do it. It is a good thing to do it.",
+      "sample_T0.8": ", but I want to grow things in my family and see that if you buy a farm, you can get a little more of the money at a time. I'll put it in a better form of the land and the water you would"
+    },
+    {
+      "prompt": "Why is crop rotation important?",
+      "greedy": ", but it is not a good thing to do it. It is a good thing to do that. It is a good thing to do that. It is a good thing to do that. It is a good thing to do that.",
+      "sample_T0.8": " has been a major priority in the nation's climate change policy process. In this case, the U.S. Department of Agriculture also provides farmers with the most effective and diverse agricultural practices needed for sustainable crops to feed on the world.\n"
+    },
+    {
+      "prompt": "Explain integrated pest management.",
+      "greedy": ".\nThe U.S. Department of Agriculture is a member of the U.S. Department of Agriculture’s Agricultural Research Service. The U.S. Department of Agriculture is a member of the U.S. Department of Agriculture",
+      "sample_T0.8": ". In 2006, the National Research Service was created into the World War I. The program was established in the summer in September and early January. This year, the program has been focused on a new variety of areas with regional and non-"
+    }
+  ],
+  "continuations": [
+    {
+      "prefix": "Mr. Potato Head is a toy produced by Hasbro since 1952. It consists of a plastic model of a potato \"head\" to which a variety of plastic parts can attach; typically ears, eyes, shoes, hat, nose, mustache, pipe (1952–1987), pants, glasses, and mouth. Mr. Potato",
+      "greedy": ". The name of the name is a very good, and it is a very good way to make it a good way to make it a good way to make it a good way to make it a good way to make it a good way",
+      "sample_T0.8": ", and to the last couple of years, as part of the history of the U.S. and Canada, and he has been in the production of the grain, a staple of the U.S. grain-resistant varieties. These"
+    },
+    {
+      "prefix": "Creation In the early 1940s, Brooklyn-born toymaker George Lerner came up with the idea of inserting small, pronged body and face parts into fruits and vegetables to create a \"funny face man\"; however, the exact origin and inspiration for this idea are unknown. One theory",
+      "greedy": " the same thing, and the \"the most important\" of the world's food is the most important part of the world. The most important part of the world is the most important food, and the most important food is the most important food",
+      "sample_T0.8": ", it was possible to make people the most important, and I have to pay the produce back to the day. Once it's to grow, the more they use is going to get with the most nutritious food they eat, and for example"
+    },
+    {
+      "prefix": "In 1951, Lerner completed a prototype for Funny Face Man. Finding a buyer was initially a challenge because companies thought consumers would be hesitant to waste food so soon after the rationing that was widespread during World War II. However, Post Cereals purchased the rights",
+      "greedy": " the first time in the year, the first was the first of the first time in the year. The first was the first of the first time in the year, and the first time was the first time in the year. The first time",
+      "sample_T0.8": " in place, and the process was not seen. However, despite the short term and the amount of the meat and milk sold to the United States was sold to the United States to be the largest meat producer in the world, the top 10"
+    },
+    {
+      "prefix": "In the 1960s, Hasbro also introduced the Tooty Frooty Friends kit, which came with over 60 pieces for building four additional characters: Katie the Carrot, Kooky the Cucumber, Oscar the Orange, and Pete the Pepper. Although the toys were originally produced as separate plastic parts",
+      "greedy": " the first time the first was the first of the first time in the late 1970s. The first was the first of the first time in the late 1970s. The first was the first of the first time in the late 1970s.",
+      "sample_T0.8": ", the Marez, New York City, and the Lackier counties were introduced to the Creschor. The gloves were found in this area that in a single, common and long-term and most expensive,"
+    },
+    {
+      "prefix": "In the 1990s, the League of Women Voters used Mr. and Mrs. Potato Head to promote a \"Get Out the Vote\" campaign. Additionally, Mr. Potato Head received an award from the President's Council on Physical Fitness and Sports, presented by Arnold Schwarzenegger, who was chairman",
+      "greedy": " the United States. He has been a member of the United States Department of Agriculture, and has been a member of the United States Department of Agriculture. He has been a member of the United States Department of Agriculture, and has been a member",
+      "sample_T0.8": ", and \"Montarur.\" Mr. McBamz has developed a new partnership with the American State University Agricultural Research Service and the Department of Agriculture.\" He has been an organization of agricultural scientists for more than five years and has"
+    }
+  ]
+}

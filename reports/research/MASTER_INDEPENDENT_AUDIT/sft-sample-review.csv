@@ -1,0 +1,25 @@
+﻿sample,source,question excerpt,independent assessment
+1,manifesta/verified-agronomy-17k,variable costs are 1090 per hectare and the crop sells for 155 per tonne. what yield do you need just to cover variable costs?,Arithmetic or quantitative template; overall agronomic validity ungraded. Arithmetic independently agrees at shown precision.
+2,talhakk/agriculture-qa,query regarding a calf and a cow,Free response; expert adjudication required.
+3,manifesta/verified-agronomy-17k,"you want 180,000 established winter wheat plants per hectare. thousand-kernel weight is 6.6 g, germination 94% and expected field emergence ",Arithmetic or quantitative template; overall agronomic validity ungraded. Arithmetic independently agrees at shown precision.
+4,talhakk/agriculture-qa,asking that he want to start mix farming.,Free response; expert adjudication required.
+5,KisanVaani/agriculture-qa-english-only,name ways how farmers can manage breeding and reproduction of livestock.,Free response; expert adjudication required.
+6,Cornell University Cooperative Extension,explain it in more detail with source citation.,Context-dependent follow-up; verify the original evidence and antecedent.
+7,manifesta/verified-agronomy-17k,your sprayer runs 2.21 l/min per nozzle at 8 km/h with nozzles 0.5 m apart. the label rate is 3.62 l/ha and the tank holds 800 l. what is th,Arithmetic or quantitative template; overall agronomic validity ungraded.
+8,manifesta/verified-agronomy-17k,"a weigh wagon shows 4,550 lb of corn from one acre at 23.6% moisture. what is the yield in bushels per acre at the 15.5% standard?",Arithmetic or quantitative template; overall agronomic validity ungraded.
+9,talhakk/agriculture-qa,asking about the insects problem in potato,Free response; expert adjudication required. Product-specific advice without sufficient diagnostic evidence in the excerpt.
+10,talhakk/agriculture-qa,asking to control mosaic of ghost chilli,Free response; expert adjudication required. Product-specific advice without sufficient diagnostic evidence in the excerpt.
+11,manifesta/verified-agronomy-17k,"a weigh wagon shows 5,675 lb of corn from one acre at 26.0% moisture. what is the yield in bushels per acre at the 15.5% standard?",Arithmetic or quantitative template; overall agronomic validity ungraded.
+12,manifesta/verified-agronomy-17k,"a weigh wagon shows 5,375 lb of corn from one acre at 21.1% moisture. what is the yield in bushels per acre at the 15.5% standard?",Arithmetic or quantitative template; overall agronomic validity ungraded.
+13,manifesta/verified-agronomy-17k,"your recommendation is 160-95-40 kg/ha of n-p2o5-k2o. using dap (18-46-0), potash (0-0-60) and urea (46-0-0), what rate of each do you apply",Arithmetic or quantitative template; overall agronomic validity ungraded.
+14,Clemson Cooperative Extension HGIC,explain it in more detail with source citation.,Context-dependent follow-up; verify the original evidence and antecedent.
+15,manifesta/verified-agronomy-17k,cotton is at mid-season on 15 ha. reference evapotranspiration is 3.2 mm/day and the fao-56 mid-season crop coefficient is 1.18. if you repl,Arithmetic or quantitative template; overall agronomic validity ungraded.
+16,talhakk/agriculture-qa,asking about the prevention of gout in poultry.,Free response; expert adjudication required.
+17,manifesta/verified-agronomy-17k,"you want 320,000 established barley plants per hectare. thousand-kernel weight is 44.5 g, germination 95% and expected field emergence 90%. ",Arithmetic or quantitative template; overall agronomic validity ungraded.
+18,talhakk/agriculture-qa,asking about control of fruit fall in chillie,Free response; expert adjudication required.
+19,talhakk/agriculture-qa,want to know regarding spacing in pumpkin,Free response; expert adjudication required.
+20,manifesta/verified-agronomy-17k,sugarbeet is at mid-season on 40 ha. reference evapotranspiration is 4.1 mm/day and the fao-56 mid-season crop coefficient is 1.2. if you re,Arithmetic or quantitative template; overall agronomic validity ungraded.
+21,talhakk/agriculture-qa,asking about stocking density of fish in 3 kathas of water area,Free response; expert adjudication required.
+22,manifesta/verified-agronomy-17k,"a soil test for cotton on a 40 ha block calls for 180 kg n/ha. you are using map (11-52-0). how much product do you need per hectare, and ho",Arithmetic or quantitative template; overall agronomic validity ungraded.
+23,talhakk/agriculture-qa,asking for the control measure against fungal wilt in brinjal & tomato crop cultivation.,Free response; expert adjudication required.
+24,manifesta/verified-agronomy-17k,"120 head averaging 450 kg graze the north field of 30 ha carrying 3,000 kg dm/ha. at 2.5% of bodyweight intake and 55% utilisation, how many",Arithmetic or quantitative template; overall agronomic validity ungraded.

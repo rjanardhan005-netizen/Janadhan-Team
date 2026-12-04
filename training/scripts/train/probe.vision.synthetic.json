@@ -1,0 +1,52 @@
+{
+  "stage": "vision",
+  "synthetic_test": true,
+  "snapshot": null,
+  "field": "vision_batch",
+  "candidates": [
+    {
+      "size": 2,
+      "accumulation": 8,
+      "units": 96,
+      "units_per_second": 49.534767910790656,
+      "cuda_peak_reserved_mib": 202.0,
+      "sampled_board_peak_mib": 433,
+      "board_total_mib": 6141,
+      "samples": 33,
+      "headroom_mib": 5708
+    },
+    {
+      "size": 4,
+      "accumulation": 4,
+      "units": 96,
+      "units_per_second": 124.56299150331162,
+      "cuda_peak_reserved_mib": 286.0,
+      "sampled_board_peak_mib": 517,
+      "board_total_mib": 6141,
+      "samples": 11,
+      "headroom_mib": 5624
+    },
+    {
+      "size": 8,
+      "accumulation": 2,
+      "units": 96,
+      "units_per_second": 191.39393197232104,
+      "cuda_peak_reserved_mib": 464.0,
+      "sampled_board_peak_mib": 695,
+      "board_total_mib": 6141,
+      "samples": 7,
+      "headroom_mib": 5446
+    }
+  ],
+  "selected": {
+    "size": 8,
+    "accumulation": 2,
+    "units": 96,
+    "units_per_second": 191.39393197232104,
+    "cuda_peak_reserved_mib": 464.0,
+    "sampled_board_peak_mib": 695,
+    "board_total_mib": 6141,
+    "samples": 7,
+    "headroom_mib": 5446
+  }
+}

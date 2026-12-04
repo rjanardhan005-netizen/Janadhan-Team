@@ -10,14 +10,23 @@ from backend.main import app
 from backend.services import simulate,image_payload,weather
 def test_cpu_dependency_boundary():
     import importlib.util
-    for name in ('torch','tensorflow','ollama'):assert importlib.util.find_spec(name) is None
+    for name in ('tensorflow','ollama'):assert importlib.util.find_spec(name) is None
+    if importlib.util.find_spec('torch') is not None:
+        if os.getenv('PHYTOSIM_REQUIRE_CPU_ONLY')=='1':
+            pytest.fail('torch must not be installed in CPU-only CI mode')
+        pytest.skip('Running in GPU/PyTorch environment (.venv_gpu); CPU-only boundary enforced in .venv')
+    assert importlib.util.find_spec('torch') is None
 def test_adapter_contract_example():
     class FixtureAdapter:
         def infer(self,request):
             return gateway.Result(component=request.component,available=True,status='complete',outputs={'text':'fixture','citations':[]},error_code=None,provenance='Unit test fixture')
     q=gateway.Request(component='AKM',inputs={'messages':[]})
     assert FixtureAdapter().infer(q).outputs['text']=='fixture'
-    assert gateway.registry['AKM'].infer(q).outputs is None
+    from backend.akm_engine import is_llm_enabled
+    if not is_llm_enabled():
+        assert gateway.registry['AKM'].infer(q).outputs is None
+    else:
+        assert isinstance(gateway.registry['AKM'].infer(q).outputs, dict)
 def test_illustrative_math():
     a={'days':4,'intervention_day':1,'reduction_pct':100}
     assert simulate(a)==simulate(a)
@@ -69,7 +78,10 @@ def test_workflows():
                 if r.status_code==200:break
                 await asyncio.sleep(.15)
             assert r.content.startswith(b'%PDF')
-            assert (await post('/api/gateway',json={'component':'CVDDM','inputs':{'image_id':scan}})).json()['status']=='unavailable'
+            gw_cv=(await post('/api/gateway',json={'component':'CVDDM','inputs':{'image_id':scan}})).json()
+            assert gw_cv['status']==('complete' if gateway.TORCH_AVAILABLE else 'unavailable')
+            from backend.akm_engine import is_llm_enabled
+            assert (await post('/api/gateway',json={'component':'AKM','inputs':{'messages':[{'role':'user','content':'hi'}]}})).json()['status']==('complete' if is_llm_enabled() else 'unavailable')
             imported={'experiment':'Held-out fixture','source':'Unit test','dataset':'Fixture','metrics':{'accuracy':0.5},'labels':['a','b'],'confusion':[[1,1],[1,1]]}
             assert (await post('/api/research/import',json=imported)).status_code==200
             assert (await post('/api/research/import',json={**imported,'labels':['a']})).status_code==422

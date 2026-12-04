@@ -1,0 +1,69 @@
+{
+  "stage": "sft",
+  "synthetic_test": false,
+  "snapshot": {
+    "manifest": "b0145083125c79b305ebd1bb71dcfbdc926d4963e8fdf01c02f2446c2e39fcaa",
+    "stage": "sft",
+    "counts": {
+      "train": {
+        "documents": 28466
+      },
+      "val": {
+        "documents": 2710
+      },
+      "test": {
+        "documents": 2711
+      }
+    },
+    "images": null,
+    "prior_manifest": "7378e5e58347f2e43583120a74b38c6f036d69bffa93a09ed99fd8a8863ae9d1",
+    "taxonomy": null
+  },
+  "field": "token_budget",
+  "candidates": [
+    {
+      "size": 512,
+      "accumulation": 8,
+      "units": 14660,
+      "units_per_second": 6835.694842044192,
+      "cuda_peak_reserved_mib": 1138.0,
+      "sampled_board_peak_mib": 1283,
+      "board_total_mib": 6141,
+      "samples": 30,
+      "headroom_mib": 4858
+    },
+    {
+      "size": 1024,
+      "accumulation": 4,
+      "units": 13531,
+      "units_per_second": 11236.56528276127,
+      "cuda_peak_reserved_mib": 1166.0,
+      "sampled_board_peak_mib": 1311,
+      "board_total_mib": 6141,
+      "samples": 16,
+      "headroom_mib": 4830
+    },
+    {
+      "size": 2048,
+      "accumulation": 2,
+      "units": 11000,
+      "units_per_second": 13105.875697452468,
+      "cuda_peak_reserved_mib": 1530.0,
+      "sampled_board_peak_mib": 1675,
+      "board_total_mib": 6141,
+      "samples": 12,
+      "headroom_mib": 4466
+    }
+  ],
+  "selected": {
+    "size": 2048,
+    "accumulation": 2,
+    "units": 11000,
+    "units_per_second": 13105.875697452468,
+    "cuda_peak_reserved_mib": 1530.0,
+    "sampled_board_peak_mib": 1675,
+    "board_total_mib": 6141,
+    "samples": 12,
+    "headroom_mib": 4466
+  }
+}

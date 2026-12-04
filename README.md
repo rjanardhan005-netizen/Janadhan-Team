@@ -1,113 +1,106 @@
-# PhytoSim AI — Agricultural Fieldwork, Research & Model-Ready Platform
+# PhytoSim AI — Plant Disease Intelligence and Prediction Using Multimodal Transformers
 
-[![CI](https://github.com/OWNER/PhytoSim-AI/actions/workflows/ci.yml/badge.svg)](https://github.com/OWNER/PhytoSim-AI/actions/workflows/ci.yml)
-
-**PhytoSim AI** is an offline-first, CPU-runnable web application and research platform for crop health fieldwork, multi-tenant farm/field record management, leaf image intake and quality screening, environmental & soil monitoring, illustrative disease progression simulation, bibliographic agricultural search, and modular AI model integration.
-
-> **Release Scope (Model-Independent Foundation):** This GitHub release includes the complete Next.js + FastAPI + SQLite/PostgreSQL application, security controls, versioned model contracts (`CVDDM`, `MCCE`, `AKM`, `DPSM`), and preserved evaluation benchmarks—**without** requiring PyTorch, TensorFlow, CUDA, GPU hardware, Ollama, LM Studio, or trained model weights. All four AI inference adapters ship safely **disabled by default** (`available: false`, `status: "unavailable"`) until weights are attached in a subsequent model release.
+PhytoSim AI is an end-to-end, offline-capable agricultural intelligence platform combining multimodal computer vision (`PaperCVDDM`), Bayesian probable cause attribution (`BayesianMCCE`), disease progression simulation (`ContextMarkovDPSM` + persistence baseline), deterministic treatment retrieval, and a hybrid SQLite Agricultural Knowledge Graph (`ag_kg.sqlite`) paired with a local quantized small language model (`Qwen2.5-1.5B-Instruct` Q4_K_M).
 
 ---
 
-## Research Objectives
+## Architecture
 
-1. **CVDDM (Vision):** Dual-track leaf disease classification (108 fine-grained crop-disease classes & 39 Track-1 classes) with 5-stage ordinal severity estimation.
-2. **MCCE (Multimodal Cause Analysis):** Environmental and soil feature fusion (`temperature_c`, `humidity_pct`, `rainfall_mm_24h`, `soil_moisture_vwc_pct`, `pH`, `N/P/K`) with explicit missing-modality masking.
-3. **AKM (Agricultural Knowledge Model):** Grounded agricultural Q&A and citation-backed retrieval across 13 crops.
-4. **DPSM (Disease Progression Simulation):** Context-dependent disease trajectory modeling benchmarked transparently against persistence baselines.
-
----
-
-## System Architecture
-
-```mermaid
-flowchart LR
-    UI["Next.js 16 Static Frontend (33+ Routes)"] --> API["FastAPI Backend + Security Middleware"]
-    API --> DB["SQLite (Default) / PostgreSQL + Alembic"]
-    API --> FTS["SQLite FTS5 Knowledge Index (646 Citations)"]
-    API --> IMG["Pillow Image Intake (EXIF Strip + JPEG Re-encode)"]
-    API --> WX["Open-Meteo Weather + Local Cache Fallback"]
-    API --> GW["Versioned Model Gateway (Disabled by Default)"]
-    GW -.-> CVDDM["CVDDM Adapter Contract v1.0"]
-    GW -.-> MCCE["MCCE Adapter Contract v1.0"]
-    GW -.-> AKM["AKM Adapter Contract v1.0"]
-    GW -.-> DPSM["DPSM Adapter Contract v1.0"]
+```text
+Plant Leaf Image + Environmental/Soil Inputs
+   │
+   ├──► PaperCVDDM (EfficientNet-B3 + 6-Layer Transformer, 108 classes / 13 crops)
+   │       ├──► Disease Classification + Top-3 + Confidence / Abstention
+   │       └──► 5-Stage CORAL Severity (0–4) + Reliability Flag
+   │
+   ├──► ValidatedEnvVector (Physical Bounds, Zero Fabrication on Missing Fields)
+   │
+   ├──► BayesianMCCE (7 Probable Contributing Hypotheses, observed_mask)
+   │
+   ├──► Deterministic Treatment & Prevention Engine (646 Refs / 114 Catalog Pairs)
+   │
+   ├──► ContextMarkovDPSM + Persistence Fallback (14–365 Day Scenarios + 95% CI)
+   │
+   └──► Hybrid Agricultural Intelligence (ag_kg.sqlite + Qwen2.5-1.5B-Instruct Q4_K_M)
+           └──► Next.js 35-Page UI + FastAPI + SQLite History + CSV/JSON/PDF Exports
 ```
+
+---
+
+## Key Modules
+- **Vision & Severity (`src/phytosim_v4/cvddm_infer.py`, `src/phytosim_v2/cvddm.py`):** 108-class disease classifier across 13 crops (`94.5209%` archived test accuracy, `94.4977%` reproduced, `85.8031%` macro-F1 on `12,940` held-out images) with 5-stage CORAL severity and explicit `severity_reliable` flagging.
+- **Probable Cause Attribution (`src/phytosim_v2/mcce.py`):** Computes 7 normalized probable causal posteriors conditioned on visual priors and `observed_mask`-gated environmental measurements.
+- **Disease Progression (`src/phytosim_v2/dpsm.py`):** 5-state tridiagonal Markov projection across 5 intervention scenarios with 95% uncertainty bands and automatic `persistence_fallback` disclosure.
+- **Environmental & Treatment Engines (`backend/services.py`, `backend/treatment.py`):** Enforces physical bounds (`HTTP 422` on invalid/NaN/bool inputs) and retrieves verified management guidance without fabricating pesticide dosages or efficacy percentages.
+- **Hybrid Agricultural Knowledge Engine (`backend/ag_kg.py`, `backend/akm_engine.py`):** Disk-backed SQLite Knowledge Graph (`ag_kg.sqlite`: `6,425` docs, `853` entities, `2,170` relations) + FTS5 BM25 + Evidence Packet builder + adaptive low-memory profiles (`4gb`, `6gb`, `8_12gb`, `16gb_plus`) with automatic non-LLM fallback (`PHYTOSIM_DISABLE_LLM=1`).
+
+---
+
+## Supported Crops & Diseases (13 Crops / 108 Trained Vision Classes)
+- **Crops:** Apple, Chilli, Corn, Cotton, Grape, Groundnut, Orange, Peach, Potato, Rice, Soybean, Strawberry, Tomato.
+- **Coverage Note:** `108` (crop, disease) pairs are trained in `PaperCVDDM`; `6` additional catalog pairs (`114` total) are supported via deterministic knowledge and treatment retrieval (`/api/catalog`).
 
 ---
 
 ## Application Screenshots
 
-| Desktop Authenticated Dashboard | Mobile Navigation (`390 × 844` Emulation) |
-|---|---|
-| ![PhytoSim Desktop Dashboard](validation/dashboard.png) | ![PhytoSim Mobile View](validation/mobile.png) |
-
----
-
-## Implemented Non-Model Functionality
-
-- **Authentication & Security:** Registration (non-enumerating), login (constant-time `scrypt` + per-IP & per-account throttling), single-use recovery key rotation, server-side `HttpOnly` / `SameSite=Strict` sessions, CSRF origin+scheme validation, CSP & `X-Frame-Options: DENY`.
-- **Farm & Field Management:** Multi-tenant farm/field/crop/planting records, interactive offline SVG polygon field boundary drawing (`map`), irrigation & fertilizer logs.
-- **Image Scanner & Intake:** Multi-image upload/camera intake, resize, crop, EXIF stripping, brightness & edge-variation quality metrics, SHA-256 deduplication, scan history.
-- **Soil & Environment:** Unit/range-validated manual soil & weather entry, atomic CSV import with rollback, Open-Meteo 72-hour forecast & historical archive with local cache/offline fallback.
-- **Planning & Illustrative Simulator:** Manual risk assessments, treatment & prevention plans, deterministic illustrative progression simulator (clearly labeled non-predictive).
-- **Knowledge Library & Research:** 646 indexed bibliographic references across 13 crops and 114 crop–catalog-label pairs, private reference imports, experiment/metric/confusion-matrix registers, archived DINO CVDDM & DPSM results.
-- **Reporting, Backup & Admin:** Synchronous & queued PDF/CSV/JSON exports, SHA-256-verified ZIP backup & restore, role-restricted admin & audit logs.
-
-### Supported Crops (13)
-
-`apple` · `chilli` · `corn` · `cotton` · `grape` · `groundnut` · `orange` · `peach` · `potato` · `rice` · `soybean` · `strawberry` · `tomato`
-
----
-
-## Installation & Startup (CPU-Only, No AI Weights Required)
-
-### Windows Quick Start
-
-```bat
-SETUP_PHYTOSIM.bat
-START_PHYTOSIM.bat
-```
-
-### Manual Setup (Windows / Linux / macOS)
-
-```bash
-python -m venv .venv
-# Windows: .venv\Scripts\activate  |  Linux/macOS: source .venv/bin/activate
-pip install -r requirements.txt
-npm ci
-npm run build
-alembic upgrade head
-uvicorn backend.main:app --host 127.0.0.1 --port 8974
-```
-
-Open `http://127.0.0.1:8974/dashboard/` in your browser. See [DEPLOYMENT.md](DEPLOYMENT.md) and [USER_MANUAL.md](USER_MANUAL.md) for backup, restore, and `.env.example` options.
-
----
-
-## Verification Results
-
-| Check | Result | Notes |
+| Dashboard | Diagnosis Pipeline | Model Health Registry |
 |---|---|---|
-| Backend & Operations `pytest` | **11 / 11 passed** | Contracts, multi-tenant API, Windows launcher, backup/restore |
-| Security Audit (`scripts/security_audit.py`) | **21 groups, 66 / 66 passed** | Auth timing, enumeration, CSRF, CSP/XFO, upload safety, throttling |
-| Browser E2E (`npx playwright test`) | **3 / 3 passed** | Microsoft Edge desktop + mobile emulation + axe WCAG checks |
-| TypeScript (`npx tsc --noEmit`) | **0 errors** | Clean strict type check |
-| Clean-Directory Installation | **Verified** | Fresh install, DB init, `/api/health`, auth, backup/restore |
+| ![Dashboard](review_readiness/screenshots/dashboard.png) | ![Diagnosis Pipeline](review_readiness/screenshots/diagnosis_pipeline.png) | ![Model Health](review_readiness/screenshots/models_health.png) |
 
 ---
 
-## Scientific Limitations & Future Model Integration
+## Installation & Quick Start
 
-- **No Live Inference in This Release:** `CVDDM`, `MCCE`, `AKM`, and `DPSM` return `available: false` (`ADAPTER_NOT_INSTALLED`). Disease/severity predictions are never fabricated.
-- **Illustrative Simulator:** The built-in simulator solves a deterministic recurrence with user-supplied parameters and is not a calibrated field forecast.
-- **Archived Benchmarks (`research/`):** Preserved DINO CVDDM (`94.5209%` 108-class accuracy) and DPSM held-site-season metrics (noting persistence outperforms fitted Markov on short-interval next-visit RMSE).
-- **Future Model Integration:** See [`models/README.md`](models/README.md), [`MODEL_INTEGRATION_GUIDE.md`](MODEL_INTEGRATION_GUIDE.md), and [`MODEL_INTEGRATION_ROADMAP.md`](MODEL_INTEGRATION_ROADMAP.md).
+### Prerequisites
+- Python `3.11+`, Node.js `20+`
+- Optional: NVIDIA GPU with CUDA 12.1 (verified on RTX 4050 6 GB VRAM)
+
+### One-Click Windows Setup & Launch
+1. Run **`SETUP.bat`** (auto-detects NVIDIA GPU or CPU fallback, creates `.venv_gpu` or `.venv`, installs dependencies, builds Next.js `out/`, builds `knowledge/ag_kg.sqlite`, and downloads verified models).
+2. Run **`DOWNLOAD_MODELS.bat`** anytime to fetch or verify models:
+   - Vision weights (`best.pt`, `severity_experimental.pt`) from [GitHub Release v1.0.0](https://github.com/rjanardhan005-netizen/Janadhan-Team/releases/tag/v1.0.0)
+   - External SLM (`qwen2.5-1.5b-instruct-q4_k_m.gguf`) from [Hugging Face](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/resolve/main/qwen2.5-1.5b-instruct-q4_k_m.gguf)
+3. Run **`START_PHYTOSIM.bat`** to launch the backend and UI, or **`RUN_TESTS.bat`** to run automated tests.
 
 ---
 
-## Citation & Licensing
+## Hardware & Low-Memory Profiles (`PHYTOSIM_MEMORY_PROFILE`)
+| Profile | Target RAM | Context / Offload | Notes |
+|---|---|---|---|
+| `4gb` | 4 GB | `n_ctx=1024`, CPU, sequential unload | Falls back to Deterministic KG if RAM is tight |
+| `6gb` | 6 GB | `n_ctx=1536`, partial GPU (`12` layers) | Compact quantized inference |
+| `8_12gb` | 8–12 GB | `n_ctx=2048`, `20` GPU layers | Standard hybrid retrieval |
+| `16gb_plus` | 16+ GB | `n_ctx=4096`, full GPU (`-1` layers) | Verified at `100.0 tok/s` on RTX 4050 |
 
-See [`CITATION.cff`](CITATION.cff) for citation metadata.
+---
 
-- **Application Software License:** Dual-licensed under your choice of **MIT** ([`LICENSE-MIT`](LICENSE-MIT)) or **Apache-2.0** ([`LICENSE-APACHE`](LICENSE-APACHE)) — see [`LICENSE`](LICENSE) (`SPDX-License-Identifier: MIT OR Apache-2.0`).
-- **Third-Party Metadata & Future Models:** Bibliographic metadata in `resources/references.json` and archived summaries in `research/` retain their respective source attributions; future trained AI model weights and datasets distributed separately remain subject to their respective upstream model and dataset licenses.
+## Datasets, Training & Baselines
+- **Processed Records:** `94,072` image records; `12,940` held-out test images (`datasets/manifests/`).
+- **Training Code:** Complete training and preprocessing scripts in `training/scripts/` (`312` files) and `training/configs/`.
+- **8 Vision Baselines (`baselines/`):** AlexNet, DenseNet-121, EfficientNet-B3, MobileNetV3, ResNet-50, Swin-Tiny, VGG16, ViT-B/16 (`baselines/baseline_comparison.json`).
+- **Model Attribution:** `Qwen2.5-1.5B-Instruct` (Apache 2.0) is an external pretrained model by Qwen/Alibaba Cloud used solely as a grounded natural-language layer over verified knowledge. Our prior custom ~50M AKM and fine-tuned `Qwen3-0.6B` experiments are archived separately in `archives/akm/`.
+
+---
+
+## API Overview
+- `GET /api/health` — Live per-engine availability (`cvddm`, `mcce`, `dpsm`, `treatment`, `env`, `akm`).
+- `POST /api/pipeline/diagnose` — Unified non-LLM Image + Env -> CVDDM -> MCCE -> Treatment -> DPSM pipeline.
+- `POST /api/gateway` — Component inference gateway (`CVDDM`, `MCCE`, `DPSM`, `AKM`).
+- `POST /api/chat/{id}` & `POST /api/chat/{id}/stream` — Hybrid KG + `Qwen2.5-1.5B-Instruct` streaming assistant with citations and non-LLM fallback.
+- `GET /api/history`, `GET /api/export/{collection}/{json|csv|pdf}` — Diagnosis persistence and exports.
+
+---
+
+## Known Scientific Limitations
+1. **Severity Estimation:** Experimental severity tuning moved diseased-only accuracy from `68.27%` to `70.28%`, which was statistically inconclusive and does **not** establish generalization across all 13 crops. Stage-0 predictions on diseased leaves are explicitly flagged `severity_reliable=false`.
+2. **MCCE:** Outputs represent probable contributing hypotheses, not confirmed laboratory causation.
+3. **DPSM:** Fitted `ContextMarkovDPSM` (`RMSE 0.0623 / 0.0535`) underperformed the naive persistence baseline (`RMSE 0.0459 / 0.0200`) on Corteva potato late blight; `persistence_fallback` is surfaced as `recommended_mode`.
+4. **Knowledge Coverage:** Expanding textual agricultural knowledge does not expand vision classification beyond the 108 trained classes.
+
+---
+
+## Licensing & Credits
+- **Application Code:** Dual-licensed under MIT and Apache 2.0 (`LICENSE-MIT`, `LICENSE-APACHE`).
+- **External Models & Sources:** `Qwen2.5-1.5B-Instruct` (Apache 2.0); agricultural sources attributed in `knowledge/rag/source_registry.json` (UC IPM, Europe PMC, Clemson HGIC, Cornell, CGIAR IRRI, FAO, Zenodo).
+- **Team:** Janardhan Team — PhytoSim AI Research & Engineering.

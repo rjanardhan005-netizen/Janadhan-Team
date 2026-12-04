@@ -26,7 +26,8 @@ def search(db,who,q='',crop='',limit=60):
     words=re.findall(r'\w+',q)[:12]
     if words:
         if engine.dialect.name=='sqlite':
-            stmt=stmt.where(docs.c.id.in_(text('SELECT id FROM knowledge_fts WHERE knowledge_fts MATCH :terms'))).params(terms=' OR '.join('"'+w+'"' for w in words)).order_by(text('(SELECT rank FROM knowledge_fts WHERE knowledge_fts MATCH :terms AND id=knowledge_documents.id LIMIT 1)'))
+            terms_val=' OR '.join('"'+w+'"' for w in words)
+            stmt=stmt.where(docs.c.id.in_(text('SELECT id FROM knowledge_fts WHERE knowledge_fts MATCH :terms').bindparams(terms=terms_val))).order_by(text('(SELECT rank FROM knowledge_fts WHERE knowledge_fts MATCH :terms AND id=knowledge_documents.id LIMIT 1)').bindparams(terms=terms_val))
         else:stmt=stmt.where(text("to_tsvector('english',title || ' ' || body) @@ plainto_tsquery('english',:q)")).params(q=q)
     return list(db.execute(stmt.order_by(docs.c.title).limit(limit)).mappings())
 
@@ -52,6 +53,104 @@ def validate(kind,p):
     if kind in ('environment','soil'):p['origin']='Manual entry'
     if kind=='scenarios' and any(k in p and not p[k].is_integer() for k in ('days','intervention_day')):raise HTTPException(422,'Day counts must be integers')
     return p
+
+ENV_FIELD_SPECS=(
+    ('temperature_c',('temperature_C',),-100.0,80.0,'C'),
+    ('humidity_pct',(),0.0,100.0,'%'),
+    ('rainfall_mm_24h',('rain_mm',),0.0,5000.0,'mm'),
+    ('soil_moisture_vwc_pct',('moisture_pct',),0.0,100.0,'%'),
+    ('ph',('pH',),0.0,14.0,'pH'),
+    ('n_mg_kg',('N_mg_kg',),0.0,1e9,'mg/kg'),
+    ('p_mg_kg',('P_mg_kg',),0.0,1e9,'mg/kg'),
+    ('k_mg_kg',('K_mg_kg',),0.0,1e9,'mg/kg'),
+)
+
+def _coerce_env_number(key,val,lo,hi):
+    if isinstance(val,bool):raise HTTPException(422,f'{key} must be numeric')
+    try:
+        v=float(val)
+        if not math.isfinite(v) or not lo<=v<=hi:raise ValueError()
+    except (ValueError,TypeError):raise HTTPException(422,f'{key} must be between {lo} and {hi}')
+    return v
+
+def build_env_vector(env_dict=None,*,fetch_weather=False,historical_weather=False):
+    """Validate environmental & soil observations without fabricating missing values."""
+    if env_dict is None:raw={}
+    elif isinstance(env_dict,dict):raw=env_dict
+    else:raise HTTPException(422,'Environment payload must be a mapping')
+    values={}
+    observed_mask={}
+    units={}
+    field_sources={}
+    for canonical,aliases,lo,hi,unit in ENV_FIELD_SPECS:
+        units[canonical]=unit
+        candidates=[]
+        for key in (canonical,*aliases):
+            if key in raw and raw[key] is not None:
+                candidates.append((key,_coerce_env_number(key,raw[key],lo,hi)))
+        if len({round(v,12) for _,v in candidates})>1:
+            raise HTTPException(422,f'Conflicting values supplied for {canonical}')
+        if candidates:
+            values[canonical]=candidates[0][1]
+            observed_mask[canonical]=True
+            field_sources[canonical]='manual'
+        else:
+            values[canonical]=None
+            observed_mask[canonical]=False
+            field_sources[canonical]='missing'
+    weather_status='not_requested'
+    weather_message=None
+    weather_payload=raw.get('weather') if isinstance(raw.get('weather'),dict) else None
+    if fetch_weather and weather_payload is None:
+        if 'latitude' not in raw or 'longitude' not in raw or raw['latitude'] is None or raw['longitude'] is None:
+            raise HTTPException(422,'latitude and longitude are required when fetch_weather is enabled')
+        lat=_coerce_env_number('latitude',raw['latitude'],-90.0,90.0)
+        lon=_coerce_env_number('longitude',raw['longitude'],-180.0,180.0)
+        try:weather_payload=weather(lat,lon,historical=historical_weather)
+        except Exception:weather_payload=dict(origin='Unavailable',delivery='offline',message='Enter field observations manually.')
+    if weather_payload is not None:
+        hourly=weather_payload.get('hourly') if isinstance(weather_payload.get('hourly'),dict) else None
+        if weather_payload.get('origin')=='Unavailable' or weather_payload.get('delivery')=='offline' or not hourly:
+            weather_status='unavailable'
+            weather_message=weather_payload.get('message','Enter field observations manually.')
+        else:
+            weather_status=str(weather_payload.get('delivery','live'))
+            weather_extract={}
+            temps=[x for x in hourly.get('temperature_2m',[]) if x is not None and not isinstance(x,bool)]
+            hums=[x for x in hourly.get('relative_humidity_2m',[]) if x is not None and not isinstance(x,bool)]
+            rains=[x for x in hourly.get('precipitation',[])[:24] if x is not None and not isinstance(x,bool)]
+            if temps:weather_extract['temperature_c']=temps[0]
+            if hums:weather_extract['humidity_pct']=hums[0]
+            if rains:weather_extract['rainfall_mm_24h']=sum(float(x) for x in rains)
+            for canonical,_,lo,hi,_ in ENV_FIELD_SPECS:
+                if not observed_mask[canonical] and canonical in weather_extract:
+                    values[canonical]=_coerce_env_number(canonical,weather_extract[canonical],lo,hi)
+                    observed_mask[canonical]=True
+                    field_sources[canonical]='weather_api'
+    missing_fields=[k for k,obs in observed_mask.items() if not obs]
+    sources_used={v for v in field_sources.values() if v!='missing'}
+    if sources_used=={'manual'}:origin='Manual entry'
+    elif sources_used=={'weather_api'}:origin='Weather service'
+    elif sources_used=={'manual','weather_api'}:origin='Mixed'
+    elif weather_status=='unavailable':origin='Unavailable'
+    else:origin='None provided'
+    region=str(raw['region']).strip() if isinstance(raw.get('region'),str) and raw['region'].strip() else 'unknown'
+    season=str(raw['season']).strip() if isinstance(raw.get('season'),str) and raw['season'].strip() else 'unknown'
+    return {
+        'values':values,
+        'observed_mask':observed_mask,
+        'missing_fields':missing_fields,
+        'units':units,
+        'provenance':{
+            'origin':origin,
+            'field_sources':field_sources,
+            'weather_status':weather_status,
+            'weather_message':weather_message,
+            'fabricated':False,
+        },
+        'region':region,
+        'season':season,
+    }
 def simulate(p):
     validate('scenarios',p)
     base=treated=float(p.get('initial_pct',5))/100

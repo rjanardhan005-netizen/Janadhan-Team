@@ -1,105 +1,34 @@
 {
-  "verified_utc": "2026-12-03T02:07:48.635072+00:00",
-  "deployment": "Windows loopback / SQLite / served Next.js static export",
-  "health": {
-    "service": "phytosim-fieldwork",
-    "database": "sqlite",
-    "status": "ready",
-    "inference": "disabled",
-    "time": "2026-12-03T02:07:48+00:00"
-  },
-  "backend_tests": {
-    "name": "pytest",
-    "errors": "0",
-    "failures": "0",
-    "skipped": "0",
-    "tests": "11",
-    "time": "9.124",
-    "timestamp": "2026-12-03T07:35:10.840374+05:30",
-    "hostname": "JANARDHAN\u21aaPredator"
-  },
-  "browser_tests": {
-    "startTime": "2026-12-03T02:06:28.445Z",
-    "duration": 9472.328,
-    "expected": 3,
-    "skipped": 0,
-    "unexpected": 0,
-    "flaky": 0
-  },
-  "browser_evidence": [
-    "validation/browser.json",
-    "validation/dashboard.png",
-    "validation/mobile.png"
-  ],
-  "browser": "Microsoft Edge desktop and 390 x 844 mobile emulation",
-  "accessibility": "Authenticated dark dashboard with axe WCAG 2 A, AA and 2.1 AA rules",
-  "routes": [
-    "admin",
-    "assistant",
-    "crops",
-    "dashboard",
-    "diagnosis",
-    "diagnostics",
-    "diseases",
-    "environment",
-    "farms",
-    "fields",
-    "help",
-    "history",
-    "home",
-    "knowledge",
-    "lab",
-    "login",
-    "map",
-    "models",
-    "notifications",
-    "prevention",
-    "recover",
-    "register",
-    "reports",
-    "results",
-    "risk",
-    "scanner",
-    "scans",
-    "settings",
-    "severity",
-    "simulator",
-    "soil",
-    "treatment",
-    "/"
-  ],
-  "dependencies_found": {
-    "torch": false,
-    "tensorflow": false,
-    "ollama": false
-  },
-  "contracts": [
-    "CVDDM",
-    "MCCE",
-    "AKM",
-    "DPSM"
-  ],
-  "knowledge": {
-    "references": 646,
+  "project": "PhytoSim AI",
+  "version": "2.0",
+  "self_contained_root": "PhytoSim-AI",
+  "vision_model": {
+    "name": "PaperCVDDM",
+    "classes": 108,
     "crops": 13,
-    "crop_disease_index_pairs": 114
+    "archived_accuracy": 0.945209,
+    "reproduced_accuracy": 0.944977,
+    "archived_macro_f1": 0.858031,
+    "local_26_sample_accuracy": 1.0
   },
-  "archived_sources_sha256": {
-    "runs/received/DINO/PhytoSim-PaperCVDDM-01/vision-run/eval-test.json": "0315954faec6801db43bb34ec4d1e09473294420984165a522a1245169430cae",
-    "runs/study-evaluation/dpsm_v2_held_site_season.json": "a1cbc36e0b1e3b3ae193e86c61596208f11a18bebdb4c976d8d04a279ba82b88"
+  "severity_model": {
+    "stages": 5,
+    "experimental_diseased_only_before": 0.6827,
+    "experimental_diseased_only_after": 0.7028,
+    "statistically_inconclusive": true,
+    "unreliable_stage0_flagged": true
   },
-  "weather_checks": [
-    {
-      "source": "Open-Meteo",
-      "origin": "Forecast",
-      "retrieved": "2026-12-03T01:59:02+00:00",
-      "hourly_samples": 72
-    }
-  ],
-  "unverified": [
-    "PostgreSQL live deployment",
-    "Docker runtime deployment",
-    "physical mobile camera",
-    "authenticated external inference"
-  ]
+  "knowledge_graph": {
+    "db_path": "knowledge/ag_kg.sqlite",
+    "docs": 6425,
+    "entities": 853,
+    "relations": 2170
+  },
+  "slm_assistant": {
+    "selected_model": "Qwen/Qwen3.5-2B",
+    "quantization": "Q4_K_M",
+    "license": "Apache-2.0",
+    "adaptive_profiles": ["4gb", "6gb", "8_12gb", "16gb_plus"],
+    "non_llm_fallback_supported": true
+  }
 }

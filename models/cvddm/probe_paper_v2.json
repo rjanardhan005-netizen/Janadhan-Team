@@ -1,0 +1,66 @@
+{
+  "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+  "effective_batch": 32,
+  "candidates": [
+    {
+      "vision_batch": 4,
+      "accumulation": 8,
+      "effective_batch": 32,
+      "images": 64,
+      "images_per_sec": 63.82,
+      "cuda_peak_allocated_mib": 939.9,
+      "cuda_peak_reserved_mib": 958.0,
+      "sampled_board_peak_mib": 1497,
+      "board_total_mib": 6144,
+      "headroom_mib": 4647
+    },
+    {
+      "vision_batch": 8,
+      "accumulation": 4,
+      "effective_batch": 32,
+      "images": 64,
+      "images_per_sec": 94.86,
+      "cuda_peak_allocated_mib": 1308.5,
+      "cuda_peak_reserved_mib": 1324.0,
+      "sampled_board_peak_mib": 1863,
+      "board_total_mib": 6144,
+      "headroom_mib": 4281
+    },
+    {
+      "vision_batch": 16,
+      "accumulation": 2,
+      "effective_batch": 32,
+      "images": 64,
+      "images_per_sec": 111.22,
+      "cuda_peak_allocated_mib": 2035.4,
+      "cuda_peak_reserved_mib": 2064.0,
+      "sampled_board_peak_mib": 2603,
+      "board_total_mib": 6144,
+      "headroom_mib": 3541
+    },
+    {
+      "vision_batch": 32,
+      "accumulation": 1,
+      "effective_batch": 32,
+      "images": 64,
+      "images_per_sec": 122.59,
+      "cuda_peak_allocated_mib": 3347.9,
+      "cuda_peak_reserved_mib": 3556.0,
+      "sampled_board_peak_mib": 4097,
+      "board_total_mib": 6144,
+      "headroom_mib": 2047
+    }
+  ],
+  "selected": {
+    "vision_batch": 32,
+    "accumulation": 1,
+    "effective_batch": 32,
+    "images": 64,
+    "images_per_sec": 122.59,
+    "cuda_peak_allocated_mib": 3347.9,
+    "cuda_peak_reserved_mib": 3556.0,
+    "sampled_board_peak_mib": 4097,
+    "board_total_mib": 6144,
+    "headroom_mib": 2047
+  }
+}

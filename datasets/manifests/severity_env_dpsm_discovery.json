@@ -1,0 +1,1510 @@
+{
+  "zenodo": {
+    "leaf disease severity dataset": [
+      {
+        "id": 5557313,
+        "doi": "10.5281/zenodo.5557313",
+        "title": "DiaMOS Plant Dataset: A Dataset for Diagnosis and Monitoring Plant Disease",
+        "access": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 13124.7,
+        "files": [
+          "Pear.zip",
+          "Description_DIaMOS_Plant_dataset.pdf"
+        ],
+        "desc_snippet": "<p>DiaMOS Plant, is a dataset for&nbsp;diagnosis and monitoring plant disease, collected in the field, consisting of 3505 images, depicting 4 leaf diseases with 4 level of severity and 4 fruit stages.</p>\n\n<p>&nbsp;</p>\n\n<p>Cite as:</p>\n\n<p>Fenu, G.; Malloci, F.M. DiaMOS Plant: A Dataset for Diagnosis and Monitoring Plant Disease. Agronomy 2021, 11"
+      },
+      {
+        "id": 15081264,
+        "doi": "10.5281/zenodo.15081264",
+        "title": "Raw Data for the Integrative Morphophysiological Assessment of Soybean Lines in Evaluating Leaf Rust Resistance",
+        "access": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 0.06,
+        "files": [
+          "Raw Data.xlsx"
+        ],
+        "desc_snippet": "<p>This dataset contains raw data from an experiment evaluating <strong>soybean genotypes for leaf rust resistance</strong> (<em>Phakopsora pachyrhizi</em>) through an integrative morphophysiological approach. The study assessed <strong>36 soybean genotypes</strong> (30 hybrid lines, 6 parental lines) under field conditions using a <strong>Randomiz"
+      },
+      {
+        "id": 14260277,
+        "doi": "10.5281/zenodo.14260277",
+        "title": "Data from Yellow Sigatoka monitoring methods in the subtropical climate of southern Brazil",
+        "access": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 0.05,
+        "files": [
+          "figura 1 data variables sigatoka 2012-2014.xls",
+          "figura 3 data yls comercial areas 2016-2018.xlsx",
+          "figura 2 data gross sum comercial areas 2016-2018.xlsx"
+        ],
+        "desc_snippet": "<h2>Description of the data and file structure</h2>\n<p>In this study four methods of disease monitoring were tested under field conditions: Biological Pre Warning (BPW); Stage of Evolution (SE); youngest Leaf Spotted (YLS); Infection Index (II). The BPW system evaluates the youngest leaves (2, 3, and 4), assigning a value for each type of lesion pr"
+      },
+      {
+        "id": 4987839,
+        "doi": "10.5061/dryad.9p8cz8wbs",
+        "title": "Phylogenetic relatedness among Cladosporium leaf endophytes predicts their ability to reduce the severity of a poplar leaf rust disease",
+        "access": "open",
+        "license": "cc-zero",
+        "total_mb": 0.46,
+        "files": [
+          "Experiment2_data_for_analyses.txt",
+          "README",
+          "Multigene_tree.tre",
+          "Multigene_alignment.fasta",
+          "Gene_partitions",
+          "Experiment1_negative_control_data.txt",
+          "Experiment1_data_for_analyses.txt"
+        ],
+        "desc_snippet": "<p>More closely related organisms are expected to function more similarly than distantly related organisms due to shared ancestry and functional trait heritability. However, there have been few tests of this hypothesis for fungal leaf endophytes, which can modify host plant disease severity by a variety of mechanisms. We tested whether phylogenetic"
+      },
+      {
+        "id": 17307846,
+        "doi": "10.5281/zenodo.17307846",
+        "title": "FieldVitis",
+        "access": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 201.8,
+        "files": [
+          "fieldvitis.zip"
+        ],
+        "desc_snippet": "<p>This dataset is designed for <strong>deep learning applications in grape leaf disease identification</strong>. It consists of real-world images of grape leaves captured <em>in loco</em>, representing natural lighting conditions, variable backgrounds, and diverse leaf orientations. The images encompass both healthy specimens and leaves affected b"
+      },
+      {
+        "id": 24481484,
+        "doi": "10.5281/zenodo.24481484",
+        "title": "BLD Leaf Physiology",
+        "access": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 122.22,
+        "files": [
+          "Tree_3_L1-6.jpg",
+          "Tree_3_L7-12.jpg",
+          "Tree_2_L7-12.jpg",
+          "Tree_2_L1-6.jpg",
+          "Tree_4_5_6_7.jpg",
+          "Tree_1_L1-12.jpg",
+          "Tree_8_9_10.jpg",
+          "Tree_11_12.jpg"
+        ],
+        "desc_snippet": "<p>Data sets associated with the publication: Physiological impacts of beech leaf disease across a gradient of symptom severity among understory American beech.</p>"
+      },
+      {
+        "id": 13272039,
+        "doi": "10.5281/zenodo.13272039",
+        "title": "Cercospora Leaf Spot in Chili Pepper Leaves Image Dataset",
+        "access": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 281.6,
+        "files": [
+          "FINAL DATASET.zip"
+        ],
+        "desc_snippet": "<p>A&nbsp; custom dataset consisting of 1,738 preprocessed images of chili pepper leaves affected by Cercospora leaf spot for research purposes related to lesion detection using artificial intelligence algorithms.</p>"
+      },
+      {
+        "id": 18659728,
+        "doi": "10.5281/zenodo.18659728",
+        "title": "PlantVillage Apple Synthetic Segmentation Dataset",
+        "access": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 299.62,
+        "files": [
+          "Synthetic_Dataset.zip",
+          "Restricted_Plant_Village_Dataset.zip"
+        ],
+        "desc_snippet": "<p># Restricted PlantVillage Subset with Segmentation Masks</p>\n<p>This dataset is a **manually restricted subset of the [PlantVillage dataset](https://data.mendeley.com/datasets/tywbtsjrjv/1)** (Hughes &amp; Salath&eacute;, 2015).</p>\n<p>A balanced subset of apple leaf images was selected across three disease classes: Apple Scab, Apple Black Rot, "
+      }
+    ],
+    "plant disease severity level": [
+      {
+        "id": 5557313,
+        "doi": "10.5281/zenodo.5557313",
+        "title": "DiaMOS Plant Dataset: A Dataset for Diagnosis and Monitoring Plant Disease",
+        "access": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 13124.7,
+        "files": [
+          "Pear.zip",
+          "Description_DIaMOS_Plant_dataset.pdf"
+        ],
+        "desc_snippet": "<p>DiaMOS Plant, is a dataset for&nbsp;diagnosis and monitoring plant disease, collected in the field, consisting of 3505 images, depicting 4 leaf diseases with 4 level of severity and 4 fruit stages.</p>\n\n<p>&nbsp;</p>\n\n<p>Cite as:</p>\n\n<p>Fenu, G.; Malloci, F.M. DiaMOS Plant: A Dataset for Diagnosis and Monitoring Plant Disease. Agronomy 2021, 11"
+      },
+      {
+        "id": 23016480,
+        "doi": "10.5281/zenodo.23016480",
+        "title": "G'O'ZA KASALLIKLARI RIVOJLANISH DARAJASINI PIKSEL DARAJASIDA BAHOLASH: SEGMENTATSIYAGA ASOSLANGAN USULLAR TAHLILI",
+        "access": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 0.35,
+        "files": [
+          "1112-1114.pdf"
+        ],
+        "desc_snippet": "<p class=\"MsoNormal\">Ishda o&lsquo;simlik kasalliklari og&lsquo;irlik darajasini semantik segmentatsiya orqali baholovchi uchta tadqiqot qiyosiy tahlil qilindi. Og&lsquo;irlikni dog&lsquo; va barg piksellari nisbati orqali hisoblash yondashuvining aniqligi, umumiy cheklovlari hamda g&lsquo;o&lsquo;za vilti uchun qo&lsquo;llanilish imkoniyatlari bah"
+      },
+      {
+        "id": 22973274,
+        "doi": "10.5281/zenodo.22973274",
+        "title": "O'SIMLIK KASALLIKLARI VA ULARNING OG'IRLIK DARAJASINI CHUQUR O'QITISH ASOSIDA ANIQLASH USULLARI: G'O'ZA MISOLIDA QIYOSIY TAHLIL",
+        "access": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 0.33,
+        "files": [
+          "1080-1084.pdf"
+        ],
+        "desc_snippet": "<p class=\"MsoNormal\">Ushbu ishda 2017&ndash;2025-yillarda e&rsquo;lon qilingan beshta ilmiy tadqiqot asosida o&lsquo;simlik, xususan, g&lsquo;o&lsquo;za kasalliklarini va ularning og&lsquo;irlik darajasini chuqur o&lsquo;qitish yordamida aniqlash usullari qiyosiy tahlil qilindi. Usullar tasvir darajasida tasniflash, obyekt detektsiyasi va piksel da"
+      },
+      {
+        "id": 4932885,
+        "doi": "10.5061/dryad.dd687",
+        "title": "Data from: Female Salix viminalis are more severely infected by Melampsora spp. but neither sex experiences associational effects",
+        "access": "open",
+        "license": "cc-zero",
+        "total_mb": 0.01,
+        "files": [
+          "Moritz, Bj\u00f6rkman, Parachnowitsch & Stenberg.zip"
+        ],
+        "desc_snippet": "Associational effects of plant genotype or species on plant biotic interactions are common, not least for disease spread, but associational effects of plant sex on interactions have largely been ignored. Sex in dioecious plants can affect biotic interactions with herbivores and pollinators; however, its effects on plant\u2013pathogen interactions are un"
+      },
+      {
+        "id": 5008365,
+        "doi": "10.5061/dryad.r2s4n",
+        "title": "Data from: Species decline under nitrogen fertilization increases community-level competence of fungal diseases",
+        "access": "open",
+        "license": "cc-zero",
+        "total_mb": 0.01,
+        "files": [
+          "Community indices and CWM traits.csv"
+        ],
+        "desc_snippet": "The artificial fertilization of soils can alter the structure of natural plant communities and exacerbate pathogen emergence and transmission. Although the direct effects of fertilization on disease resistance in plants have received some research attention, its indirect effects of altered community structure on the severity of fungal disease infec"
+      },
+      {
+        "id": 5021594,
+        "doi": "10.5061/dryad.s5700",
+        "title": "Data from: 28 year temporal sequence of epidemic dynamics in a natural rust \u2013 host plant metapopulation",
+        "access": "open",
+        "license": "cc-zero",
+        "total_mb": 0.23,
+        "files": [
+          "All Data for 31 populations over 28 years.xlsx"
+        ],
+        "desc_snippet": "A long-term study of disease dynamics caused by the rust Uromyces valerianae in 31 discrete populations of Valeriana salina provides a rare opportunity to explore extended temporal patterns in the epidemiology of a natural host-pathogen metapopulation.\nOver a 28-year period, pathogen population dynamics varied across the metapopulation with disease"
+      },
+      {
+        "id": 13950185,
+        "doi": "10.5281/zenodo.13950185",
+        "title": "The conflict between hosts and non-hosts changes the severity of diseases in degraded grassland plant communities",
+        "access": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 0.01,
+        "files": [
+          "disease.csv"
+        ],
+        "desc_snippet": "<p>load: disease severity of plant community</p>\n<p>richnes:&nbsp;species richness</p>\n<p>Nonhost: Non-hosts richness</p>\n<p>coverage: relative coverage</p>\n<p>RHost: relative hosts richness</p>\n<p>PD: Faith's phylogenetic distance</p>\n<p>beta: beta diversity of plant community</p>\n<p>SLA: CWM SLA</p>\n<p>LN: CWM leaf N content</p>\n<p>LP:CWM leaf P "
+      },
+      {
+        "id": 17907574,
+        "doi": "10.5281/zenodo.17907574",
+        "title": "CORN-LCs",
+        "access": "restricted",
+        "license": "cc-by-4.0",
+        "total_mb": 0.0,
+        "files": [],
+        "desc_snippet": "<p>CORN-LCs comprises 4,224 corneal confocal microscopy (CCM) images with a resolution of 384&times;384 pixels, all captured using Heidelberg HRT-III systems. This dataset is used to generate an optimal grading model. These images were collected from 332 dry eye disease patients across six clinical centers in two countries. The image severity level"
+      }
+    ],
+    "tomato disease severity": [
+      {
+        "id": 10081178,
+        "doi": "10.5281/zenodo.10081178",
+        "title": "Data and Code for \"10.1111/mpp.13469\"",
+        "access": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 0.03,
+        "files": [
+          "tomato_pstvd.zip"
+        ],
+        "desc_snippet": "<p>Data and code for \"Predicting symptom severity in PSTVd-infected tomato plants using the PSTVd genome sequence\" (Sun et al., Molecular Plant Pathology, 25(7):e13469, 2024, <a href=\"https://doi.org/10.1111/mpp.13469\">https://doi.org/10.1111/mpp.13469</a>).</p>"
+      },
+      {
+        "id": 11102494,
+        "doi": "10.5281/zenodo.11102494",
+        "title": "Tomato Disease Dataset",
+        "access": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 29.39,
+        "files": [
+          "train.7z"
+        ],
+        "desc_snippet": ""
+      },
+      {
+        "id": 14020689,
+        "doi": "10.5281/zenodo.14020689",
+        "title": "Tomato-leaf-disease-detection",
+        "access": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 0.08,
+        "files": [
+          "Tomato-leaf-disease-detection--main.zip"
+        ],
+        "desc_snippet": ""
+      },
+      {
+        "id": 4300874,
+        "doi": "10.6078/D15T4M",
+        "title": "Disease scores and microbial densities for seedlings in phage pre-treatment trials",
+        "access": "open",
+        "license": "cc-zero",
+        "total_mb": 0.02,
+        "files": [
+          "Seedling_phage_disease_scores.txt",
+          "Seedling_phage_densities.txt"
+        ],
+        "desc_snippet": "<p>This dataset contains two files of results associated with a project testing phage pre-treatment of tomato seedlings prior to infection with <em>Pseudomonas syringae </em>pv.<em> tomato\u00a0</em>strain DC3000. One file contains the disease scores of each seedling over time, and the other contains bacteria and phage densities at the endpoint of sampl"
+      },
+      {
+        "id": 7046041,
+        "doi": "10.5281/zenodo.7046041",
+        "title": "NMR based serum metabolomics analysis revealed similar serum metabolic alterations in Ischemic and Hemorrhagic Stroke patients",
+        "access": "restricted",
+        "license": null,
+        "total_mb": 0.0,
+        "files": [],
+        "desc_snippet": "<p><strong>Background and Objective: &nbsp;</strong>Brain stroke (caused by interrupted blood supply to the brain) is one of the most common causes of disability and is the second highest cause of death in the world. Early diagnosis and treatment raises the chance of surviving a stroke, and can result in little or no disability. Treatment is based "
+      },
+      {
+        "id": 4954175,
+        "doi": "10.5061/dryad.m463f7k",
+        "title": "Data from: The tomato pan-genome uncovers new genes and a rare allele regulating fruit flavor",
+        "access": "open",
+        "license": "cc-zero",
+        "total_mb": 129.88,
+        "files": [
+          "Tomato_NonRef.fa.gz",
+          "Tomato_NonRef.gff.gz",
+          "RIL_SNPs.vcf.gz"
+        ],
+        "desc_snippet": "Modern tomatoes have narrow genetic diversity limiting their improvement potential. We present a tomato pan-genome constructed using genome sequences of 725 phylogenetically and geographically representative accessions, revealing 4,873 genes absent from the reference genome. Presence/absence variation analyses reveal substantial gene loss and inten"
+      },
+      {
+        "id": 4937012,
+        "doi": "10.5061/dryad.cr571",
+        "title": "Data from: Degree of host susceptibility in the initial disease outbreak influences subsequent epidemic spread",
+        "access": "open",
+        "license": "cc-zero",
+        "total_mb": 0.11,
+        "files": [
+          "Severns et al. 2014 Journal of Applied Ecology data set for Dryad.xls"
+        ],
+        "desc_snippet": "1. Disease epidemics typically begin as an outbreak of a relatively small, spatially explicit population of infected individuals (focus), in which disease prevalence increases and rapidly spreads into the uninfected, at-risk population. Studies of epidemic spread typically address factors influencing disease spread through the at-risk population, b"
+      },
+      {
+        "id": 4998735,
+        "doi": "10.5061/dryad.rv0nv",
+        "title": "Data from: Bacillus cereus AR156 activates defense responses to Pseudomonas syringae pv. tomato in Arabidopsis thaliana similarly to flg22",
+        "access": "open",
+        "license": "cc-zero",
+        "total_mb": 2.03,
+        "files": [
+          "Supplementary Table 4.xlsx",
+          "Supplementary Table 1.xlsx",
+          "Supplementary Table 2.xlsx",
+          "Supplementary Table 3.xlsx"
+        ],
+        "desc_snippet": "Bacillus cereus AR156 (AR156) is a plant growth promoting rhizobacterium capable of inducing systemic resistance to Pseudomonas syringae pv. tomato (Pst) in Arabidopsis thaliana (Arabidopsis). Here we show that when applied to Arabidopsis leaves, AR156 acted similarly to flg22, a typical pathogen-associated molecular pattern (PAMP), in initiating P"
+      }
+    ],
+    "rice disease severity": [
+      {
+        "id": 15465369,
+        "doi": "10.5281/zenodo.15465369",
+        "title": "Paddy Disease w/ Non Rice Feature",
+        "access": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 1215.64,
+        "files": [
+          "PaddyDataset.zip"
+        ],
+        "desc_snippet": "<p>Paddy Diseases with added feature of Non Rice. Dataset consists sheath blight disease, rice blast disease, healthy rice, and Non rice&nbsp;</p>"
+      },
+      {
+        "id": 10805462,
+        "doi": "10.5281/zenodo.10805462",
+        "title": "Bacterial Grain Rot Dataset",
+        "access": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 985.39,
+        "files": [
+          "SD-YOLO-Ano-2-20240311T152840Z-001.zip",
+          "Original Dataset.zip"
+        ],
+        "desc_snippet": "<p>Burkholderia glumae bacteria causes bacterial grain rot in rice, a disease that poses significant threats to crop yield. The distinctive feature of this disease manifests on the grains of the rice plant prior to harvest. This poses several challenges in detecting and categorizing the disease on the rice panicles. Firstly, diseased rice grains ma"
+      },
+      {
+        "id": 7046041,
+        "doi": "10.5281/zenodo.7046041",
+        "title": "NMR based serum metabolomics analysis revealed similar serum metabolic alterations in Ischemic and Hemorrhagic Stroke patients",
+        "access": "restricted",
+        "license": null,
+        "total_mb": 0.0,
+        "files": [],
+        "desc_snippet": "<p><strong>Background and Objective: &nbsp;</strong>Brain stroke (caused by interrupted blood supply to the brain) is one of the most common causes of disability and is the second highest cause of death in the world. Early diagnosis and treatment raises the chance of surviving a stroke, and can result in little or no disability. Treatment is based "
+      },
+      {
+        "id": 4937012,
+        "doi": "10.5061/dryad.cr571",
+        "title": "Data from: Degree of host susceptibility in the initial disease outbreak influences subsequent epidemic spread",
+        "access": "open",
+        "license": "cc-zero",
+        "total_mb": 0.11,
+        "files": [
+          "Severns et al. 2014 Journal of Applied Ecology data set for Dryad.xls"
+        ],
+        "desc_snippet": "1. Disease epidemics typically begin as an outbreak of a relatively small, spatially explicit population of infected individuals (focus), in which disease prevalence increases and rapidly spreads into the uninfected, at-risk population. Studies of epidemic spread typically address factors influencing disease spread through the at-risk population, b"
+      },
+      {
+        "id": 3962669,
+        "doi": "10.5061/dryad.stqjq2c1k",
+        "title": "The effect of parasite dose on disease severity in the rodent malaria Plasmodium chabaudi",
+        "access": "open",
+        "license": "cc-zero",
+        "total_mb": 2.23,
+        "files": [
+          "dose_b2_slides.xls",
+          "dose_b1_slides.xls",
+          "dose_b1_weights.xls",
+          "dose_b2_anaemia.xls",
+          "dose_b1_anaemia.xls",
+          "dose_b2_weight.xls"
+        ],
+        "desc_snippet": "<p>Experiments were designed to look at the relationship between infective dose and disease severity using two\u00a0clones of <em>Plasmodium chabaudi</em> that differ in virulence. We asked whether there were dose\u2013severity relationships, whether clone differences in virulence were maintained over a range of doses, and whether disease severity could be a"
+      },
+      {
+        "id": 6563167,
+        "doi": "10.5281/zenodo.6563167",
+        "title": "HLA allele frequencies and association with severity of COVID-19 infection in Northern Italian patients",
+        "access": "restricted",
+        "license": null,
+        "total_mb": 0.0,
+        "files": [],
+        "desc_snippet": "<p>raw data for reproducing main rsults&nbsp;of the paper&nbsp;</p>"
+      },
+      {
+        "id": 15817084,
+        "doi": "10.5281/zenodo.15817084",
+        "title": "Rice Leaf Disease",
+        "access": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 464.72,
+        "files": [
+          "Rice Leaf Disease Dataset.zip"
+        ],
+        "desc_snippet": "<p>The Rice Leaf Disease Dataset is a clean and improved form of the Rice_Data_3 (which was found on [Kaggle](https://www.kaggle.com/datasets/ummershakeel/rice-data-3)), which had few and imbalanced images. Via data augmentation through Python Augmentor library, we increased and balanced the data in such a way that the presented data fairly reflect"
+      },
+      {
+        "id": 19938080,
+        "doi": "10.5281/zenodo.19938080",
+        "title": "THE IMPACT OF VITAMIN D DEFICIENCY ON THE CLINICAL COURSE AND SEVERITY OF ULCERATIVE COLITIS IN CHILDREN",
+        "access": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 0.36,
+        "files": [
+          "1382-1384.pdf"
+        ],
+        "desc_snippet": "<p class=\"15\">Ulcerative colitis is a chronic inflammatory bowel disease that increasingly affects the pediatric population and is often associated with a more aggressive clinical course than in adults. In recent years, vitamin D deficiency has been recognized as a potential modifier of disease activity and severity in inflammatory bowel diseases. "
+      }
+    ],
+    "corn leaf blight severity": [
+      {
+        "id": 7823580,
+        "doi": "10.5061/dryad.bcc2fqzfc",
+        "title": "Sorghum leaf blight phenotypes for two recombinant inbred line populations",
+        "access": "open",
+        "license": "cc-zero",
+        "total_mb": 0.01,
+        "files": [
+          "README",
+          "1819BS_BLUPS.csv",
+          "1819BI_blups_coded.csv"
+        ],
+        "desc_snippet": "<p>Sorghum leaf blight and northern corn leaf blight, both caused by <em>Exserohilum turcicum</em>, are major diseases of sorghum and maize, respectively. Examining the genetic architecture of resistance in sorghum will lead to a better understanding of the relationship between resistance in sorghum and maize, which can ultimately enhance managemen"
+      },
+      {
+        "id": 7596976,
+        "doi": "10.5281/zenodo.7596976",
+        "title": "Genome assembly and annotation files of Colletotrichum graminicola strain TZ-3",
+        "access": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 72.75,
+        "files": [
+          "CgTZ3.zip"
+        ],
+        "desc_snippet": "<p>The maize anthracnose stalk rot and leaf blight diseases caused by the fungal pathogen Colletotrichum graminicola is emerging as an important threat to corn production worldwide. In this work, we provide an improved genome assembly of C. graminicola strain TZ-3&nbsp;by using &nbsp;the PacBio Sequel II and Illumina high-throughput sequencing tech"
+      },
+      {
+        "id": 19428411,
+        "doi": "10.5281/zenodo.19428411",
+        "title": "RL-NST: Augmented Corn Leaf Disease Dataset",
+        "access": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 108.17,
+        "files": [
+          "readme.md",
+          "RL-NST(Data).zip",
+          "RL-NST(Code).zip"
+        ],
+        "desc_snippet": "<p>The complete dataset is available in the RL-NST repository. It consists of 4,776 augmented corn leaf disease images generated using a Reinforcement Learning&ndash;based Neural Style Transfer (RL-NST) framework. This dataset extends existing resources, including PlantVillage, CCMT, and field-collected samples. It comprises five classes: Common Ru"
+      },
+      {
+        "id": 8226344,
+        "doi": "10.5061/dryad.8w9ghx3pq",
+        "title": "Cover crop and nitrogen rate management practices influence corn (Zea mays) NDVI and nitrogen content",
+        "access": "open",
+        "license": "cc-zero",
+        "total_mb": 0.19,
+        "files": [
+          "DAS_CoNS_temporal_leaf_samples.csv",
+          "consolidated_root_data_for_analyses.csv",
+          "README_Scott_Cover_Crops_and_Nitrogen_Temporal_Study.txt",
+          "DAS_ConsTemporal_NDVI.csv",
+          "Cons_Temporal_2016_grain_N.csv",
+          "CoNS_Temporal_New.R"
+        ],
+        "desc_snippet": "<p>Cover crops are rarely adopted in the northern Corn Belt because of short growing periods but could provide benefits when grown between wheat (<em>Triticum aestivum</em> L<em>.</em>) and corn (<em>Zea mays</em> L<em>.</em>). We evaluated corn NDVI (normalized difference vegetation index) and leaf N (at six leaf, ear leaf, 75% silk, and physiolog"
+      },
+      {
+        "id": 5018038,
+        "doi": "10.5061/dryad.4851qq0",
+        "title": "Data from: Identification of resistance to bacterial leaf blight in the U.S. Department of Agriculture Collard Collection",
+        "access": "open",
+        "license": "cc-zero",
+        "total_mb": 0.03,
+        "files": [
+          "stats_screenB.txt",
+          "stats_retestsFH.txt",
+          "stats_retestH.txt",
+          "stats_screenC.txt",
+          "accession_info.csv",
+          "stats_screenE.txt",
+          "stats_screenD.txt",
+          "stats_screenA.txt"
+        ],
+        "desc_snippet": "Bacterial leaf blight incited by Pseudomonas cannabina pv. alisalensis (Pca) is a devastating disease with incidence reports worldwide and a wide host range capable of infecting all commercially valuable Brassica crops. With no chemical control options available, the most effective form of disease control is host plant resistance, but thus far resi"
+      },
+      {
+        "id": 4966845,
+        "doi": "10.5061/dryad.8w9ghx3gn",
+        "title": "Data from: Optimizing genomic selection for blight resistance in American chestnut backcross populations: a tradeoff with American chestnut ancestry implies resistance is polygenic",
+        "access": "open",
+        "license": "cc-zero",
+        "total_mb": 1023.55,
+        "files": [
+          "Chestnut_B3F2_August2018_MAF01_missing10_Cdentata0.5alignment_notimputed.vcf",
+          "ClapperGravesB3F2_ped_phenotyped2018_genotyped.csv",
+          "Chestnut_B3F2_August2018_MAF01_missing10_Cdentata0.5alignment_imputed.vcf.gz",
+          "B3F3_progeny_tests_2011-2016_edited.csv",
+          "Clapper_Graves_B3F2_phenotypes_2018_clean.csv",
+          "ClapperGraves_progeny_genotyped_phenotyped_ped_May2019_edited.csv",
+          "readMe.txt"
+        ],
+        "desc_snippet": "<p>American chestnut was once a foundation species of eastern North American forests, but was rendered functionally extinct in the early 20th century by an exotic fungal blight (<i>Cryphonectria parasitica</i>). Over the past 30 years, The American Chestnut Foundation (TACF) has pursued backcross breeding to generate hybrids that combine the timber"
+      },
+      {
+        "id": 21893516,
+        "doi": "10.5281/zenodo.21893516",
+        "title": "Pineapple Leaf Disease Dataset: Field-Acquired Images for Deep Learning-Based Plant Health Assessment",
+        "access": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 15785.32,
+        "files": [
+          "PLDD_Healthy.zip",
+          "PLDD_Mealy_bug_wilt.zip",
+          "PLDD_Leaf_Blight.zip",
+          "PLDD_Fusarium.zip",
+          "README.txt",
+          "Metadata_PineappleLeafdiseaseDataset.csv"
+        ],
+        "desc_snippet": "<p class=\"MsoNormal\">This dataset contains original field-acquired images of pineapple leaves for deep learning-based disease classification and precision agriculture research. Images were collected from pineapple cultivation regions in Vazhakulam, Kerala, India. The dataset consists of four classes: Healthy, Mealybug Wilt, Fusarium Rot, and Leaf B"
+      },
+      {
+        "id": 8286529,
+        "doi": "10.5281/zenodo.8286529",
+        "title": "Irish Potato Imagery Dataset for Early Detection of Crop Diseases",
+        "access": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 7166.77,
+        "files": [
+          "earlyblt.zip",
+          "lateblt.zip",
+          "healthy.zip"
+        ],
+        "desc_snippet": "<p>The annotated dataset consists of irish potatoes leaf imagery for early diseases detection. The irish potato crop leaves images were taken in Mbeya region in the Southern Highlands of Tanzania between 22<sup>nd</sup> November 2022 and 08<sup>th</sup> April 2023 using a mobile data collection tool, called the Open Data Kit (ODK). The crop leaf im"
+      }
+    ],
+    "plant disease temperature humidity soil": [
+      {
+        "id": 4976982,
+        "doi": "10.5061/dryad.2br8k",
+        "title": "Data from: Open-top chambers for temperature manipulation in taller-stature plant communities",
+        "access": "open",
+        "license": "cc-zero",
+        "total_mb": 4.82,
+        "files": [
+          "soaf_pendants.csv",
+          "soaf_detailed_microclimate.csv",
+          "README.txt",
+          "nfc_pendants.csv",
+          "nfc_detailed_microclimate.csv"
+        ],
+        "desc_snippet": "Open-top chambers simulate global warming by passively increasing air temperatures in field experiments. They are commonly used in low-stature alpine and arctic ecosystems, but rarely in taller-stature plant communities because of their limited height.\nWe present a modified International Tundra Experiment (ITEX) chamber design for year-round outdoo"
+      },
+      {
+        "id": 3897242,
+        "doi": "10.5281/zenodo.3897242",
+        "title": "High-resolution time series of leaf length and leaf thickness of strawberry and tomato measured in a growth chamber",
+        "access": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 1168.36,
+        "files": [
+          "raw-measurement-data.csv",
+          "glogger.zip",
+          "processed-data.csv",
+          "calibrate_data.py",
+          "requirements.txt",
+          "README.md"
+        ],
+        "desc_snippet": "<p>This dataset captures leaf thickness and leaf length of two strawberry plants and one tomato seeding. Leaf thickness measurements are only available of the strawberry plants. Additional data included light intensity data, soil water content (of one plant), relative humidity and temperature data. All sensors were read every second over a period o"
+      },
+      {
+        "id": 5782750,
+        "doi": "10.5061/dryad.gqnk98spf",
+        "title": "Data from: Contrasting effects of elevation on above and belowground plant pathogens",
+        "access": "open",
+        "license": "cc-zero",
+        "total_mb": 0.05,
+        "files": [
+          "HaibeiData.xlsx",
+          "MetaData.xlsx"
+        ],
+        "desc_snippet": "<p>Plant fungal diseases have a great influence on both photosynthesis and ecosystem function.\u00a0However, how the elevation gradient, which is one of the most biogeographic factors, affects diseases is scarce. Here, we combined a field survey and a meta-analysis to test how elevation affect foliar fungal diseases and soil fungal pathogens through dif"
+      },
+      {
+        "id": 20374842,
+        "doi": "10.5281/zenodo.20374842",
+        "title": "ASSESSMENT OF ENVIRONMENTAL FACTORS AFFECTING PLANT GROWTH AND PHYSIOLOGICAL DEVELOPMENT",
+        "access": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 0.17,
+        "files": [
+          "749-751.pdf"
+        ],
+        "desc_snippet": "<p class=\"MsoNormal\">Environmental factors play a fundamental role in regulating plant growth, metabolism, productivity, and physiological adaptation. Temperature, light, water availability, soil composition, humidity, and atmospheric conditions directly influence photosynthesis, respiration, nutrient absorption, and plant development. The aim of t"
+      },
+      {
+        "id": 7045771,
+        "doi": "10.5061/dryad.mpg4f4r2k",
+        "title": "Native and invaded plant communities alter tick exposure risk via different mechanistic pathways",
+        "access": "open",
+        "license": "cc-zero",
+        "total_mb": 1.09,
+        "files": [
+          "R_tickSurvival_Analysis_nymphs_withTemp2.csv",
+          "TIme_to100__mortality_EL.csv",
+          "README_SiteCharactersitics_EE.txt",
+          "README_Time_to100_mort_Tick_survival_overtime_Weekly_survival_checks_EE.txt",
+          "README_tickabund_mc_host_final2_EE.txt",
+          "README_Cox_hazard_model_EE.txt",
+          "SiteCharacteristics.csv",
+          "Tickabund_mc_host_final2.csv"
+        ],
+        "desc_snippet": "<p>Plant invasions may alter vector-borne disease risk by modifying microclimates that influence vector survival, or by changing habitat conditions that determine reservoir host use. Here, we evaluated multiple mechanistic pathways by which plant invasion may alter vector-borne disease risk using the common disease vector lone star tick (<em>Amblyo"
+      },
+      {
+        "id": 13757647,
+        "doi": "10.5281/zenodo.13757647",
+        "title": "Plant responses to urban gradients: extinction, plasticity, adaptation",
+        "access": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 0.22,
+        "files": [
+          "sotillo_etal_2024.csv",
+          "sotillo_etal_2024_info.csv"
+        ],
+        "desc_snippet": "<p><span>Individual functional traits (LMA &ndash; leaf mass per area, plant height and flower length), population performance traits (seed mass and germination rate), as well as species frequency in the plant community, of four herbaceous plant species present in the metropolitan area of Strasbourg: Dactylis glomerata, Medicago lupulina, Plantago "
+      },
+      {
+        "id": 13882951,
+        "doi": "10.5281/zenodo.13882951",
+        "title": "Supporting Dataset for the study \"Influence of Floodplains and Groundwater Dynamics on the Present-Day Climate simulated by the CNRM Model\"",
+        "access": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 11285.08,
+        "files": [
+          "ALL_CNRM-CM6-1.tar.gz",
+          "GW_CNRM-CM6-1.tar.gz",
+          "CTL_CNRM-CM6-1.tar.gz",
+          "FLD_CNRM-CM6-1.tar.gz"
+        ],
+        "desc_snippet": "<p>This archive contains the data used in the study \"Influence of Floodplains and Groundwater Dynamics on the Present-Day Climate simulated by the CNRM Model\" submitted to <a href=\"https://www.earth-system-dynamics.net/\">Earth System Dynamics</a>.</p>\n<p>&nbsp;</p>"
+      },
+      {
+        "id": 10694850,
+        "doi": "10.5281/zenodo.10694850",
+        "title": "iRON_Soil Moisture_Calibrated",
+        "access": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 139.87,
+        "files": [
+          "SmugglerMtn_FullRecord2022_V1.csv",
+          "SkyMtn_FullRecord2022_V1.csv",
+          "BrushCreek_FullRecord2022_V1.csv",
+          "NorthstarAspenGrove_FullRecord2022_V1.csv",
+          "IndependencePass_FullRecord2022_V1.csv",
+          "SpringValley_FullRecord2022_V1.csv",
+          "NorthstarTransitionZone_FullRecord2022_V1.csv",
+          "CastleCreek_FullRecord2022_v1.csv"
+        ],
+        "desc_snippet": "<p>**<strong>Error has been found in Glenwood Springs station data. The 8in depth soil moisture sensor was mislabeled as the 40in depth sensor and vice versa for data sets uploaded prior to February 2024. Datasets uploaded after Feb 22, 2024 have the sensor labels corrected&nbsp;<em>for all dates going back to installation.</em>**</strong><br><br>*"
+      }
+    ],
+    "crop disease weather soil moisture": [
+      {
+        "id": 20506603,
+        "doi": "10.5281/zenodo.20506603",
+        "title": "A high-resolution gridded dataset of water footprints for China's major food crops from 2001 to 2020",
+        "access": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 19.2,
+        "files": [
+          "ChinaCropWF 10km.rar"
+        ],
+        "desc_snippet": "<p>This dataset integrates multi-source remote sensing products with high-resolution crop distribution and phenological datasets within a comprehensive water footprint accounting framework. Using this integrated framework, we developed ChinaCropWF, a nationwide dataset with a spatial resolution of 10 km and a daily temporal resolution, covering the"
+      },
+      {
+        "id": 20473813,
+        "doi": "10.5281/zenodo.20473813",
+        "title": "FROM RAIN AND SMALL FLOOD WATERS USE EFFICIENCY.",
+        "access": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 0.24,
+        "files": [
+          "2458-2461.pdf"
+        ],
+        "desc_snippet": "<p class=\"MsoNormal\">The article describes the possibilities of increasing soil productivity by effectively using rain and small flood waters to increase crop productivity in arable lands, studying the impact of soil moisture depth on the growth and development of agricultural crops by analyzing long-term weather conditions, introducing scientifica"
+      },
+      {
+        "id": 8030119,
+        "doi": "10.5281/zenodo.8030119",
+        "title": "DA-TCA test data sets (KIAPS-GIST)",
+        "access": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 7620.52,
+        "files": [
+          "SMOS_IC_2022_am_R_Noah_025.nc",
+          "ASCAT_TUW_2022_am_R_Noah_025.nc",
+          "SMOS_IC_2022_pm_R_Noah_025.nc",
+          "ASCAT_TUW_2022_pm_R_Noah_025.nc",
+          "PORO_R_Noah_025.nc"
+        ],
+        "desc_snippet": "<p><strong>About the data sets:</strong></p>\n\n<p>The test datasets from SMOS/ASCAT will be utilized to validate the efficacy of SMAP data assimilation in numerical weather forecasting. This project is being conducted in collaboration with the Korea Institute of Atmospheric Prediction Systems (KIAPS) and the Gwangju Institute of Science and Technolo"
+      },
+      {
+        "id": 13346022,
+        "doi": "10.11591/ijece.v14i5.pp6023-6035",
+        "title": "Empowering crop cultivation: harnessing internet of things for smart agriculture monitoring",
+        "access": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 0.03,
+        "files": [
+          "smart_agriculture_monitoring_dataset.xlsx"
+        ],
+        "desc_snippet": "<p>Agriculture, the foundation of human civilization, has relied on manual practices in the face of unpredictable weather for millennia. The contemporary era, however, witnesses the transformative potential of the Internet of things (IoT) in agriculture. This paper introduces an innovative IoT-driven smart agriculture system empowered by Arduino te"
+      },
+      {
+        "id": 4588904,
+        "doi": "10.5281/zenodo.4588904",
+        "title": "RADOLAN_API - A Soil Moisture Data Set derived from Weather Radar Data",
+        "access": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 20926.38,
+        "files": [
+          "RADOLAN_API_v1.0.0.nc"
+        ],
+        "desc_snippet": "<p>&nbsp;</p>\n\n<p>Please find the description of the applied algorithm in <em>Remote Sensing</em>:</p>\n\n<p>&nbsp;</p>\n\n<p>Ramsauer, T.; Wei&szlig;, T.; L&ouml;w, A.; Marzahn, P. RADOLAN_API: An Hourly Soil Moisture Data Set Based on Weather Radar, Soil Properties and Reanalysis Temperature Data. <em>Remote Sens.</em> <strong>2021</strong>, <em>13</"
+      },
+      {
+        "id": 23228712,
+        "doi": "10.5281/zenodo.23228712",
+        "title": "BIOLOGICAL CHARACTERISTICS OF RASPBERRY (RUBUS IDAEUS L.) AND ITS CULTIVATION TECHNOLOGY",
+        "access": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 0.16,
+        "files": [
+          "133-135.pdf"
+        ],
+        "desc_snippet": "<p class=\"MsoNormal\">Raspberry (Rubus idaeus L.) is an economically valuable berry crop distinguished by high nutritional quality, early fruit bearing, and broad adaptability to temperate climates. The present thesis summarizes the main biological characteristics of raspberry and describes the principal elements of modern cultivation technology. Pa"
+      },
+      {
+        "id": 6615022,
+        "doi": "10.5281/zenodo.6615022",
+        "title": "Ozone dry deposition and ozone fields modeled by WRF-Chem",
+        "access": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 580.56,
+        "files": [
+          "vd_CLMD.nc",
+          "vd_NoahD.nc",
+          "ozone_P1W.nc",
+          "ozone_NoahW.nc",
+          "ozone_NoahD.nc",
+          "ozone_CLMD.nc",
+          "ModelGrid.nc",
+          "vd_NoahW.nc"
+        ],
+        "desc_snippet": "<p>This dataset includes hourly ozone dry deposition velocity v<sub>d</sub> and surface ozone concentration fields over the southeastern US in August 2016, which are simulated by the NASA Land Information System/Weather Research and Forecasting model with online Chemistry, without and with the assimilation of soil moisture retrievals from NASA&rsqu"
+      },
+      {
+        "id": 24189933,
+        "doi": "10.5281/zenodo.24189933",
+        "title": "Dataset for paper \"Learning field responses with a crop growth model improves early-season resource allocation under uncertainty\".",
+        "access": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 118.9,
+        "files": [
+          "cropgym-bandit-processed-data.zip"
+        ],
+        "desc_snippet": "<p>This archive contains the processed crop rotations, soil profiles, and daily weather used for the Dutch arable-farm case study in the paper \"Learning field responses with a crop growth model improves early-season resource allocation under uncertainty\". The study groups 442 fields into 52 simulated farms across Gelderland (12 farms, 93 fields), G"
+      }
+    ],
+    "AUDPC disease progression fungicide": [
+      {
+        "id": 15077508,
+        "doi": "10.5281/zenodo.15077508",
+        "title": "Replication Data for: Infection Risk-Based Application of Plant Resistance Inducers for the Control of Downy and Powdery Mildews in Vineyards",
+        "access": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 0.04,
+        "files": [
+          "NT_UCSC_RIs_AUDPC.csv",
+          "NT_UCSC_RIs_DiseaseIncidenceSeverityTreatment.csv",
+          "NT_UCSC_RIs_WeatherdataYear3.csv",
+          "NT_UCSC_RIs_WeatherdataYear2.csv",
+          "NT_UCSC_RIs_DiseaseIncidenceSeverity.csv",
+          "NT_UCSC_RIs_WeatherdataYear1.csv",
+          "Readme.txt"
+        ],
+        "desc_snippet": "<p>The field efficacy of six commercial resistance inducers of chemical and natural origin against downy and powdery mildews were evaluated when applied at designated vine growth stages in a mixture with low doses of copper and sulfur, and only when advised by weather-driven disease models. The disease severity and incidence were evaluated for each"
+      },
+      {
+        "id": 5011313,
+        "doi": "10.5061/dryad.2463f63",
+        "title": "Data from: Meta-analysis of yield response of foliar fungicide-treated hybrid corn in the United States and Ontario, Canada",
+        "access": "open",
+        "license": "cc-zero",
+        "total_mb": 0.53,
+        "files": [
+          "Raw Data for Corn Fungicide Meta-Analysis.xlsx",
+          "2019 CDWG Meta-Analysis QoI SET_METRIC.sas",
+          "2019 CDWG Meta-Analysis FULL SET_METRIC.sas",
+          "2019 CDWG Meta-Analysis DMI+QoI SET_METRIC.sas"
+        ],
+        "desc_snippet": "Background: Foliar fungicide applications to corn (Zea mays) occur at one or more application timings ranging from early vegetative growth stages to mid-reproductive stages. Previous studies indicated that fungicide applications are profitable under high disease pressure when applied during the tasseling to silking growth stages. Few comprehensive "
+      },
+      {
+        "id": 5999609,
+        "doi": "10.5061/dryad.0gb5mkm2x",
+        "title": "Improving dryland seedling recruitment using fungicide seed coatings",
+        "access": "open",
+        "license": "cc-zero",
+        "total_mb": 1.27,
+        "files": [
+          "README.txt",
+          "Field_Emergence.csv",
+          "Field_Germination.csv"
+        ],
+        "desc_snippet": "<p>The success of seed-based restoration in dryland regions of the world is often low or sporadic, with most mortality occurring between germination and emergence. Fungal pathogenesis is one process that may reduce seedling emergence and limit restoration success.</p>\n<p>Our objective was to determine whether fungicide seed coatings constitute an e"
+      },
+      {
+        "id": 6390211,
+        "doi": "10.5281/zenodo.6390211",
+        "title": "Data from 168 fungicide trials in wheat fields across Europe 2014-2018",
+        "access": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 13.07,
+        "files": [
+          "setup.R",
+          "corteva-wheat-diseases.txt",
+          "corteva-wheat-diseases.Rdata",
+          "corteva-wheat-diseases.R",
+          "corteva-wheat-diseases-map.png"
+        ],
+        "desc_snippet": "<p>The data set comprises records of disease incidence, crop growth stage and yield from untreated and treated plots.</p>\n\n<p>The data is provided as both a tab-separated text file and a binary R data file. The R files provides code to read and plot the data. The plot produced is also provided as a PNG file.</p>\n\n<p>The field trials were conducted "
+      },
+      {
+        "id": 18484752,
+        "doi": "10.5281/zenodo.18484752",
+        "title": "De novo reference genome assembly of Septoria glycines isolate SG026",
+        "access": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 32.24,
+        "files": [
+          "SG026_assembly.fasta"
+        ],
+        "desc_snippet": "<p>Septoria glycines, the causal agent of Septoria brown spot, is the most widespread foliar disease of soybean. The absence of a high-quality reference genome has hindered population genomics research and constrained the ability to investigate fungicide resistance and virulence in this pathogen. Here, we present a reference-quality, telomere-to-te"
+      },
+      {
+        "id": 6520484,
+        "doi": "10.5281/zenodo.6520484",
+        "title": "Data from 89 fungicide trials on apple scab across Europe 2008-2018",
+        "access": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 4.25,
+        "files": [
+          "basf-apple-scab.txt",
+          "basf-apple-scab-map.png",
+          "basf-apple-scab.Rdata",
+          "setup.R",
+          "basf-apple-scab.R"
+        ],
+        "desc_snippet": "<p>The data set comprises records of disease incidence and yield from untreated and treated plots.</p>\n\n<p><strong>Assessments</strong><br>\nThe disease infection was expressed as the intensity of attack (=severity) and/or the frequency of attack. Two assessment methods were used:</p>\n\n<p>1.&nbsp;&nbsp; &nbsp;Visual assessment:<br>\n&bull;&nbsp;&nbsp"
+      },
+      {
+        "id": 6520937,
+        "doi": "10.5281/zenodo.6520937",
+        "title": "Data from 36 fungicide trials on grape downy mildew across Europe 2012-2019",
+        "access": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 2.2,
+        "files": [
+          "setup.R",
+          "basf-grape-downy-mildew.Rdata",
+          "basf-grape-downy-mildew.R",
+          "basf-grape-downy-mildew.txt",
+          "basf-grape-downy-mildew.png"
+        ],
+        "desc_snippet": "<p>The data set comprises records of disease incidence and yield from untreated and treated plots.</p>\n\n<p>The data is provided as both a tab-separated text file and a binary R data file. The R files provides code to read and plot the data. The plot produced is also provided as a PNG file.</p>\n\n<p>The field trials were conducted by BASF, Germany.</"
+      },
+      {
+        "id": 6352735,
+        "doi": "10.5281/zenodo.6352735",
+        "title": "Data from 18 fungicide trials on potato late blight in UK and Ireland 2013-2017",
+        "access": "open",
+        "license": "cc-by-4.0",
+        "total_mb": 8.43,
+        "files": [
+          "corteva-potato-late-blight.R",
+          "corteva-potato-late-blight.Rdata",
+          "setup.R",
+          "corteva-potato-late-blight.txt",
+          "corteva-potato-late-blight-map.png"
+        ],
+        "desc_snippet": "<p>The data set comprises records of disease incidence, crop growth stage and yield from untreated and treated plots.</p>\n\n<p>The data is provided as both a tab-separated text file and a binary R data file. The R files provides code to read and plot the data. The plot produced is also provided as a PNG file.</p>\n\n<p>The field trials were conducted "
+      }
+    ]
+  },
+  "huggingface": {
+    "disease severity": [],
+    "leaf severity": [
+      {
+        "_error": "('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))"
+      }
+    ],
+    "crop weather disease": [],
+    "soil npk disease": []
+  },
+  "mendeley": {
+    "z6jp232g5j": {
+      "name": "Multi-Crop Leaf Disease Dataset: Corn, Potato, Rice, Tomato, and Cashew",
+      "doi": "10.17632/z6jp232g5j.1",
+      "license": "CC BY 4.0",
+      "size_mb": 661.74,
+      "files": [
+        {
+          "filename": "Crops leafs.zip",
+          "size": 661739423
+        }
+      ],
+      "desc_snippet": "This dataset contains images of multiple types of crop leafs with both healthy and diseased samples. The dataset is designed for plant disease detection, classification, and deep learning applications in agriculture.\n\nCrops Covered: Corn, Potato, Rice, Tomato, Cashew\nCategories: Healthy and diseased leafs\nData Format: JPG images, organized by crop and disease type\nTotal Images: 6895\nImage Resolution: 400\u200a\u00d7\u200a400"
+    },
+    "c43rx5jbt7": {
+      "name": "cxy",
+      "doi": "10.17632/c43rx5jbt7.1",
+      "license": "CC BY 4.0",
+      "size_mb": 0.06,
+      "files": [
+        {
+          "filename": "2.pzfx",
+          "size": 35027
+        },
+        {
+          "filename": "\u9ed1\u6591\u75c5\u5bb3\u8c03\u67e5 .pzfx",
+          "size": 21958
+        }
+      ],
+      "desc_snippet": "Relevant data in the text"
+    },
+    "qt9hjt4zfc": {
+      "name": null,
+      "doi": null,
+      "license": null,
+      "size_mb": 0.0,
+      "files": [],
+      "desc_snippet": ""
+    },
+    "dwtn3c6w6p": {
+      "name": "Rice Leaf Diseases Dataset",
+      "doi": "10.17632/dwtn3c6w6p.1",
+      "license": "CC BY 4.0",
+      "size_mb": 184.33,
+      "files": [
+        {
+          "filename": "rice leaf diseases dataset.zip",
+          "size": 184327908
+        }
+      ],
+      "desc_snippet": "Overview:\n\nThe Rice Life Disease Dataset is an extensive collection of data focused on three major diseases that affect rice plants: Bacterial Blight (BB), Brown Spot (BS), and Leaf Smut (LS). The dataset has been curated to assist researchers, agronomists, and machine learning practitioners in understanding, diagnosing, and potentially predicting the occurrence of these diseases, based on various attributes and parameters.\n\nDataset Features:\n\n1. Disease Type: This categorizes the observation in"
+    }
+  },
+  "europepmc": {
+    "(\"Phytophthora infestans\" OR \"late blight\") AND (\"AUDPC\" OR ": [
+      {
+        "pmid": "30467980",
+        "pmcid": "PMC6523587",
+        "doi": "10.1111/pbi.13042",
+        "title": "Stacking three late blight resistance genes from wild species directly into African highland potato varieties confers complete field resistance to local blight races.",
+        "year": "2019",
+        "journal": null,
+        "isOpenAccess": "Y",
+        "citedByCount": 109,
+        "abstract": "Considered responsible for one million deaths in Ireland and widespread famine in the European continent during the 1840s, late blight, caused by Phytophthora infestans, remains the most devastating disease of potato (Solanum tuberosum L.) with about 15%-30% annual yield loss in sub-Saharan Africa, affecting mainly smallholder farmers. We show here that the transfer of three resistance (R) genes from wild relatives [RB, Rpi-blb2 from Solanum bulbocastanum and Rpi-vnt1.1 from S.\u00a0venturii] into potato provided complete resistance in the field over several seasons. We observed that the stacking of the three R genes produced a high frequency of transgenic events with resistance to late blight. In the field, 13 resistant transgenic events with the 3R-gene stack from the potato varieties 'Desiree' and 'Victoria' grew normally without showing pathogen damage and without any fungicide spray, whereas their non-transgenic equivalent varieties were rapidly killed. Characteristics of the local pathogen population suggest that the resistance to late blight may be long-lasting because it has low diversity, and essentially consists of the single lineage, 2_A1, which expresses the cognate avirulence effector genes. Yields of two transgenic events from 'Desiree' and 'Victoria' grown without fungicide to reflect small-scale farm holders were estimated to be 29 and 45\u00a0t/ha respectively. This represents a three to four-fold increase over the national average. Thus, these late blight resistant potato varieties, which are the farmers' preferred varieties, could be rapidly adopted and bring significant income to smallholder farmers in sub-Saharan Africa."
+      },
+      {
+        "pmid": "26635735",
+        "pmcid": "PMC4644931",
+        "doi": "10.3389/fmicb.2015.01243",
+        "title": "Diversity and Activity of Lysobacter Species from Disease Suppressive Soils.",
+        "year": "2015",
+        "journal": null,
+        "isOpenAccess": "Y",
+        "citedByCount": 100,
+        "abstract": "The genus Lysobacter includes several species that produce a range of extracellular enzymes and other metabolites with activity against bacteria, fungi, oomycetes, and nematodes. Lysobacter species were found to be more abundant in soil suppressive against the fungal root pathogen Rhizoctonia solani, but their actual role in disease suppression is still unclear. Here, the antifungal and plant growth-promoting activities of 18 Lysobacter strains, including 11 strains from Rhizoctonia-suppressive soils, were studied both in vitro and in vivo. Based on 16S rRNA sequencing, the Lysobacter strains from the Rhizoctonia-suppressive soil belonged to the four species Lysobacter antibioticus, Lysobacter capsici, Lysobacter enzymogenes, and Lysobacter gummosus. Most strains showed strong in vitro activity against R. solani and several other pathogens, including Pythium ultimum, Aspergillus niger, Fusarium oxysporum, and Xanthomonas campestris. When the Lysobacter strains were introduced into soil, however, no significant and consistent suppression of R. solani damping-off disease of sugar beet and cauliflower was observed. Subsequent bioassays further revealed that none of the Lysobacter strains was able to promote growth of sugar beet, cauliflower, onion, and Arabidopsis thaliana, either directly or via volatile compounds. The lack of in vivo activity is most likely attributed to poor colonization of the rhizosphere by the introduced Lysobacter strains. In conclusion, our results demonstrated that Lysobacter species have strong antagonistic activities against a range of pathogens, making them an important source for putative new enzymes and antimicrobial compounds. However, their potential role in R. solani disease suppressive soil could not be confirmed. In-depth omics'-based an"
+      },
+      {
+        "pmid": "29487574",
+        "pmcid": "PMC5816801",
+        "doi": "10.3389/fmicb.2018.00143",
+        "title": "Versatile Antagonistic Activities of Soil-Borne <i>Bacillus</i> spp. and <i>Pseudomonas</i> spp. against <i>Phytophthora infestans</i> and Other Potato Pathogens.",
+        "year": "2018",
+        "journal": null,
+        "isOpenAccess": "Y",
+        "citedByCount": 75,
+        "abstract": "The world potato is facing major economic losses due to disease pressure and environmental concerns regarding pesticides use. This work aims at addressing these two issues by isolating indigenous bacteria that can be integrated into pest management strategies. More than 2,800 strains of <i>Bacillus</i>-like and <i>Pseudomonas</i>-like were isolated from several soils and substrates associated with potato agro-systems in Belgium. Screenings for antagonistic activities against the potato pathogens <i>Alternaria solani, Fusarium solani</i> (BCCM-MUCL 5492), <i>Pectobacterium carotovorum</i> (ATCC 15713), <i>Phytophthora infestans</i> (CRA-W10022) and <i>Rhizoctonia solani</i> (BCCM-MUCL 51929) were performed, allowing the selection of 52 <i>Bacillus</i> spp. and eight <i>Pseudomonas</i> spp. displaying growth inhibition of at least 50% under <i>in vitro</i> conditions, particularly against <i>P. infestans</i>. All 60 bacterial isolates were identified based on 16S rRNA gene sequencing and further characterized for the production of potential bio-active secondary metabolites. The antagonistic activities displayed by the selected strains indicated that versatile metabolites can be produced by the strains. For instance, the detection of genes involved bacilysin biosynthesis was correlated with the strong antagonism of <i>Bacillus pumilus</i> strains toward <i>P. infestans</i>, whereas the production of both bio-surfactants and siderophores might explain the high antagonistic activities against late blight. Greenhouse assays with potato plants were performed with the most effective strains (seven <i>Bacillus</i> spp. and four <i>Pseudomonas</i> spp.) in order to evaluate their <i>in vivo</i> antagonistic effect against <i>P. infestans</i>. Based on these results, four strains "
+      },
+      {
+        "pmid": "15514069",
+        "pmcid": "PMC1448831",
+        "doi": "10.1534/genetics.104.030056",
+        "title": "Interval mapping of quantitative trait loci for resistance to late blight [Phytophthora infestans (Mont.) de Bary], height and maturity in a tetraploid population of potato (Solanum tuberosum subsp. tuberosum).",
+        "year": "2004",
+        "journal": null,
+        "isOpenAccess": "N",
+        "citedByCount": 64,
+        "abstract": "Interval mapping of quantitative trait loci (QTL) for resistance to late blight, height, and maturity was performed on a tetraploid full-sib family of potato comprising 227 clones from a cross between a susceptible parent, 12601ab1, and a resistant cultivar, Stirling, which were of similar height and main crop maturity. Thirty-eight AFLP primer combinations provided 585 informative markers, and 23 SSRs proved useful for identifying linkage groups (LGs). A simplex QTL allele was found on LGV of Stirling close to marker STM3179, which was associated with early maturity, short plants, and susceptibility to blight and explained 54.7, 26.5, 26.3, and 17.5% of the variation for maturity, height, tuber blight, and foliage blight. When the residuals from the regressions of foliage and tuber blight on maturity were analyzed, there was no significant effect of a QTL on LGV, but a duplex QTL allele for resistance was found on LGIV of Stirling, which explained 30.7 and 13.6% of the variation for foliage and tuber blight on an additive model. Partial dominance for resistance explained even more of the variation, up to 37.2% for foliage blight. A major gene for blight resistance in Stirling was also mapped to LGXI."
+      },
+      {
+        "pmid": "27663684",
+        "pmcid": "PMC5362683",
+        "doi": "10.1111/pbi.12641",
+        "title": "Identification and characterization of a fusarium head blight resistance gene TaACT in wheat QTL-2DL.",
+        "year": "2017",
+        "journal": null,
+        "isOpenAccess": "Y",
+        "citedByCount": 61,
+        "abstract": "Fusarium head blight (FHB) resistance in wheat is considered to be polygenic in nature. Cell wall fortification is one of the best resistance mechanisms in wheat against Fusarium graminearum which causes FHB. Metabolomics approach in our study led to the identification of a wide array of resistance-related (RR) metabolites, among which hydroxycinnamic acid amides (HCAAs), such as coumaroylagmatine and coumaroylputrescine, were the highest fold change RR metabolites in the rachis of a resistant near-isogenic line (NIL-R) upon F.\u00a0graminearum infection. Placement of these metabolites in the secondary metabolic pathway led to the identification of a gene encoding agmatine coumaroyl transferase, herein referred to as TaACT, as a candidate gene. Based on wheat survey sequence, TaACT was located within a FHB quantitative trait loci on chromosome 2DL (FHB QTL-2DL) between the flanking markers WMC245 and GWM608. Phylogenetic analysis suggested that TaACT shared closest phylogenetic relationship with an ACT ortholog in barley. Sequence analysis of TaACT in resistant and susceptible NILs, with contrasting levels of resistance to FHB, led to the identification of several single nucleotide polymorphisms (SNPs) and two inversions that may be important for gene function. Further, a role for TaACT in FHB resistance was functionally validated by virus-induced gene silencing (VIGS) in wheat NIL-R and based on complementation studies in Arabidopsis with act mutant background. The disease severity, fungal biomass and RR metabolite analysis confirmed TaACT as an important gene in wheat FHB QTL-2DL, conferring resistance to F.\u00a0graminearum."
+      },
+      {
+        "pmid": "30996524",
+        "pmcid": "PMC6435203",
+        "doi": "10.1007/s10658-018-1430-y",
+        "title": "Reduced efficacy of fluazinam against <i>Phytophthora infestans</i> in the Netherlands.",
+        "year": "2018",
+        "journal": null,
+        "isOpenAccess": "Y",
+        "citedByCount": 51,
+        "abstract": "<i>Phytophthora infestans</i> is the causal organism of potato late blight, the most important disease in potato, the second most important arable crop in Europe. The <i>P. infestans</i> population in Europe is well known for its sudden changes in composition. Currently it is composed of a wide variety of genotypes, some of which are dominant clonal lines while others are rare or even unique to a year or location. Fungicides play a crucial role in the integrated control of late blight. Since its introduction in the Netherlands in 1992, fluazinam has been used in late blight control strategies in ware and starch potatoes. It has a broad spectrum of activity and is effective against a range of diseases including potato late blight. Fluazinam interrupts the pathogen cell's energy production process by an uncoupling effect on oxidative phosphorylation. It is considered to have a low resistance risk. Until recently, reduced efficacy against fluazinam was not detected in <i>P. infestans</i> surveys in Europe. In this paper we present the finding of a new clonal lineage (EU_33_A2) of <i>P. infestans</i> in the Netherlands and the reduced efficacy of fluazinam to control one of the EU_33_A2 isolates in field experiments carried out in 2011 and 2015 under high disease pressure. The potential effects of this finding on practical late blight control strategies are discussed."
+      },
+      {
+        "pmid": "26997489",
+        "pmcid": "PMC5043462",
+        "doi": "10.1111/pbi.12562",
+        "title": "The knock-down of the expression of MdMLO19 reduces susceptibility to powdery mildew (Podosphaera leucotricha) in apple (Malus domestica).",
+        "year": "2016",
+        "journal": null,
+        "isOpenAccess": "Y",
+        "citedByCount": 45,
+        "abstract": "Varieties resistant to powdery mildew (PM; caused by Podosphaera leucotricha) are a major component of sustainable apple production. Resistance can be achieved by knocking-out susceptibility S-genes to be singled out among members of the MLO (Mildew Locus O) gene family. Candidates are MLO S-genes of phylogenetic clade V up-regulated upon PM inoculation, such as MdMLO11 and 19 (clade V) and MdMLO18 (clade VII). We report the knock-down through RNA interference of MdMLO11 and 19, as well as the complementation of resistance with MdMLO18 in the Arabidopsis thaliana triple mlo mutant Atmlo2/6/12. The knock-down of MdMLO19 reduced PM disease severity by 75%, whereas the knock-down of MdMLO11, alone or in combination with MdMLO19, did not result in any reduction or additional reduction of susceptibility compared with MdMLO19 alone. The test in A.\u00a0thaliana excluded a role for MdMLO18 in PM susceptibility. Cell wall appositions (papillae) were present in both PM-resistant and PM-susceptible plants, but were larger in resistant lines. No obvious negative phenotype was observed in plants with mlo genes knocked down. Apparently, MdMLO19 plays the pivotal role in apple PM susceptibility and its knock-down induces a very significant level of resistance."
+      },
+      {
+        "pmid": "21877150",
+        "pmcid": "PMC3214258",
+        "doi": "10.1007/s00122-011-1670-0",
+        "title": "Mapping of the S. demissum late blight resistance gene R8 to a new locus on chromosome IX.",
+        "year": "2011",
+        "journal": null,
+        "isOpenAccess": "Y",
+        "citedByCount": 45,
+        "abstract": "The use of resistant varieties is an important tool in the management of late blight, which threatens potato production worldwide. Clone MaR8 from the Mastenbroek differential set has strong resistance to Phytophthora infestans, the causal agent of late blight. The F1 progeny of a cross between the susceptible cultivar Concurrent and MaR8 were assessed for late blight resistance in field trials inoculated with an incompatible P. infestans isolate. A 1:1 segregation of resistance and susceptibility was observed, indicating that the resistance gene referred to as R8, is present in simplex in the tetraploid MaR8 clone. NBS profiling and successive marker sequence comparison to the potato and tomato genome draft sequences, suggested that the R8 gene is located on the long arm of chromosome IX and not on the short arm of chromosome XI as was suggested previously. Analysis of SSR, CAPS and SCAR markers confirmed that R8 was on the distal end of the long arm of chromosome IX. R gene cluster directed profiling markers CDP(Sw5)4 and CDP(Sw5)5 flanked the R8 gene at the distal end (1\u00a0cM). CDP(Tm2)1-1, CDP(Tm2)1-2 and CDP(Tm2)2 flanked the R8 gene on the proximal side (2\u00a0cM). An additional co-segregating marker (CDP(Hero)3) was found, which will be useful for marker assisted breeding and map based cloning of R8."
+      }
+    ],
+    "(\"Magnaporthe oryzae\" OR \"rice blast\" OR \"Xanthomonas oryzae": [
+      {
+        "pmid": "22866179",
+        "pmcid": "PMC3398977",
+        "doi": "10.1371/journal.pone.0040695",
+        "title": "Integrated metabolo-proteomic approach to decipher the mechanisms by which wheat QTL (Fhb1) contributes to resistance against Fusarium graminearum.",
+        "year": "2012",
+        "journal": null,
+        "isOpenAccess": "Y",
+        "citedByCount": 194,
+        "abstract": "<h4>Background</h4>Resistance in plants to pathogen attack can be qualitative or quantitative. For the latter, hundreds of quantitative trait loci (QTLs) have been identified, but the mechanisms of resistance are largely unknown. Integrated non-target metabolomics and proteomics, using high resolution hybrid mass spectrometry, were applied to identify the mechanisms of resistance governed by the fusarium head blight resistance locus, Fhb1, in the near isogenic lines derived from wheat genotype Nyubai.<h4>Findings</h4>The metabolomic and proteomic profiles were compared between the near isogenic lines (NIL) with resistant and susceptible alleles of Fhb1 upon F. graminearum or mock-inoculation. The resistance-related metabolites and proteins identified were mapped to metabolic pathways. Metabolites of the shunt phenylpropanoid pathway such as hydroxycinnamic acid amides, phenolic glucosides and flavonoids were induced only in the resistant NIL, or induced at higher abundances in resistant than in susceptible NIL, following pathogen inoculation. The identities of these metabolites were confirmed, with fragmentation patterns, using the high resolution LC-LTQ-Orbitrap. Concurrently, the enzymes of phenylpropanoid biosynthesis such as cinnamyl alcohol dehydrogenase, caffeoyl-CoA O-methyltransferase, caffeic acid O-methyltransferase, flavonoid O-methyltransferase, agmatine coumaroyltransferase and peroxidase were also up-regulated. Increased cell wall thickening due to deposition of hydroxycinnamic acid amides and flavonoids was confirmed by histo-chemical localization of the metabolites using confocal microscopy.<h4>Conclusion</h4>The present study demonstrates that the resistance in Fhb1 derived from the wheat genotype Nyubai is mainly associated with cell wall thickening du"
+      },
+      {
+        "pmid": "28529517",
+        "pmcid": "PMC5418358",
+        "doi": "10.3389/fpls.2017.00701",
+        "title": "Role of Silicon on Plant-Pathogen Interactions.",
+        "year": "2017",
+        "journal": null,
+        "isOpenAccess": "Y",
+        "citedByCount": 156,
+        "abstract": "Although silicon (Si) is not recognized as an essential element for general higher plants, it has beneficial effects on the growth and production of a wide range of plant species. Si is known to effectively mitigate various environmental stresses and enhance plant resistance against both fungal and bacterial pathogens. In this review, the effects of Si on plant-pathogen interactions are analyzed, mainly on physical, biochemical, and molecular aspects. In most cases, the Si-induced biochemical/molecular resistance during plant-pathogen interactions were dominated as joint resistance, involving activating defense-related enzymes activates, stimulating antimicrobial compound production, regulating the complex network of signal pathways, and activating of the expression of defense-related genes. The most previous studies described an independent process, however, the whole plant resistances were rarely considered, especially the interaction of different process in higher plants. Si can act as a modulator influencing plant defense responses and interacting with key components of plant stress signaling systems leading to induced resistance. Priming of plant defense responses, alterations in phytohormone homeostasis, and networking by defense signaling components are all potential mechanisms involved in Si-triggered resistance responses. This review summarizes the roles of Si in plant-microbe interactions, evaluates the potential for improving plant resistance by modifying Si fertilizer inputs, and highlights future research concerning the role of Si in agriculture."
+      },
+      {
+        "pmid": "22699502",
+        "pmcid": "PMC3396514",
+        "doi": "10.1073/pnas.1208003109",
+        "title": "High-throughput genomic sequencing of cassava bacterial blight strains identifies conserved effectors to target for durable resistance.",
+        "year": "2012",
+        "journal": null,
+        "isOpenAccess": "N",
+        "citedByCount": 100,
+        "abstract": "Cassava bacterial blight (CBB), incited by Xanthomonas axonopodis pv. manihotis (Xam), is the most important bacterial disease of cassava, a staple food source for millions of people in developing countries. Here we present a widely applicable strategy for elucidating the virulence components of a pathogen population. We report Illumina-based draft genomes for 65 Xam strains and deduce the phylogenetic relatedness of Xam across the areas where cassava is grown. Using an extensive database of effector proteins from animal and plant pathogens, we identify the effector repertoire for each sequenced strain and use a comparative sequence analysis to deduce the least polymorphic of the conserved effectors. These highly conserved effectors have been maintained over 11 countries, three continents, and 70 y of evolution and as such represent ideal targets for developing resistance strategies."
+      },
+      {
+        "pmid": "24399175",
+        "pmcid": "PMC3935564",
+        "doi": "10.1093/jxb/ert452",
+        "title": "A trade off between mlo resistance to powdery mildew and increased susceptibility of barley to a newly important disease, Ramularia leaf spot.",
+        "year": "2014",
+        "journal": null,
+        "isOpenAccess": "Y",
+        "citedByCount": 87,
+        "abstract": "Ramularia leaf spot (RLS), caused by the fungus Ramularia collo-cygni, is a serious, recently emerged disease of barley in Europe and other temperate regions. This study investigated the trade off between strong resistance to powdery mildew conferred by mlo mutant alleles and increased susceptibility to RLS. In field trials and seedling tests, the presence of mlo alleles increased severity of RLS. Genetic analysis of a doubled-haploid population identified one quantitative trait locus for susceptibility to RLS, colocalizing with the mlo-11 allele for mildew resistance. The effect of mlo-11 on RLS severity was environmentally sensitive. Analysis of near-isogenic lines of different mlo mutations in various genetic backgrounds confirmed that mlo alleles increased RLS severity in seedlings and adult plants. For mlo resistance to mildew to be fully effective, the genes ROR1 and ROR2 are required. RLS symptoms were significantly reduced on mlo-5 ror double mutants but fungal DNA levels remained as high as in mlo-5 single mutants, implying that ror alleles modify the transition of the fungus from endophytism to necrotrophy. These results indicate that the widespread use of mlo resistance to control mildew may have inadvertently stimulated the emergence of RLS as a major disease of barley."
+      },
+      {
+        "pmid": "25346281",
+        "pmcid": "PMC6638373",
+        "doi": "10.1111/mpp.12213",
+        "title": "Silicon-mediated resistance of Arabidopsis against powdery mildew involves mechanisms other than the salicylic acid (SA)-dependent defence pathway.",
+        "year": "2015",
+        "journal": null,
+        "isOpenAccess": "N",
+        "citedByCount": 82,
+        "abstract": "On absorption by plants, silicon (Si) offers protection against many fungal pathogens, including powdery mildews. The mechanisms by which Si exerts its prophylactic role remain enigmatic, although a prevailing hypothesis suggests that Si positively influences priming. Attempts to decipher Si properties have been limited to plants able to absorb Si, which excludes the model plant Arabidopsis because it lacks Si influx transporters. In this work, we were able to engineer Arabidopsis plants with an Si transporter from wheat (TaLsi1) and to exploit mutants (pad4 and sid2) deficient in salicylic acid (SA)-dependent defence responses to study their phenotypic response and changes in defence expression against Golovinomyces cichoracearum (Gc) following Si treatment. Our results showed that TaLsi1 plants contained significantly more Si and were significantly more resistant to Gc infection than control plants when treated with Si, the first such demonstration in a plant transformed with a heterologous Si transporter. The resistant plants accumulated higher levels of SA and expressed higher levels of transcripts encoding defence genes, thus suggesting a role for Si in the process. However, TaLsi1 pad4 and TaLsi1 sid2 plants were also more resistant to Gc than were pad4 and sid2 plants following Si treatment. Analysis of the resistant phenotypes revealed a significantly reduced production of SA and expression of defence genes comparable with susceptible controls. These results indicate that Si contributes to Arabidopsis defence priming following pathogen infection, but highlight that Si will confer protection even when priming is altered. We conclude that Si-mediated protection involves mechanisms other than SA-dependent defence responses."
+      },
+      {
+        "pmid": "33188025",
+        "pmcid": "PMC7673761",
+        "doi": "10.1126/sciadv.abc4516",
+        "title": "Repeated gain and loss of a single gene modulates the evolution of vascular plant pathogen lifestyles.",
+        "year": "2020",
+        "journal": null,
+        "isOpenAccess": "Y",
+        "citedByCount": 71,
+        "abstract": "Vascular plant pathogens travel long distances through host veins, leading to life-threatening, systemic infections. In contrast, nonvascular pathogens remain restricted to infection sites, triggering localized symptom development. The contrasting features of vascular and nonvascular diseases suggest distinct etiologies, but the basis for each remains unclear. Here, we show that the hydrolase CbsA acts as a phenotypic switch between vascular and nonvascular plant pathogenesis. <i>cbsA</i> was enriched in genomes of vascular phytopathogenic bacteria in the family Xanthomonadaceae and absent in most nonvascular species. CbsA expression allowed nonvascular <i>Xanthomonas</i> to cause vascular blight, while <i>cbsA</i> mutagenesis resulted in reduction of vascular or enhanced nonvascular symptom development. Phylogenetic hypothesis testing further revealed that <i>cbsA</i> was lost in multiple nonvascular lineages and more recently gained by some vascular subgroups, suggesting that vascular pathogenesis is ancestral. Our results overall demonstrate how the gain and loss of single loci can facilitate the evolution of complex ecological traits."
+      },
+      {
+        "pmid": "27734576",
+        "pmcid": "PMC5362690",
+        "doi": "10.1111/pbi.12647",
+        "title": "The durable wheat disease resistance gene Lr34 confers common rust and northern corn leaf blight resistance in maize.",
+        "year": "2017",
+        "journal": null,
+        "isOpenAccess": "Y",
+        "citedByCount": 63,
+        "abstract": "Maize (corn) is one of the most widely grown cereal crops globally. Fungal diseases of maize cause significant economic damage by reducing maize yields and by increasing input costs for disease management. The most sustainable control of maize diseases is through the release and planting of maize cultivars with durable disease resistance. The wheat gene Lr34 provides durable and partial field resistance against multiple fungal diseases of wheat, including three wheat rust pathogens and wheat powdery mildew. Because of its unique qualities, Lr34 became a cornerstone in many wheat disease resistance programmes. The Lr34 resistance is encoded by a rare variant of an ATP-binding cassette (ABC) transporter that evolved after wheat domestication. An Lr34-like disease resistance phenotype has not been reported in other cereal species, including maize. Here, we transformed the Lr34 resistance gene into the maize hybrid Hi-II. Lr34-expressing maize plants showed increased resistance against the biotrophic fungal disease common rust and the hemi-biotrophic disease northern corn leaf blight. Furthermore, the Lr34-expressing maize plants developed a late leaf tip necrosis phenotype, without negative impact on plant growth. With this and previous reports, it could be shown that Lr34 is effective against various biotrophic and hemi-biotrophic diseases that collectively parasitize all major cereal crop species."
+      },
+      {
+        "pmid": "30459830",
+        "pmcid": "PMC6231482",
+        "doi": "10.1111/eva.12681",
+        "title": "Mosaics, mixtures, rotations or pyramiding: What is the optimal strategy to deploy major gene resistance?",
+        "year": "2018",
+        "journal": null,
+        "isOpenAccess": "Y",
+        "citedByCount": 49,
+        "abstract": "Once deployed uniformly in the field, genetically controlled plant resistance is often quickly overcome by pathogens, resulting in dramatic losses. Several strategies have been proposed to constrain the evolutionary potential of pathogens and thus increase resistance durability. These strategies can be classified into four categories, depending on whether resistance sources are varied across time (rotations) or combined in space in the same cultivar (pyramiding), in different cultivars within a field (cultivar mixtures) or among fields (mosaics). Despite their potential to differentially affect both pathogen epidemiology and evolution, to date the four categories of deployment strategies have never been directly compared together within a single theoretical or experimental framework, with regard to efficiency (ability to reduce disease impact) and durability (ability to limit pathogen evolution and delay resistance breakdown). Here, we used a spatially explicit stochastic demogenetic model, implemented in the R package <i>landsepi</i>, to assess the epidemiological and evolutionary outcomes of these deployment strategies when two major resistance genes are present. We varied parameters related to pathogen evolutionary potential (mutation probability and associated fitness costs) and landscape organization (mostly the relative proportion of each cultivar in the landscape and levels of spatial or temporal aggregation). Our results, broadly focused on qualitative resistance to rust fungi of cereal crops, show that evolutionary and epidemiological control are not necessarily correlated and that no deployment strategy is universally optimal. Pyramiding two major genes offered the highest durability, but at high mutation probabilities, mosaics, mixtures and rotations can perf"
+      }
+    ],
+    "(\"Phakopsora pachyrhizi\" OR \"soybean rust\") AND (\"AUDPC\" OR ": [
+      {
+        "pmid": "28983305",
+        "pmcid": "PMC5613161",
+        "doi": "10.3389/fpls.2017.01626",
+        "title": "Genetic Architecture of Charcoal Rot (<i>Macrophomina phaseolina</i>) Resistance in Soybean Revealed Using a Diverse Panel.",
+        "year": "2017",
+        "journal": null,
+        "isOpenAccess": "Y",
+        "citedByCount": 48,
+        "abstract": "Charcoal rot (CR) disease caused by <i>Macrophomina phaseolina</i> is responsible for significant yield losses in soybean production. Among the methods available for controlling this disease, breeding for resistance is the most promising. Progress in breeding efforts has been slow due to the insufficient information available on the genetic mechanisms related to resistance. Genome-wide association studies (GWAS) enable unraveling the genetic architecture of resistance and identification of causal genes. The aims of this study were to identify new sources of resistance to CR in a collection of 459 diverse plant introductions from the USDA Soybean Germplasm Core Collection using field and greenhouse screenings, and to conduct GWAS to identify candidate genes and associated molecular markers. New sources for CR resistance were identified from both field and greenhouse screening from maturity groups I, II, and III. Five significant single nucleotide polymorphism (SNP) and putative candidate genes related to abiotic and biotic stress responses are reported from the field screening; while greenhouse screening revealed eight loci associated with eight candidate gene families, all associated with functions controlling plant defense response. No overlap of markers or genes was observed between field and greenhouse screenings suggesting a complex molecular mechanism underlying resistance to CR in soybean with varied response to different environments; but our findings provide useful information for advancing breeding for CR resistance as well as the genetic mechanism of resistance."
+      },
+      {
+        "pmid": "30764186",
+        "pmcid": null,
+        "doi": "10.1094/pdis-93-3-0243",
+        "title": "Effect of Fungicide and Timing of Application on Soybean Rust Severity and Yield.",
+        "year": "2009",
+        "journal": null,
+        "isOpenAccess": "N",
+        "citedByCount": 33,
+        "abstract": "Soybean rust, caused by Phakopsora pachyrhizi, is a devastating foliar disease of soybean that may cause significant yield losses if not managed by well-timed fungicide applications. To determine the effect of fungicide timing on soybean rust severity and soybean yield, field trials were completed in Paraguay (four locations), the United States (two locations), and Zimbabwe (one location) from 2005 to 2006. Treatments at each location included applications of tebuconazole, pyraclostrobin, or a combination of azoxystrobin + propiconazole, and in some locations pyraclostrobin + tebuconazole at the following soybean growth stages (GS): (i) GS R1 (beginning flowering), (ii) GS R3 (beginning pod), (iii) GS R5 (beginning seed), (iv) GS R1 + R3, (v) GS R3 + R5, and (vi) GS R1 + R3 + R5. Soybean yields from plots treated with fungicides were 16 to 114% greater than yields from no fungicide control plots in four locations in Paraguay, 12 to 55% greater in two locations in the United States, and 31% greater in Zimbabwe. In all locations, rust severity measured over time as area under the disease progress curve (AUDPC) was negatively correlated (r = -0.3, P < 0.0001) to yield. The effectiveness of any given treatment (timing of application and product applied) was often dependent on when rust was first detected and the intensity of its development. For example, when soybean rust was first observed before GS R3 (two locations in Paraguay), the plants in plots treated with a fungicide at GS R1 had the lowest AUPDC values and highest yields. When soybean rust was first observed after GS R3, plants treated with a fungicide at GS R3 and/or GS R5 had the lowest AUDPC values and highest yields with a few exceptions."
+      },
+      {
+        "pmid": "38274768",
+        "pmcid": "PMC10808435",
+        "doi": "10.3389/fmicb.2023.1304205",
+        "title": "Understanding <i>Phakopsora pachyrhizi</i> in soybean: comprehensive insights, threats, and interventions from the Asian perspective.",
+        "year": "2023",
+        "journal": null,
+        "isOpenAccess": "Y",
+        "citedByCount": 18,
+        "abstract": "Soybean (<i>Glycine max</i> L.) is an important crop in Asia, accounting for 17% of global soybean cultivation. However, this crop faces formidable challenges from the devastating foliar disease, Asian Soybean Rust (ASR), caused by <i>Phakopsora pachyrhizi</i>, a biotrophic fungus with a broad host range, causing substantial yield losses (10-100%) in Asia. This comprehensive review consolidates knowledge on ASR, encompassing its impact, historical perspectives, genetic diversity, epidemic drivers, early detection, risk assessment, and sustainable management strategies of ASR in the region. ASR has expanded globally from Asia, reaching Africa and Americas, driven by wind-dispersed urediniospores. Genetic diversity studies reveal the complexity of <i>P. pachyrhizi</i>, with distinct populations exhibiting varying virulence patterns. Factors affecting ASR epidemics in Asia include host susceptibility, landscape connectivity, climate, and environmental conditions. Understanding the interplay of these factors is essential for early intervention and control of ASR in soybean fields. Effectively managing ASR can exploit the utilization of diverse intervention strategies, encompassing disease forecasting, automated early detection, disease resistance, fungicide application, and biological control. A pivotal aspect of successful, sustainable disease management lies in reducing the ASR pathogen virulence and preventing it from developing fungicide resistance, while the highpoint of effectiveness in disease control is attained through a synergistic approach, integrating various strategies. In summary, this comprehensive review provides insights into multifaceted approaches that contribute to the development of sustainable and economically impactful soybean production in the face o"
+      },
+      {
+        "pmid": "35736440",
+        "pmcid": "PMC9227527",
+        "doi": "10.3390/metabo12060507",
+        "title": "New Approaches to Manage Asian Soybean Rust (<i>Phakopsora pachyrhizi</i>) Using <i>Trichoderma</i> spp. or Their Antifungal Secondary Metabolites.",
+        "year": "2022",
+        "journal": null,
+        "isOpenAccess": "Y",
+        "citedByCount": 16,
+        "abstract": "Attempts have been made to determine the <i>in vitro</i> and <i>in planta</i> suppressive potential of particular <i>Trichoderma</i> strains (T16 and T23) and their secondary metabolites (SMs) against Asian soybean rust (ASR) incited by <i>Phakopsora pachyrhizi</i>. Aside from the previously identified SMs 6-pentyl-\u03b1-pyrone (6PAP) and viridiofungin A (VFA), the chemical structures of harzianic acid (HA), iso-harzianic acid (iso-HA), and harzianolide (HZL) were characterized in this study. Our results indicate that exposure of urediospores to 200 ppm 6PAP completely inhibits germination. A slightly higher dosage (250 ppm) of HZL and VFA reduces germination by 53.7% and 44%, respectively. Germ tube elongation seems more sensitive to 6PAP than urediospore germination. On detached leaves, application of conidia of T16 and T23 results in 81.4% and 74.3% protection, respectively. Likewise, 200 ppm 6PAP recorded the highest ASR suppression (98%), followed by HZL (78%) and HA (69%). Treatment of undetached leaves with 6PAP, HA, or HZL reduces ASR severity by 84.2%, 65.8%, and 50.4%, respectively. Disease reduction on the next, untreated trifoliate by T23 (53%), T16 (41%), HZL (42%), and 6PAP (32%) suggests a translocation or systemic activity of the SMs and their producers. To our knowledge, this study provides the first proof for controlling ASR using antifungal SMs of <i>Trichoderma</i>. Our findings strongly recommend the integration of these innovative metabolites, particularly 6PAP and/or their producers in ASR management strategies."
+      },
+      {
+        "pmid": "37605206",
+        "pmcid": "PMC10440949",
+        "doi": "10.1186/s13007-023-01069-z",
+        "title": "RGB image-based method for phenotyping rust disease progress in pea leaves using R.",
+        "year": "2023",
+        "journal": null,
+        "isOpenAccess": "Y",
+        "citedByCount": 10,
+        "abstract": "<h4>Background</h4>Rust is a damaging disease affecting vital crops, including pea, and identifying highly resistant genotypes remains a challenge. Accurate measurement of infection levels in large germplasm collections is crucial for finding new resistance sources. Current evaluation methods rely on visual estimation of disease severity and infection type under field or controlled conditions. While they identify some resistance sources, they are error-prone and time-consuming. An image analysis system proves useful, providing an easy-to-use and affordable way to quickly count and measure rust-induced pustules on pea samples. This study aimed to develop an automated image analysis pipeline for accurately calculating rust disease progression parameters under controlled conditions, ensuring reliable data collection.<h4>Results</h4>A highly efficient and automatic image-based method for assessing rust disease in pea leaves was developed using R. The method's optimization and validation involved testing different segmentation indices and image resolutions on 600 pea leaflets with rust symptoms. The approach allows automatic estimation of parameters like pustule number, pustule size, leaf area, and percentage of pustule coverage. It reconstructs time series data for each leaf and integrates daily estimates into disease progression parameters, including latency period and area under the disease progression curve. Significant variation in disease responses was observed between genotypes using both visual ratings and image-based analysis. Among assessed segmentation indices, the Normalized Green Red Difference Index (NGRDI) proved fastest, analysing 600 leaflets at 60% resolution in 62\u00a0s with parallel processing. Lin's concordance correlation coefficient between image-based and"
+      },
+      {
+        "pmid": "39472763",
+        "pmcid": "PMC11628884",
+        "doi": "10.1002/tpg2.20510",
+        "title": "Genome-wide association study uncovers pea candidate genes and metabolic pathways involved in rust resistance.",
+        "year": "2024",
+        "journal": null,
+        "isOpenAccess": "Y",
+        "citedByCount": 9,
+        "abstract": "Pea (Pisum sativum L.) is an important temperate legume crop providing plant-based proteins for food and feed worldwide. Pea yield can be limited by several biotic stresses, among which rust represents a major limiting factor in many temperate and subtropical regions. Some efforts have been made to assess the natural variation in pea resistance to rust, but its efficient exploitation in breeding is limited since the resistance loci identified so far are scarce and their responsible gene(s) unknown. To overcome this knowledge gap, a comprehensive genome-wide association study (GWAS) has been performed on pea rust, caused by Uromyces pisi, to uncover genetic loci associated with resistance. Utilizing a diverse collection of 320 pea accessions, we evaluated phenotypic responses to two rust isolates using both traditional methods and advanced image-based phenotyping. We detected 95 significant trait-marker associations using a set of 26,045 Diversity Arrays Technology-sequencing polymorphic markers. Our in silico analysis identified 62 candidate genes putatively involved in rust resistance, grouped into different functional categories such as gene expression regulation, vesicle trafficking, cell wall biosynthesis, and hormonal signaling. This research highlights the potential of GWAS to identify molecular markers associated with resistance and candidate genes against pea rust, offering new targets for precision breeding. By integrating our findings into current breeding programs, we can facilitate the development of pea varieties with improved resistance to rust, contributing to sustainable agricultural practices and food security. This study sets the stage for future functional genomic analyses and the application of genomic selection approaches to enhance disease resistan"
+      },
+      {
+        "pmid": "29946326",
+        "pmcid": "PMC6006009",
+        "doi": "10.3389/fpls.2018.00763",
+        "title": "Elicitor-Based Biostimulant PSP1 Protects Soybean Against Late Season Diseases in Field Trials.",
+        "year": "2018",
+        "journal": null,
+        "isOpenAccess": "Y",
+        "citedByCount": 9,
+        "abstract": "Currently, fungicide application in soybean production accounts for an important amount of global pesticide use, and it is therefore most desirable to find new healthier and more environmental friendly alternatives for the phytosanitary management in this crop. In this study, we present convincing evidence for effective induction of disease protection by the agricultural biostimulant PSP1, a formulation based on the plant-defense eliciting activity of the fungal protease AsES (<i>Acremonium strictum</i> elicitor subtilisin), in multiple field trials in Argentina. PSP1 was shown to combine well with commercial spray adjuvants, an insecticide, a herbicide and fungicides used in Argentinian soybean production without losing any defense-inducing activity, indicating an easy and efficient adaptability to conventional soybean production and disease management in the region. Results from multiple soybean field trials conducted with different elite genotypes at several locations during two consecutive growing seasons, showed that PSP1 is able to induce an enhanced pathogen defense which effectively reduced late season disease (LSD) development in field-grown soybean. This defense response seems to be broad-range as disease development was clearly reduced for at least three different fungi causing LSDs in soybean (<i>Septoria glycines, Cercospora kikuchii</i> and <i>Cercospora sojina</i>). It was noteworthy that application of PSP1 in soybean alone gave a similar protection against fungal diseases as compared to the commercial fungicides included in the field trials and that PSP1 applied together with a fungicide at reproductive stages enhanced disease protection and significantly increased grain yields. PSP1 is the first example of an elicitor-based strategy in order to efficie"
+      },
+      {
+        "pmid": null,
+        "pmcid": null,
+        "doi": "10.1111/ppa.12883",
+        "title": "Fungicide sensitivity and monocyclic parameters related to the Phakopsora pachyrhizi\u2013soybean pathosystem from organic and conventional soybean production systems",
+        "year": "2018",
+        "journal": null,
+        "isOpenAccess": "N",
+        "citedByCount": 8,
+        "abstract": "The failure of chemical control of soybean rust has been related to the selection of less sensitive isolates, and the infection capacity of such isolates could have implications for the management of the disease. The aims of the present study were to compare the sensitivity to tebuconazole and azoxystrobin and the monocycle of soybean rust using isolates of Phakopsora pachyrhizi from two soybean fields with different production systems (organic and conventional) in 2012/13 and 2013/14 seasons, and to monitor mutations in the CYP51 gene. To assess the sensitivity to tebuconazole and azoxystrobin, detached leaf tests and in\u00a0vitro germination, respectively, were used. To evaluate the monocycle, detached leaves were inoculated with a urediniospore suspension and evaluated daily by counting the number of uredia. The occurrence of the mutations in CYP51 was investigated by a pyrosequencing assay. In both 2012/13 and 2013/14 seasons, the EC\u2085\u2080 to tebuconazole was lower for the population from the organic system (0.41 and 0.10\u00a0\u03bcg\u00a0mL\u207b\u00b9, respectively) compared to the conventional system (1.60 and 4.44\u00a0\u03bcg\u00a0mL\u207b\u00b9, respectively), while the EC\u2085\u2080 to azoxystrobin was similar for both populations. The lower sensitivity to tebuconazole and azoxystrobin was associated with F120L\u00a0+\u00a0Y131H mutations in CYP51, and the F129L mutation in CYTB, respectively. The monomolecular model fitted to monocycle data and parameters related to the maximum asymptote and the AUDPC were superior for organic than the conventional system."
+      }
+    ],
+    "(\"Alternaria solani\" OR \"early blight\") AND (\"AUDPC\" OR \"app": [
+      {
+        "pmid": "29487574",
+        "pmcid": "PMC5816801",
+        "doi": "10.3389/fmicb.2018.00143",
+        "title": "Versatile Antagonistic Activities of Soil-Borne <i>Bacillus</i> spp. and <i>Pseudomonas</i> spp. against <i>Phytophthora infestans</i> and Other Potato Pathogens.",
+        "year": "2018",
+        "journal": null,
+        "isOpenAccess": "Y",
+        "citedByCount": 75,
+        "abstract": "The world potato is facing major economic losses due to disease pressure and environmental concerns regarding pesticides use. This work aims at addressing these two issues by isolating indigenous bacteria that can be integrated into pest management strategies. More than 2,800 strains of <i>Bacillus</i>-like and <i>Pseudomonas</i>-like were isolated from several soils and substrates associated with potato agro-systems in Belgium. Screenings for antagonistic activities against the potato pathogens <i>Alternaria solani, Fusarium solani</i> (BCCM-MUCL 5492), <i>Pectobacterium carotovorum</i> (ATCC 15713), <i>Phytophthora infestans</i> (CRA-W10022) and <i>Rhizoctonia solani</i> (BCCM-MUCL 51929) were performed, allowing the selection of 52 <i>Bacillus</i> spp. and eight <i>Pseudomonas</i> spp. displaying growth inhibition of at least 50% under <i>in vitro</i> conditions, particularly against <i>P. infestans</i>. All 60 bacterial isolates were identified based on 16S rRNA gene sequencing and further characterized for the production of potential bio-active secondary metabolites. The antagonistic activities displayed by the selected strains indicated that versatile metabolites can be produced by the strains. For instance, the detection of genes involved bacilysin biosynthesis was correlated with the strong antagonism of <i>Bacillus pumilus</i> strains toward <i>P. infestans</i>, whereas the production of both bio-surfactants and siderophores might explain the high antagonistic activities against late blight. Greenhouse assays with potato plants were performed with the most effective strains (seven <i>Bacillus</i> spp. and four <i>Pseudomonas</i> spp.) in order to evaluate their <i>in vivo</i> antagonistic effect against <i>P. infestans</i>. Based on these results, four strains "
+      },
+      {
+        "pmid": "28934121",
+        "pmcid": "PMC5666701",
+        "doi": "10.3390/ijms18102019",
+        "title": "Current Status of Early Blight Resistance in Tomato: An Update.",
+        "year": "2017",
+        "journal": null,
+        "isOpenAccess": "Y",
+        "citedByCount": 70,
+        "abstract": "Early blight (EB) is one of the dreadful diseases of tomato caused by several species of <i>Alternaria</i> including <i>Alternaria linariae</i> (which includes <i>A. solani</i> and <i>A. tomatophila</i>), as well as <i>A. alternata.</i> In some instances, annual economic yield losses due to EB have been estimated at 79%. <i>Alternaria</i> are known only to reproduce asexually, but a highly-virulent isolate has the potential to overcome existing resistance genes. Currently, cultural practices and fungicide applications are employed for the management of EB due to the lack of strong resistant cultivars. Resistance sources have been identified in wild species of tomato; some breeding lines and cultivars with moderate resistance have been developed through conventional breeding methods. Polygenic inheritance of EB resistance, insufficient resistance in cultivated species and the association of EB resistance with undesirable horticultural traits have thwarted the effective breeding of EB resistance in tomato. Several quantitative trait loci (QTL) conferring EB resistance have been detected in the populations derived from different wild species including <i>Solanum habrochaites</i>, <i>Solanum arcanum</i> and <i>S. pimpinellifolium</i>, but none of them could be used in EB resistance breeding due to low individual QTL effects. Pyramiding of those QTLs would provide strong resistance. More research is needed to identify additional sources of useful resistance, to incorporate resistant QTLs into breeding lines through marker-assisted selection (MAS) and to develop resistant cultivars with desirable horticultural traits including high yielding potential and early maturity. This paper will review the current understanding of causal agents of EB of tomato, resistance genetics and "
+      },
+      {
+        "pmid": "34436201",
+        "pmcid": "PMC8400885",
+        "doi": "10.3390/jof7080663",
+        "title": "Benzoic Acid and Its Hydroxylated Derivatives Suppress Early Blight of Tomato (&lt;i&gt;Alternaria solani&lt;/i&gt;) via the Induction of Salicylic Acid Biosynthesis and Enzymatic and Nonenzymatic Antioxidant Defense Machinery.",
+        "year": "2021",
+        "journal": null,
+        "isOpenAccess": "Y",
+        "citedByCount": 37,
+        "abstract": "Tomato early blight, caused by <i>Alternaria solani</i>, is a destructive foliar fungal disease. Herein, the potential defensive roles of benzoic acid (BA) and two of its hydroxylated derivatives, <i>\u03c1</i>-hydroxybenzoic acid (HBA), and protocatechuic acid (PCA) against <i>A. solani</i> were investigated. All tested compounds showed strong dose-dependent fungistatic activity against <i>A. solani</i> and significantly reduced the disease development. Benzoic acid, and its hydroxylated derivatives, enhanced vegetative growth and yield traits. Moreover, BA and its derivatives induce the activation of enzymatic (<i>POX</i>, <i>PPO</i>, <i>CAT</i>, <i>SlAPX</i>s, and <i>SlSODs</i>) and non-enzymatic (phenolics, flavonoids, and carotenoids) antioxidant defense machinery to maintain reactive oxygen species (ROS) homeostasis within infected leaves. Additionally, BA and its hydroxylated derivatives induce the accumulation of salicylic acid (SA) and its biosynthetic genes including isochorismate synthase (<i>SlICS</i>), aldehyde oxidases (<i>SlAO1</i> and <i>SlAO2</i>), and phenylalanine ammonia-lyases (<i>SlPAL1</i>, <i>SlPAL2</i>, <i>SlPAL3</i>, <i>SlPAL5</i>, and <i>SlPAL6</i>). Higher SA levels were associated with upregulation of pathogenesis-related proteins (<i>SlPR-1</i>, <i>SlPR1a2</i>, <i>SlPRB1-2</i>, <i>SlPR4</i>, <i>SlPR5</i>, <i>SlPR6</i>), nonexpressor of pathogenesis-related protein 1 (<i>SlNPR1</i>), and salicylic acid-binding protein (<i>SlSABP2</i>). These findings outline the potential application of BA and its hydroxylated derivatives as a sustainable alternative control strategy for early blight disease and also deciphering the physiological and biochemical mechanisms behind their protective role."
+      },
+      {
+        "pmid": "12582599",
+        "pmcid": null,
+        "doi": "10.1007/s00122-002-0870-z",
+        "title": "Identification of QTLs for early blight ( Alternaria solani) resistance in tomato using backcross populations of a Lycopersicon esculentum x L. hirsutum cross.",
+        "year": "2002",
+        "journal": null,
+        "isOpenAccess": "N",
+        "citedByCount": 37,
+        "abstract": "Most commercial cultivars of tomato, Lycopersicon esculentum Mill., are susceptible to early blight (EB), a devastating fungal ( Alternaria solani Sorauer) disease of tomato in the northern and eastern parts of the U.S. and elsewhere in the world. The disease causes plant defoliation, which reduces yield and fruit quality, and contributes to significant crop loss. Sources of resistance have been identified within related wild species of tomato. The purpose of this study was to identify and validate quantitative trait loci (QTLs) for EB resistance in backcross populations of a cross between a susceptible tomato breeding line (NC84173; maternal and recurrent parent) and a resistant Lycopersicon hirsutum Humb. and Bonpl. accession (PI126445). Sixteen hundred BC(1) plants were grown to maturity in a field in 1998. Plants that were self-incompatible, indeterminant in growth habit, and/or extremely late in maturity, were discarded in order to eliminate confounding effects of these factors on disease evaluation, QTL mapping, and future breeding research. The remaining 145 plants (referred to as the BC(1) population) were genotyped for 141 restriction fragment length polymorphism (RFLP) markers and 23 resistance gene analogs (RGAs), and a genetic linkage map was constructed. BC(1) plants were evaluated for disease symptoms throughout the season, and the area under the disease progress curve (AUDPC) and the final percent defoliation (disease severity) were determined for each plant. BC(1) plants were self-pollinated and produced BC(1)S(1) seed. The BC(1)S(1) population, consisting of 145 BC(1)S(1) families, was grown and evaluated for disease symptoms in replicated field trials in two subsequent years (1999 and 2000) and AUDPC and/or final percent defoliation were determined for"
+      },
+      {
+        "pmid": "38974188",
+        "pmcid": "PMC11224679",
+        "doi": "10.1093/hr/uhae130",
+        "title": "CRISPR/Cas9 genome editing of potato <i>St</i>DMR6-1 results in plants less affected by different stress conditions.",
+        "year": "2024",
+        "journal": null,
+        "isOpenAccess": "Y",
+        "citedByCount": 27,
+        "abstract": "Potato is the third most important food crop, but cultivation is challenged by numerous diseases and adverse abiotic conditions. To combat diseases, frequent fungicide application is common. Knocking out susceptibility genes by genome editing could be a durable option to increase resistance. <i>DMR6</i> has been described as a susceptibility gene in several crops, based on data that indicates increased resistance upon interruption of the gene function. In potato, <i>Stdmr6-1</i> mutants have been described to have increased resistance against the late blight pathogen <i>Phytophthora infestans</i> in controlled conditions. Here, we present field evaluations of CRISPR/Cas9 mutants, in a location with a complex population of <i>P. infestans</i>, during four consecutive years that indicate increased resistance to late blight without any trade-off in terms of yield penalty or tuber quality. Furthermore, studies of potato tubers from the field trials indicated increased resistance to common scab, and the mutant lines exhibit increased resistance to early blight pathogen <i>Alternaria solani</i> in controlled conditions. Early blight and common scab are problematic targets in potato resistance breeding, as resistance genes are very scarce. The described broad-spectrum resistance of <i>Stdmr6-1</i> mutants may further extend to some abiotic stress conditions. In controlled experiments of either drought simulation or salinity, <i>Stdmr6-1</i> mutant plants are less affected than the background cultivar. Together, these results demonstrate the prospect of the <i>Stdmr6-1</i> mutants as a useful tool in future sustainable potato cultivation without any apparent trade-offs."
+      },
+      {
+        "pmid": "33538396",
+        "pmcid": "PMC8451811",
+        "doi": "10.1002/ps.6320",
+        "title": "Review: Holistic pest management against early blight disease towards sustainable agriculture.",
+        "year": "2021",
+        "journal": null,
+        "isOpenAccess": "Y",
+        "citedByCount": 25,
+        "abstract": "Alternaria species are well-known aggressive pathogens that are widespread globally and warmer temperatures caused by climate change might increase their abundance more drastically. Early blight (EB) disease, caused mainly by Alternaria solani, and brown spot, caused by Alternaria alternata, are major concerns in potato, tomato and eggplant production. The development of EB is strongly linked to varieties, crop development stages, environmental factors, cultivation and field management. Several forecasting models for pesticide application to control EB were created in the last century and more recent scientific advances have included modern breeding technology to detect resistant genes and precision agriculture with hyperspectral sensors to pinpoint damage locations on plants. This paper presents an overview of the EB disease and provides an evaluation of recent scientific advances to control the disease. First of all, we describe the outline of this disease, encompassing biological cycles of the Alternaria genus, favorite climate and soil conditions as well as resistant plant species. Second, versatile management practices to minimize the effect of this pathogen at field level are discussed, covering their limitations and pitfalls. A better understanding of the underlying factors of this disease and the potential of novel research can contribute to implementing integrated pest management systems for an ecofriendly farming system. \u00a9 2021 The Authors. Pest Management Science published by John Wiley & Sons Ltd on behalf of Society of Chemical Industry."
+      },
+      {
+        "pmid": "32523589",
+        "pmcid": "PMC7261899",
+        "doi": "10.3389/fpls.2020.00602",
+        "title": "Common Mycorrhizal Network Induced JA/ET Genes Expression in Healthy Potato Plants Connected to Potato Plants Infected by <i>Phytophthora infestans</i>.",
+        "year": "2020",
+        "journal": null,
+        "isOpenAccess": "Y",
+        "citedByCount": 25,
+        "abstract": "Most plants are connected belowground via common mycorrhizal networks (CMNs). In their presence, the transmission of warning signals from diseased to uninfected plants has been reported. However, current studies have all been conducted in pots making it difficult to discriminate direct from indirect contribution of hyphae to the transmission of the signals. Here, we conducted an <i>in vitro</i> study with potato plantlets connected by a CMN of the arbuscular mycorrhizal fungus <i>Rhizophagus irregularis</i>. The plantlets were grown in physically separated compartments and their connection ensured only by the CMN. The donor potato plantlets were infected by <i>Phytophthora infestans</i> and defense genes analyzed 24, 48 and 120 h post-infection (hpi) in the uninfected receiver potato plantlets. Twenty-four hpi by the pathogen, <i>PAL</i>, <i>PR-1b</i>, <i>ERF3</i>, and <i>LOX</i> genes were significantly upregulated, whereas no significant transcript variation was noticed 48 and 120 hpi. The exact nature of the warning signals remains unknown but was not associated to microorganisms other than the AMF or to diffusion mechanisms through the growth medium or induced by volatile compounds. The defense response appeared to be transitory and associated with the jasmonic acid or ethylene pathway. These findings demonstrate the direct involvement of hyphae in the transmission of warning signals from diseased to uninfected potato plantlets and their indubitable role in providing a route for activating defense responses in uninfected plants."
+      },
+      {
+        "pmid": "30832028",
+        "pmcid": null,
+        "doi": "10.1094/pdis.2000.84.9.967",
+        "title": "Comparison of Field, Greenhouse, and Detached-Leaflet Evaluations of Tomato Germ Plasm for Early Blight Resistance.",
+        "year": "2000",
+        "journal": null,
+        "isOpenAccess": "N",
+        "citedByCount": 21,
+        "abstract": "Twenty-nine tomato genotypes (cultivars, breeding lines, and plant introductions), representing three Lycopersicon species, were evaluated for resistance to early blight (EB) caused by the fungus Alternaria solani. Evaluations were conducted in replicated trials in multiple years under field and greenhouse conditions (with whole plants) and in growth chamber (with detached leaflets). In the field experiments, plants were evaluated for disease symptoms, and area under the disease progress curve (AUDPC) and final percent defoliation were determined. In the greenhouse experiments, plants were evaluated for percent defoliation following spray-inoculation with isolates of A. solani. In the growth chamber experiments, lesion radius, rate of lesion expansion, and final disease severity were determined for individual detached leaflets inoculated with isolates of A. solani. There were significant differences among genotypes in their response to A. solani infection in the field, greenhouse, and growth chamber experiments. In the field and greenhouse experiments, disease response varied from near-complete resistance in some accessions of the wild tomato species L. hirsutum (e.g., PI126445 and LA2099) to complete susceptibility in tomato cultivar New Yorker and breeding line NC84173. The previously developed EB-resistant breeding lines 88B231, 89B21, C1943, NCEBR-1, NCEBR-2, NCEBR-5, NCEBR-6, NC24E, and NC39E exhibited more resistance than New Yorker and NC84173. Field and greenhouse results were comparable across replications and years, and there were great correspondences (r \u22480.71, P < 0.01) between field and greenhouse resistance across genotypes. In contrast, results from the detached-leaflet assays were inconsistent across experiments and not correlated with either greenhouse "
+      }
+    ],
+    "(\"Venturia inaequalis\" OR \"apple scab\" OR \"Plasmopara vitico": [
+      {
+        "pmid": "28529517",
+        "pmcid": "PMC5418358",
+        "doi": "10.3389/fpls.2017.00701",
+        "title": "Role of Silicon on Plant-Pathogen Interactions.",
+        "year": "2017",
+        "journal": null,
+        "isOpenAccess": "Y",
+        "citedByCount": 156,
+        "abstract": "Although silicon (Si) is not recognized as an essential element for general higher plants, it has beneficial effects on the growth and production of a wide range of plant species. Si is known to effectively mitigate various environmental stresses and enhance plant resistance against both fungal and bacterial pathogens. In this review, the effects of Si on plant-pathogen interactions are analyzed, mainly on physical, biochemical, and molecular aspects. In most cases, the Si-induced biochemical/molecular resistance during plant-pathogen interactions were dominated as joint resistance, involving activating defense-related enzymes activates, stimulating antimicrobial compound production, regulating the complex network of signal pathways, and activating of the expression of defense-related genes. The most previous studies described an independent process, however, the whole plant resistances were rarely considered, especially the interaction of different process in higher plants. Si can act as a modulator influencing plant defense responses and interacting with key components of plant stress signaling systems leading to induced resistance. Priming of plant defense responses, alterations in phytohormone homeostasis, and networking by defense signaling components are all potential mechanisms involved in Si-triggered resistance responses. This review summarizes the roles of Si in plant-microbe interactions, evaluates the potential for improving plant resistance by modifying Si fertilizer inputs, and highlights future research concerning the role of Si in agriculture."
+      },
+      {
+        "pmid": "26635735",
+        "pmcid": "PMC4644931",
+        "doi": "10.3389/fmicb.2015.01243",
+        "title": "Diversity and Activity of Lysobacter Species from Disease Suppressive Soils.",
+        "year": "2015",
+        "journal": null,
+        "isOpenAccess": "Y",
+        "citedByCount": 100,
+        "abstract": "The genus Lysobacter includes several species that produce a range of extracellular enzymes and other metabolites with activity against bacteria, fungi, oomycetes, and nematodes. Lysobacter species were found to be more abundant in soil suppressive against the fungal root pathogen Rhizoctonia solani, but their actual role in disease suppression is still unclear. Here, the antifungal and plant growth-promoting activities of 18 Lysobacter strains, including 11 strains from Rhizoctonia-suppressive soils, were studied both in vitro and in vivo. Based on 16S rRNA sequencing, the Lysobacter strains from the Rhizoctonia-suppressive soil belonged to the four species Lysobacter antibioticus, Lysobacter capsici, Lysobacter enzymogenes, and Lysobacter gummosus. Most strains showed strong in vitro activity against R. solani and several other pathogens, including Pythium ultimum, Aspergillus niger, Fusarium oxysporum, and Xanthomonas campestris. When the Lysobacter strains were introduced into soil, however, no significant and consistent suppression of R. solani damping-off disease of sugar beet and cauliflower was observed. Subsequent bioassays further revealed that none of the Lysobacter strains was able to promote growth of sugar beet, cauliflower, onion, and Arabidopsis thaliana, either directly or via volatile compounds. The lack of in vivo activity is most likely attributed to poor colonization of the rhizosphere by the introduced Lysobacter strains. In conclusion, our results demonstrated that Lysobacter species have strong antagonistic activities against a range of pathogens, making them an important source for putative new enzymes and antimicrobial compounds. However, their potential role in R. solani disease suppressive soil could not be confirmed. In-depth omics'-based an"
+      },
+      {
+        "pmid": "27390621",
+        "pmcid": "PMC4935963",
+        "doi": "10.1038/hortres.2016.16",
+        "title": "Knockdown of MLO genes reduces susceptibility to powdery mildew in grapevine.",
+        "year": "2016",
+        "journal": null,
+        "isOpenAccess": "Y",
+        "citedByCount": 92,
+        "abstract": "Erysiphe necator is the causal agent of powdery mildew (PM), one of the most destructive diseases of grapevine. PM is controlled by sulfur-based and synthetic fungicides, which every year are dispersed into the environment. This is why PM-resistant varieties should become a priority for sustainable grapevine and wine production. PM resistance can be achieved in other crops by knocking out susceptibility S-genes, such as those residing at genetic loci known as MLO (Mildew Locus O). All MLO S-genes of dicots belong to the phylogenetic clade V, including grapevine genes VvMLO7, 11 and 13, which are upregulated during PM infection, and VvMLO6, which is not upregulated. Before adopting a gene-editing approach to knockout candidate S-genes, the evidence that loss of function of MLO genes can reduce PM susceptibility is necessary. This paper reports the knockdown through RNA interference of VvMLO6, 7, 11 and 13. The knockdown of VvMLO6, 11 and 13 did not decrease PM severity, whereas the knockdown of VvMLO7 in combination with VvMLO6 and VvMLO11 reduced PM severity up to 77%. The knockdown of VvMLO7 and VvMLO6 seemed to be important for PM resistance, whereas a role for VvMLO11 does not seem likely. Cell wall appositions (papillae) were present in both resistant and susceptible lines in response to PM attack. Thirteen genes involved in defense were less upregulated in infected mlo plants, highlighting the early mlo-dependent disruption of PM invasion."
+      },
+      {
+        "pmid": "26417019",
+        "pmcid": "PMC4765800",
+        "doi": "10.1093/jxb/erv434",
+        "title": "Transcription factor StWRKY1 regulates phenylpropanoid metabolites conferring late blight resistance in potato.",
+        "year": "2015",
+        "journal": null,
+        "isOpenAccess": "Y",
+        "citedByCount": 89,
+        "abstract": "Quantitative resistance is polygenically controlled and durable, but the underlying molecular and biochemical mechanisms are poorly understood. Secondary cell wall thickening is a critical process in quantitative resistance, regulated by transcriptional networks. This paper provides compelling evidence on the functionality of StWRKY1 transcription factor, in a compatible interaction of potato-Phytophthora infestans, to extend our knowledge on the regulation of the metabolic pathway genes leading to strengthening the secondary cell wall. A metabolomics approach was used to identify resistance-related metabolites belonging to the phenylpropanoid pathway and their biosynthetic genes regulated by StWRKY1. The StWRKY1 gene in resistant potato was silenced to decipher its role in the regulation of phenylpropanoid pathway genes to strengthen the secondary cell wall. Sequencing of the promoter region of StWRKY1 in susceptible genotypes revealed the absence of heat shock elements (HSEs). Simultaneous induction of both the heat shock protein (sHSP17.8) and StWRKY1 following pathogen invasion enables functioning of the latter to interact with the HSE present in the resistant StWRKY1 promoter region. EMSA and luciferase transient expression assays further revealed direct binding of StWRKY1 to promoters of hydroxycinnamic acid amide (HCAA) biosynthetic genes encoding 4-coumarate:CoA ligase and tyramine hydroxycinnamoyl transferase. Silencing of the StWRKY1 gene was associated with signs of reduced late blight resistance by significantly increasing the pathogen biomass and decreasing the abundance of HCAAs. This study provides convincing evidence on the role of StWRKY1 in the regulation of downstream genes to biosynthesize HCAAs, which are deposited to reinforce secondary cell walls."
+      },
+      {
+        "pmid": null,
+        "pmcid": null,
+        "doi": "10.1111/j.1365-2486.2009.01978.x",
+        "title": "Elevated atmospheric carbon dioxide and ozone alter soybean diseases at SoyFACE",
+        "year": "2010",
+        "journal": null,
+        "isOpenAccess": "N",
+        "citedByCount": 55,
+        "abstract": "Human driven changes in the Earth's atmospheric composition are likely to alter plant disease in the future. We evaluated the effects of elevated carbon dioxide (CO\u2082) and ozone (O\u2083) on three economically important soybean diseases (downy mildew, Septoria brown spot and sudden death syndrome-SDS) under natural field conditions at the soybean free air concentration enrichment (SoyFACE) facility. Disease incidence and/or severity were quantified from 2005 to 2007 using visual surveys and digital image analysis, and changes were related to microclimatic variability and to structural and chemical changes in soybean host plants. Changes in atmospheric composition altered disease expression, but responses of the three pathosystems varied considerably. Elevated CO\u2082 alone or in combination with O\u2083 significantly reduced downy mildew disease severity (measured as area under the disease progress curve-AUDPC) by 39-66% across the 3 years of the study. In contrast, elevated CO\u2082 alone or in combination with O\u2083 significantly increased brown spot severity in all 3 years, but the increase was small in magnitude. When brown spot severity was assessed in relation to differences in canopy height induced by the atmospheric treatments, disease severity increased under combined elevated CO\u2082 and O\u2083 treatment in only one of the 3 years. The atmospheric treatments had no effect on the incidence of SDS or brown spot throughout the study. Higher precipitation during the 2006 growing season was associated with increased AUDPC severity across all treatments by 2.7 and 1.4 times for downy mildew and brown spot, respectively, compared with drought conditions in 2005. In the 2 years with similar precipitation, the higher daily temperatures in the late spring of 2007 were associated with increased severi"
+      },
+      {
+        "pmid": "24770723",
+        "pmcid": "PMC4000203",
+        "doi": "10.1371/journal.pone.0093192",
+        "title": "Inhibition of fungal plant pathogens by synergistic action of chito-oligosaccharides and commercially available fungicides.",
+        "year": "2014",
+        "journal": null,
+        "isOpenAccess": "Y",
+        "citedByCount": 46,
+        "abstract": "Chitosan is a linear heteropolymer consisting of \u03b2 1,4-linked N-acetyl-D-glucosamine (GlcNAc) and D-glucosamine (GlcN). We have compared the antifungal activity of chitosan with DPn (average degree of polymerization) 206 and FA (fraction of acetylation) 0.15 and of enzymatically produced chito-oligosaccharides (CHOS) of different DPn alone and in combination with commercially available synthetic fungicides, against Botrytis cinerea, the causative agent of gray mold in numerous fruit and vegetable crops. CHOS with DPn in the range of 15-40 had the greatest anti-fungal activity. The combination of CHOS and low dosages of synthetic fungicides showed synergistic effects on antifungal activity in both in vitro and in vivo assays. Our study shows that CHOS enhance the activity of commercially available fungicides. Thus, addition of CHOS, available as a nontoxic byproduct of the shellfish industry, may reduce the amounts of fungicides that are needed to control plant diseases."
+      },
+      {
+        "pmid": "26997489",
+        "pmcid": "PMC5043462",
+        "doi": "10.1111/pbi.12562",
+        "title": "The knock-down of the expression of MdMLO19 reduces susceptibility to powdery mildew (Podosphaera leucotricha) in apple (Malus domestica).",
+        "year": "2016",
+        "journal": null,
+        "isOpenAccess": "Y",
+        "citedByCount": 45,
+        "abstract": "Varieties resistant to powdery mildew (PM; caused by Podosphaera leucotricha) are a major component of sustainable apple production. Resistance can be achieved by knocking-out susceptibility S-genes to be singled out among members of the MLO (Mildew Locus O) gene family. Candidates are MLO S-genes of phylogenetic clade V up-regulated upon PM inoculation, such as MdMLO11 and 19 (clade V) and MdMLO18 (clade VII). We report the knock-down through RNA interference of MdMLO11 and 19, as well as the complementation of resistance with MdMLO18 in the Arabidopsis thaliana triple mlo mutant Atmlo2/6/12. The knock-down of MdMLO19 reduced PM disease severity by 75%, whereas the knock-down of MdMLO11, alone or in combination with MdMLO19, did not result in any reduction or additional reduction of susceptibility compared with MdMLO19 alone. The test in A.\u00a0thaliana excluded a role for MdMLO18 in PM susceptibility. Cell wall appositions (papillae) were present in both PM-resistant and PM-susceptible plants, but were larger in resistant lines. No obvious negative phenotype was observed in plants with mlo genes knocked down. Apparently, MdMLO19 plays the pivotal role in apple PM susceptibility and its knock-down induces a very significant level of resistance."
+      },
+      {
+        "pmid": "35832231",
+        "pmcid": "PMC9271956",
+        "doi": "10.3389/fpls.2022.921074",
+        "title": "Blocked at the Stomatal Gate, a Key Step of Wheat <i>Stb16q</i>-Mediated Resistance to <i>Zymoseptoria tritici</i>.",
+        "year": "2022",
+        "journal": null,
+        "isOpenAccess": "Y",
+        "citedByCount": 36,
+        "abstract": "Septoria tritici blotch (STB), caused by the fungus <i>Zymoseptoria tritici</i>, is among the most threatening wheat diseases in Europe. Genetic resistance remains one of the main environmentally sustainable strategies to efficiently control STB. However, the molecular and physiological mechanisms underlying resistance are still unknown, limiting the implementation of knowledge-driven management strategies. Among the 22 known major resistance genes (<i>Stb</i>), the recently cloned <i>Stb16q</i> gene encodes a cysteine-rich receptor-like kinase conferring a full broad-spectrum resistance against <i>Z. tritici</i>. Here, we showed that an avirulent <i>Z. tritici</i> inoculated on <i>Stb16q</i> quasi near isogenic lines (NILs) either by infiltration into leaf tissues or by brush inoculation of wounded tissues partially bypasses <i>Stb16q</i>-mediated resistance. To understand this bypass, we monitored the infection of GFP-labeled avirulent and virulent isolates on <i>Stb16q</i> NILs, from germination to pycnidia formation. This quantitative cytological analysis revealed that 95% of the penetration attempts were unsuccessful in the <i>Stb16q</i> incompatible interaction, while almost all succeeded in compatible interactions. Infectious hyphae resulting from the few successful penetration events in the <i>Stb16q</i> incompatible interaction were arrested in the sub-stomatal cavity of the primary-infected stomata. These results indicate that <i>Stb16q</i>-mediated resistance mainly blocks the avirulent isolate during its stomatal penetration into wheat tissue. Analyses of stomatal aperture of the <i>Stb16q</i> NILs during infection revealed that <i>Stb16q</i> triggers a temporary stomatal closure in response to an avirulent isolate. Finally, we showed that infiltrating aviru"
+      }
+    ],
+    "(\"bacterial blight\" OR \"cotton\" OR \"groundnut\" OR \"cercospor": [
+      {
+        "pmid": "28529517",
+        "pmcid": "PMC5418358",
+        "doi": "10.3389/fpls.2017.00701",
+        "title": "Role of Silicon on Plant-Pathogen Interactions.",
+        "year": "2017",
+        "journal": null,
+        "isOpenAccess": "Y",
+        "citedByCount": 156,
+        "abstract": "Although silicon (Si) is not recognized as an essential element for general higher plants, it has beneficial effects on the growth and production of a wide range of plant species. Si is known to effectively mitigate various environmental stresses and enhance plant resistance against both fungal and bacterial pathogens. In this review, the effects of Si on plant-pathogen interactions are analyzed, mainly on physical, biochemical, and molecular aspects. In most cases, the Si-induced biochemical/molecular resistance during plant-pathogen interactions were dominated as joint resistance, involving activating defense-related enzymes activates, stimulating antimicrobial compound production, regulating the complex network of signal pathways, and activating of the expression of defense-related genes. The most previous studies described an independent process, however, the whole plant resistances were rarely considered, especially the interaction of different process in higher plants. Si can act as a modulator influencing plant defense responses and interacting with key components of plant stress signaling systems leading to induced resistance. Priming of plant defense responses, alterations in phytohormone homeostasis, and networking by defense signaling components are all potential mechanisms involved in Si-triggered resistance responses. This review summarizes the roles of Si in plant-microbe interactions, evaluates the potential for improving plant resistance by modifying Si fertilizer inputs, and highlights future research concerning the role of Si in agriculture."
+      },
+      {
+        "pmid": "22699502",
+        "pmcid": "PMC3396514",
+        "doi": "10.1073/pnas.1208003109",
+        "title": "High-throughput genomic sequencing of cassava bacterial blight strains identifies conserved effectors to target for durable resistance.",
+        "year": "2012",
+        "journal": null,
+        "isOpenAccess": "N",
+        "citedByCount": 100,
+        "abstract": "Cassava bacterial blight (CBB), incited by Xanthomonas axonopodis pv. manihotis (Xam), is the most important bacterial disease of cassava, a staple food source for millions of people in developing countries. Here we present a widely applicable strategy for elucidating the virulence components of a pathogen population. We report Illumina-based draft genomes for 65 Xam strains and deduce the phylogenetic relatedness of Xam across the areas where cassava is grown. Using an extensive database of effector proteins from animal and plant pathogens, we identify the effector repertoire for each sequenced strain and use a comparative sequence analysis to deduce the least polymorphic of the conserved effectors. These highly conserved effectors have been maintained over 11 countries, three continents, and 70 y of evolution and as such represent ideal targets for developing resistance strategies."
+      },
+      {
+        "pmid": "27232496",
+        "pmcid": "PMC4883744",
+        "doi": "10.1371/journal.pone.0155851",
+        "title": "Integrated Metabolo-Transcriptomics Reveals Fusarium Head Blight Candidate Resistance Genes in Wheat QTL-Fhb2.",
+        "year": "2016",
+        "journal": null,
+        "isOpenAccess": "Y",
+        "citedByCount": 83,
+        "abstract": "<h4>Background</h4>Fusarium head blight (FHB) caused by Fusarium graminearum not only causes severe losses in yield, but also reduces quality of wheat grain by accumulating mycotoxins. Breeding for host plant resistance is considered as the best strategy to manage FHB. Resistance in wheat to FHB is quantitative in nature, involving cumulative effects of many genes governing resistance. The poor understanding of genetics and lack of precise phenotyping has hindered the development of FHB resistant cultivars. Though more than 100 QTLs imparting FHB resistance have been reported, none discovered the specific genes localized within the QTL region, nor the underlying mechanisms of resistance.<h4>Findings</h4>In our study recombinant inbred lines (RILs) carrying resistant (R-RIL) and susceptible (S-RIL) alleles of QTL-Fhb2 were subjected to metabolome and transcriptome profiling to discover the candidate genes. Metabolome profiling detected a higher abundance of metabolites belonging to phenylpropanoid, lignin, glycerophospholipid, flavonoid, fatty acid, and terpenoid biosynthetic pathways in R-RIL than in S-RIL. Transcriptome analysis revealed up-regulation of several receptor kinases, transcription factors, signaling, mycotoxin detoxification and resistance related genes. The dissection of QTL-Fhb2 using flanking marker sequences, integrating metabolomic and transcriptomic datasets, identified 4-Coumarate: CoA ligase (4CL), callose synthase (CS), basic Helix Loop Helix (bHLH041) transcription factor, glutathione S-transferase (GST), ABC transporter-4 (ABC4) and cinnamyl alcohol dehydrogenase (CAD) as putative resistance genes localized within the QTL-Fhb2 region.<h4>Conclusion</h4>Some of the identified genes within the QTL region are associated with structural resistance t"
+      },
+      {
+        "pmid": "35053136",
+        "pmcid": "PMC8773043",
+        "doi": "10.3390/biology11010140",
+        "title": "Plant Growth-Promoting Activity of <i>Pseudomonas aeruginosa</i> FG106 and Its Ability to Act as a Biocontrol Agent against Potato, Tomato and Taro Pathogens.",
+        "year": "2022",
+        "journal": null,
+        "isOpenAccess": "Y",
+        "citedByCount": 72,
+        "abstract": "<i>P. aeruginosa</i> strain FG106 was isolated from the rhizosphere of tomato plants and identified through morphological analysis, 16S rRNA gene sequencing, and whole-genome sequencing. In vitro and in vivo experiments demonstrated that this strain could control several pathogens on tomato, potato, taro, and strawberry. Volatile and non-volatile metabolites produced by the strain are known to adversely affect the tested pathogens. FG106 showed clear antagonism against <i>Alternaria alternata</i>, <i>Botrytis cinerea</i>, <i>Clavibacter michiganensis</i> subsp. <i>michiganensis</i>, <i>Phytophthora colocasiae</i>, <i>P. infestans</i>, <i>Rhizoctonia solani</i>, and <i>Xanthomonas euvesicatoria</i> pv. <i>perforans</i>. FG106 produced proteases and lipases while also inducing high phosphate solubilization, producing siderophores, ammonia, indole acetic acid (IAA), and hydrogen cyanide (HCN) and forming biofilms that promote plant growth and facilitate biocontrol. Genome mining approaches showed that this strain harbors genes related to biocontrol and growth promotion. These results suggest that this bacterial strain provides good protection against pathogens of several agriculturally important plants via direct and indirect modes of action and could thus be a valuable bio-control agent."
+      },
+      {
+        "pmid": "33188025",
+        "pmcid": "PMC7673761",
+        "doi": "10.1126/sciadv.abc4516",
+        "title": "Repeated gain and loss of a single gene modulates the evolution of vascular plant pathogen lifestyles.",
+        "year": "2020",
+        "journal": null,
+        "isOpenAccess": "Y",
+        "citedByCount": 71,
+        "abstract": "Vascular plant pathogens travel long distances through host veins, leading to life-threatening, systemic infections. In contrast, nonvascular pathogens remain restricted to infection sites, triggering localized symptom development. The contrasting features of vascular and nonvascular diseases suggest distinct etiologies, but the basis for each remains unclear. Here, we show that the hydrolase CbsA acts as a phenotypic switch between vascular and nonvascular plant pathogenesis. <i>cbsA</i> was enriched in genomes of vascular phytopathogenic bacteria in the family Xanthomonadaceae and absent in most nonvascular species. CbsA expression allowed nonvascular <i>Xanthomonas</i> to cause vascular blight, while <i>cbsA</i> mutagenesis resulted in reduction of vascular or enhanced nonvascular symptom development. Phylogenetic hypothesis testing further revealed that <i>cbsA</i> was lost in multiple nonvascular lineages and more recently gained by some vascular subgroups, suggesting that vascular pathogenesis is ancestral. Our results overall demonstrate how the gain and loss of single loci can facilitate the evolution of complex ecological traits."
+      },
+      {
+        "pmid": "20447269",
+        "pmcid": "PMC6640466",
+        "doi": "10.1111/j.1364-3703.2009.00592.x",
+        "title": "Ethylene perception via ETR1 is required in Arabidopsis infection by Verticillium dahliae.",
+        "year": "2010",
+        "journal": null,
+        "isOpenAccess": "N",
+        "citedByCount": 58,
+        "abstract": "Vascular wilts caused by Verticillium spp. are very difficult to control and, as a result, are the cause of severe yield losses in a wide range of economically important crops. The responses of Arabidopsis thaliana mutant plants impaired in known pathogen response pathways were used to explore the components in defence against Verticillium dahliae. Analysis of the mutant responses revealed enhanced resistance in etr1-1[ethylene (ET) receptor mutant] plants, but not in salicylic acid-, jasmonic acid- or other ET-deficient mutants, indicating a crucial role of ETR1 in defence against this pathogen. Quantitative polymerase chain reaction analysis revealed that the decrease in symptom severity shown in etr1-1 plants was associated with significant reductions in the growth of the pathogen in the vascular tissues of the plants, suggesting that impaired perception of ET via ETR1 results in increased disease resistance. Furthermore, the activation and increased accumulation of the PR-1, PR-2, PR-5, GSTF12, GSTU16, CHI-1, CHI-2 and Myb75 genes, observed in etr1-1 plants after V. dahliae inoculation, indicate that the outcome of the induced defence response of etr1-1 plants seems to be dependent on a set of defence genes activated on pathogen attack."
+      },
+      {
+        "pmid": "28046054",
+        "pmcid": "PMC5207401",
+        "doi": "10.1371/journal.pone.0169133",
+        "title": "Primary and Secondary Yield Losses Caused by Pests and Diseases: Assessment and Modeling in Coffee.",
+        "year": "2017",
+        "journal": null,
+        "isOpenAccess": "Y",
+        "citedByCount": 56,
+        "abstract": "The assessment of crop yield losses is needed for the improvement of production systems that contribute to the incomes of rural families and food security worldwide. However, efforts to quantify yield losses and identify their causes are still limited, especially for perennial crops. Our objectives were to quantify primary yield losses (incurred in the current year of production) and secondary yield losses (resulting from negative impacts of the previous year) of coffee due to pests and diseases, and to identify the most important predictors of coffee yields and yield losses. We established an experimental coffee parcel with full-sun exposure that consisted of six treatments, which were defined as different sequences of pesticide applications. The trial lasted three years (2013-2015) and yield components, dead productive branches, and foliar pests and diseases were assessed as predictors of yield. First, we calculated yield losses by comparing actual yields of specific treatments with the estimated attainable yield obtained in plots which always had chemical protection. Second, we used structural equation modeling to identify the most important predictors. Results showed that pests and diseases led to high primary yield losses (26%) and even higher secondary yield losses (38%). We identified the fruiting nodes and the dead productive branches as the most important and useful predictors of yields and yield losses. These predictors could be added in existing mechanistic models of coffee, or can be used to develop new linear mixed models to estimate yield losses. Estimated yield losses can then be related to production factors to identify corrective actions that farmers can implement to reduce losses. The experimental and modeling approaches of this study could also be app"
+      },
+      {
+        "pmid": "23213135",
+        "pmcid": "PMC3528038",
+        "doi": "10.1093/jxb/ers337",
+        "title": "Natural diversity in the model legume Medicago truncatula allows identifying distinct genetic mechanisms conferring partial resistance to Verticillium wilt.",
+        "year": "2013",
+        "journal": null,
+        "isOpenAccess": "Y",
+        "citedByCount": 44,
+        "abstract": "Verticillium wilt is a major threat to alfalfa (Medicago sativa) and many other crops. The model legume Medicago truncatula was used as a host for studying resistance and susceptibility to Verticillium albo-atrum. In addition to presenting well-established genetic resources, this wild plant species enables to investigate biodiversity of the response to the pathogen and putative crosstalk between disease and symbiosis. Symptom scoring after root inoculation and modelling of disease curves allowed assessing susceptibility levels in recombinant lines of three crosses between susceptible and resistant lines, in a core collection of 32 lines, and in mutants affected in symbiosis with rhizobia. A GFP-expressing V. albo-atrum strain was used to study colonization of susceptible plants. Symptoms and colonization pattern in infected M. truncatula plants were typical of Verticillium wilt. Three distinct major quantitative trait loci were identified using a multicross, multisite design, suggesting that simple genetic mechanisms appear to control Verticillium wilt resistance in M. truncatula lines A17 and DZA45.5. The disease functional parameters varied largely in lines of the core collection. This biodiversity with regard to disease response encourages the development of association genetics and ecological approaches. Several mutants of the resistant line, impaired in different steps of rhizobial symbiosis, were affected in their response to V. albo-atrum, which suggests that mechanisms involved in the establishment of symbiosis or disease might have some common regulatory control points."
+      }
+    ]
+  }
+}

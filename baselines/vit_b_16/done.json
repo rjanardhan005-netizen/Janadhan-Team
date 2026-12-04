@@ -1,0 +1,18 @@
+{
+  "model_key": "vit_b_16",
+  "paper_name": "ViT-B/16",
+  "epochs_trained": 5,
+  "params_m": 85.882,
+  "trainable_parameters": 85881708,
+  "micro_batch": 32,
+  "accumulation": 1,
+  "t1_39_acc_pct": 96.971,
+  "t1_39_macro_f1_pct": 96.47,
+  "t2_108_acc_pct": 95.866,
+  "t2_108_macro_prec_pct": 90.042,
+  "t2_108_macro_rec_pct": 89.803,
+  "t2_108_macro_f1_pct": 89.465,
+  "latency_ms": 8.919,
+  "peak_gpu_mib": 3792.0,
+  "duration_s": 4983.9
+}

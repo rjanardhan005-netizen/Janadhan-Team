@@ -1,0 +1,11 @@
+suite,passed,failed,skipped,duration_sec,status,notes
+self_contained_gpu_full_suite,48,0,1,16.85,PASS,RUN_TESTS.bat in .venv_gpu
+self_contained_gpu_e2e_pipeline,6,0,0,7.83,PASS,13 crops + gateway + history + invalid inputs
+cpu_only_regression_suite,45,0,4,10.89,PASS,CPU-only .venv skips GPU-only E2E tests
+cvddm_real_heldout_rtx4050,6,0,0,7.29,PASS,Real held-out images + severity 0-4 + benchmark
+mcce_real_cpu,5,0,0,,PASS,Full/partial/missing/extreme env + observed_mask
+dpsm_real_cpu,5,0,0,,PASS,365-day stability + simplex/bounds + persistence caveat
+frontend_nextjs_build,35,0,0,,PASS,35/35 static pages generated
+playwright_e2e_browser_gpu,4,0,0,13.7,PASS,POST /api/pipeline/diagnose 200 OK + Axe AA
+playwright_e2e_browser_cpu,4,0,0,13.7,PASS,Graceful 503 handling when torch absent
+server_restart_reliability,2,0,0,,PASS,START_PHYTOSIM_REVIEW.bat / STOP_PHYTOSIM.bat x2

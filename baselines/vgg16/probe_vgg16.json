@@ -1,0 +1,48 @@
+{
+  "model": "vgg16",
+  "device": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+  "candidates": [
+    {
+      "micro_batch": 32,
+      "accumulation": 1,
+      "img_per_sec": 87.66,
+      "peak_vram_mib": 5038.0,
+      "safe": true
+    },
+    {
+      "micro_batch": 16,
+      "accumulation": 2,
+      "img_per_sec": 74.94,
+      "peak_vram_mib": 3802.0,
+      "safe": true
+    },
+    {
+      "micro_batch": 8,
+      "accumulation": 4,
+      "img_per_sec": 64.39,
+      "peak_vram_mib": 3452.0,
+      "safe": true
+    },
+    {
+      "micro_batch": 4,
+      "accumulation": 8,
+      "img_per_sec": 44.87,
+      "peak_vram_mib": 3298.0,
+      "safe": true
+    },
+    {
+      "micro_batch": 2,
+      "accumulation": 16,
+      "img_per_sec": 27.59,
+      "peak_vram_mib": 3198.0,
+      "safe": true
+    }
+  ],
+  "selected": {
+    "micro_batch": 32,
+    "accumulation": 1,
+    "img_per_sec": 87.66,
+    "peak_vram_mib": 5038.0,
+    "safe": true
+  }
+}

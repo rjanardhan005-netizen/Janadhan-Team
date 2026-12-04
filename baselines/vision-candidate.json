@@ -1,0 +1,20 @@
+{
+  "severity_mode": "grade",
+  "vision_size": 224,
+  "vision_batch": 4,
+  "context": 256,
+  "token_budget": 1024,
+  "vocab_size": 8192,
+  "width": 576,
+  "layers": 12,
+  "heads": 9,
+  "accumulation": 4,
+  "learning_rate": 0.0003,
+  "epochs": 8,
+  "patience": 2,
+  "checkpoint_blocks": true,
+  "seed": 417,
+  "decode_threads": 2,
+  "tf32": true,
+  "fused_adamw": true
+}

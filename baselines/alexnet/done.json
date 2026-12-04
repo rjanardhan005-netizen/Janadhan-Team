@@ -1,0 +1,18 @@
+{
+  "model_key": "alexnet",
+  "paper_name": "AlexNet",
+  "epochs_trained": 5,
+  "params_m": 57.446,
+  "trainable_parameters": 57446316,
+  "micro_batch": 32,
+  "accumulation": 1,
+  "t1_39_acc_pct": 93.42,
+  "t1_39_macro_f1_pct": 92.056,
+  "t2_108_acc_pct": 91.994,
+  "t2_108_macro_prec_pct": 82.482,
+  "t2_108_macro_rec_pct": 81.758,
+  "t2_108_macro_f1_pct": 80.973,
+  "latency_ms": 4.249,
+  "peak_gpu_mib": 1328.0,
+  "duration_s": 1251.3
+}

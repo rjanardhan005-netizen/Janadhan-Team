@@ -1,0 +1,226 @@
+{
+  "splits": {
+    "eval": {
+      "counts": {
+        "rows": 2711,
+        "multiturn_3plus_messages": 0,
+        "boxed_targets": 1075,
+        "rag_exact_user_query_hits": 0,
+        "duplicate_group_across_splits": 0,
+        "contains_url_in_target": 0,
+        "empty_target": 0
+      },
+      "sources": {
+        "KisanVaani/agriculture-qa-english-only": 154,
+        "talhakk/agriculture-qa": 1482,
+        "manifesta/verified-agronomy-17k": 1075
+      },
+      "styles": {
+        "unspecified": 2711
+      }
+    },
+    "val": {
+      "counts": {
+        "rows": 2710,
+        "multiturn_3plus_messages": 0,
+        "boxed_targets": 1084,
+        "rag_exact_user_query_hits": 0,
+        "duplicate_group_across_splits": 0,
+        "contains_url_in_target": 0,
+        "empty_target": 0
+      },
+      "sources": {
+        "KisanVaani/agriculture-qa-english-only": 145,
+        "talhakk/agriculture-qa": 1481,
+        "manifesta/verified-agronomy-17k": 1084
+      },
+      "styles": {
+        "unspecified": 2710
+      }
+    },
+    "train": {
+      "counts": {
+        "rows": 31522,
+        "multiturn_3plus_messages": 2925,
+        "boxed_targets": 11244,
+        "rag_exact_user_query_hits": 0,
+        "duplicate_group_across_splits": 0,
+        "contains_url_in_target": 24,
+        "empty_target": 0,
+        "heldout_exact_prompt_rows": 0
+      },
+      "sources": {
+        "KisanVaani/agriculture-qa-english-only": 1726,
+        "talhakk/agriculture-qa": 15496,
+        "manifesta/verified-agronomy-17k": 11244,
+        "UC IPM (UC ANR)": 1695,
+        "Europe PMC / Peer-Reviewed Journal": 456,
+        "Zenodo Empirical Field Archive (zenodo_6520484_leaf_intensity)": 1,
+        "Zenodo Empirical Field Archive (zenodo_6520484_leaf_freq)": 1,
+        "Zenodo Empirical Field Archive (zenodo_5011313_corn_fungicide)": 2,
+        "FAO Plant Production and Protection": 4,
+        "Zenodo Empirical Field Archive (zenodo_15077508_downy_mildew)": 1,
+        "Zenodo Empirical Field Archive (zenodo_15077508_powdery_mildew)": 1,
+        "University of Georgia Cooperative Extension": 88,
+        "Clemson Cooperative Extension HGIC": 302,
+        "Zenodo Empirical Field Archive (zenodo_6352735)": 1,
+        "Zenodo Empirical Field Archive (zenodo_5521310_potato_rpi_1to8dpi)": 1,
+        "CGIAR IRRI Rice Knowledge Bank": 200,
+        "Zenodo Empirical Field Archive (zenodo_15081264_soybean_rust)": 1,
+        "Zenodo Empirical Field Archive (zenodo_4976364_soybean_rust_ril)": 1,
+        "Cornell University Cooperative Extension": 298,
+        "PhytoSim Safety & Grounding Policy": 3
+      },
+      "styles": {
+        "unspecified": 31522
+      }
+    }
+  },
+  "distinct_training_answers": 29348,
+  "sample": [
+    [
+      "sft_0030381",
+      "manifesta/verified-agronomy-17k",
+      "variable costs are 1090 per hectare and the crop sells for 155 per tonne. what yield do you need just to cover variable costs?",
+      "Breakeven yield = variable cost / price = 1090 / 155 = 7.03 t/ha.\n\nThe final answer is $\\boxed{7.03 t/ha}$.\n\nAnswer: 7.03 t/ha"
+    ],
+    [
+      "sft_0017588",
+      "talhakk/agriculture-qa",
+      "query regarding a calf and a cow",
+      "provide colostrum to the calf for at least four days .give ecbolics to the motheer to remove uterine content . give antibiotic course to dam . normal saline sos . give anthalmintic to calf and dam after three month"
+    ],
+    [
+      "sft_0032642",
+      "manifesta/verified-agronomy-17k",
+      "you want 180,000 established winter wheat plants per hectare. thousand-kernel weight is 6.6 g, germination 94% and expected field emergence ",
+      "Establishment = 94% x 85% = 79.9% of seeds sown.\nSeeds to sow = 180,000 / 0.799 = 225,282 seeds/ha.\nA thousand-kernel weight of 6.6 g means one seed weighs 6.6/1000 g.\nRate = 225,282 x 6.6 / 1000 / 1000 = 1.49 kg/ha.\nChe"
+    ],
+    [
+      "sft_0019627",
+      "talhakk/agriculture-qa",
+      "asking that he want to start mix farming.",
+      "reply: mixed farming is best and profitable. farm shed should built in east-west direction, sunshine willbe available from morning to evening. medicine and vaccination should be done in proper time."
+    ],
+    [
+      "sft_0000368",
+      "KisanVaani/agriculture-qa-english-only",
+      "name ways how farmers can manage breeding and reproduction of livestock.",
+      "artificial insemination, natural breeding methods, and careful management of breeding cycles."
+    ],
+    [
+      "sft_v2_mt_tomato_41",
+      "Cornell University Cooperative Extension",
+      "explain it in more detail with source citation.",
+      "These lesions enlarge and within a few days, become covered with a white, cottony fungal growth and sclerotia (see below)."
+    ],
+    [
+      "sft_0031807",
+      "manifesta/verified-agronomy-17k",
+      "your sprayer runs 2.21 l/min per nozzle at 8 km/h with nozzles 0.5 m apart. the label rate is 3.62 l/ha and the tank holds 800 l. what is th",
+      "Output L/ha = (L/min x 600) / (km/h x nozzle spacing in m).\n= (2.21 x 600) / (8 x 0.5) = 331.5 L/ha.\nOne tank covers 800 / 331.5 = 2.41 ha.\nProduct per tank = 3.62 x 2.41 = 8.74 L.\n\nThe final answer is $\\boxed{331.5 L/ha"
+    ],
+    [
+      "sft_0027671",
+      "manifesta/verified-agronomy-17k",
+      "a weigh wagon shows 4,550 lb of corn from one acre at 23.6% moisture. what is the yield in bushels per acre at the 15.5% standard?",
+      "Dry matter is conserved, so weight at 15.5% = 4,550 x (100 - 23.6) / (100 - 15.5)\n= 4,550 x 76.4 / 84.5 = 4,113.85 lb.\nCorn is 56 lb per bushel, so yield = 4,113.85 / 56 = 73.46 bu/ac.\n\nThe final answer is $\\boxed{73.46 "
+    ],
+    [
+      "sft_0003712",
+      "talhakk/agriculture-qa",
+      "asking about the insects problem in potato",
+      "application of atom @ 2ml per litre opf water"
+    ],
+    [
+      "sft_0012953",
+      "talhakk/agriculture-qa",
+      "asking to control mosaic of ghost chilli",
+      "adviced to spray rogor @ 2ml per litre of water"
+    ],
+    [
+      "sft_0027935",
+      "manifesta/verified-agronomy-17k",
+      "a weigh wagon shows 5,675 lb of corn from one acre at 26.0% moisture. what is the yield in bushels per acre at the 15.5% standard?",
+      "Dry matter is conserved, so weight at 15.5% = 5,675 x (100 - 26.0) / (100 - 15.5)\n= 5,675 x 74 / 84.5 = 4,969.82 lb.\nCorn is 56 lb per bushel, so yield = 4,969.82 / 56 = 88.75 bu/ac.\n\nThe final answer is $\\boxed{88.75 bu"
+    ],
+    [
+      "sft_0024262",
+      "manifesta/verified-agronomy-17k",
+      "a weigh wagon shows 5,375 lb of corn from one acre at 21.1% moisture. what is the yield in bushels per acre at the 15.5% standard?",
+      "Dry matter is conserved, so weight at 15.5% = 5,375 x (100 - 21.1) / (100 - 15.5)\n= 5,375 x 78.9 / 84.5 = 5,018.79 lb.\nCorn is 56 lb per bushel, so yield = 5,018.79 / 56 = 89.62 bu/ac.\n\nThe final answer is $\\boxed{89.62 "
+    ],
+    [
+      "sft_0025718",
+      "manifesta/verified-agronomy-17k",
+      "your recommendation is 160-95-40 kg/ha of n-p2o5-k2o. using dap (18-46-0), potash (0-0-60) and urea (46-0-0), what rate of each do you apply",
+      "Phosphate first. DAP is 46% P2O5, so DAP = 95 / 0.46 = 206.52 kg/ha.\nThat DAP also carries nitrogen: 206.52 x 18% = 37.17 kg N/ha.\nPotash is 60% K2O, so potash = 40 / 0.60 = 66.67 kg/ha.\nRemaining N = 160 - 37.17 = 122.8"
+    ],
+    [
+      "sft_v2_mt_tomato_349",
+      "Clemson Cooperative Extension HGIC",
+      "explain it in more detail with source citation.",
+      "https://hgic.clemson.edu/ Armyworms: Identification, Damage, & Control in Turfgrass Factsheet | HGIC 2159 | Updated: Jul 15, 2025 | Print Life Cycle of Fall Armyworm The fall armyworm ( Spodoptera frugiperda ) is the cat"
+    ],
+    [
+      "sft_0028965",
+      "manifesta/verified-agronomy-17k",
+      "cotton is at mid-season on 15 ha. reference evapotranspiration is 3.2 mm/day and the fao-56 mid-season crop coefficient is 1.18. if you repl",
+      "FAO-56: ETc = ETo x Kc = 3.2 x 1.18 = 3.78 mm/day.\nOver 5 days the crop uses 3.78 x 5 = 18.88 mm.\n1 mm applied over 1 ha is 10 m3, so 18.88 mm over 15 ha = 18.88 x 10 x 15 = 2,832 m3.\nRun time = 2,832 / 200 = 14.16 hours"
+    ],
+    [
+      "sft_0015172",
+      "talhakk/agriculture-qa",
+      "asking about the prevention of gout in poultry.",
+      "suggested to give clean water and low protinious diet to the poultry."
+    ],
+    [
+      "sft_0028090",
+      "manifesta/verified-agronomy-17k",
+      "you want 320,000 established barley plants per hectare. thousand-kernel weight is 44.5 g, germination 95% and expected field emergence 90%. ",
+      "Establishment = 95% x 90% = 85.5% of seeds sown.\nSeeds to sow = 320,000 / 0.855 = 374,269 seeds/ha.\nA thousand-kernel weight of 44.5 g means one seed weighs 44.5/1000 g.\nRate = 374,269 x 44.5 / 1000 / 1000 = 16.65 kg/ha."
+    ],
+    [
+      "sft_0008028",
+      "talhakk/agriculture-qa",
+      "asking about control of fruit fall in chillie",
+      "recommended to spray bayer planofix @1ml/4.5l water at 10 days interval during flowering and fruit bearing"
+    ],
+    [
+      "sft_0014725",
+      "talhakk/agriculture-qa",
+      "want to know regarding spacing in pumpkin",
+      "suggest him to plant the seeds in spacing of 2.5 m row to row and 1 m plant to plant"
+    ],
+    [
+      "sft_0028910",
+      "manifesta/verified-agronomy-17k",
+      "sugarbeet is at mid-season on 40 ha. reference evapotranspiration is 4.1 mm/day and the fao-56 mid-season crop coefficient is 1.2. if you re",
+      "FAO-56: ETc = ETo x Kc = 4.1 x 1.2 = 4.92 mm/day.\nOver 10 days the crop uses 4.92 x 10 = 49.2 mm.\n1 mm applied over 1 ha is 10 m3, so 49.2 mm over 40 ha = 49.2 x 10 x 40 = 19,680 m3.\nRun time = 19,680 / 100 = 196.8 hours"
+    ],
+    [
+      "sft_0008304",
+      "talhakk/agriculture-qa",
+      "asking about stocking density of fish in 3 kathas of water area",
+      "adviced to stock @ 600-700 number of fish fingerling in 3 kathas of water area"
+    ],
+    [
+      "sft_0027713",
+      "manifesta/verified-agronomy-17k",
+      "a soil test for cotton on a 40 ha block calls for 180 kg n/ha. you are using map (11-52-0). how much product do you need per hectare, and ho",
+      "The label analysis MAP (11-52-0) means the product is 11% N by weight.\nProduct rate = N required / (%N / 100) = 180 / (11/100) = 1,636.36 kg/ha.\nTotal for 20 ha = 1,636.36 x 20 = 32,727.27 kg.\nCheck: 1,636.36 kg/ha x 11%"
+    ],
+    [
+      "sft_0003603",
+      "talhakk/agriculture-qa",
+      "asking for the control measure against fungal wilt in brinjal & tomato crop cultivation.",
+      "suggested to drench the soil with captan 50 wp solution @ 3 gram in 1 litre of water for both the crops."
+    ],
+    [
+      "sft_0024178",
+      "manifesta/verified-agronomy-17k",
+      "120 head averaging 450 kg graze the north field of 30 ha carrying 3,000 kg dm/ha. at 2.5% of bodyweight intake and 55% utilisation, how many",
+      "Intake per head = 450 x 2.5% = 11.25 kg DM/day.\nHerd demand = 120 x 11.25 = 1,350 kg DM/day.\nUsable forage = 3,000 x 30 x 55% = 49,500 kg DM.\nGrazing days = 49,500 / 1,350 = 36.67 days.\n\nThe final answer is $\\boxed{36.67"
+    ]
+  ]
+}

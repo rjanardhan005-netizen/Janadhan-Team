@@ -178,7 +178,7 @@ async def audit(tmp):
         export=await b.get("/api/export/farms/json")
         check("19","Interactive export excludes other owner",export.status_code==200 and all(x["id"]!=fa for x in export.json()["records"]) and any(x["id"]==fb for x in export.json()["records"]))
         await codes("19","Foreign and anonymous job download, anonymous export",[b.get("/api/jobs/"+j),anon.get("/api/jobs/"+j),anon.get("/api/export/farms/json")],[404,401,401])
-        for component,inputs in [("CVDDM",{"image_id":scan}),("MCCE",{"image_id":scan,"measurements":{},"observed_mask":{}}),("AKM",{"messages":[]}),("DPSM",{"initial_state":{},"events":[],"duration":1})]:
+        for component,inputs in [("CVDDM",{"image_id":scan}),("MCCE",{"image_id":scan,"measurements":{},"observed_mask":{}}),("AKM",{"messages":[]}),("DPSM",{"initial_state":{"severity":0.25},"events":[],"duration":1})]:
             request={"component":component,"inputs":inputs}
             r=await a.post("/api/gateway",json=request)
             check("20","Owned request uses disabled adapter: "+component,r.status_code==200 and r.json()["available"] is False and r.json()["outputs"] is None)

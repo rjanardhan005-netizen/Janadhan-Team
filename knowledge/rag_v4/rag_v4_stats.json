@@ -1,0 +1,14 @@
+{
+  "total_chunks": 3481,
+  "embedding_dim": 384,
+  "collections": {
+    "plant_pathology": 203,
+    "symptoms_and_differentiation": 232,
+    "treatment_and_prevention": 202,
+    "scientific_literature": 2289,
+    "indian_agricultural_recommendations": 195,
+    "environmental_and_soil_factors": 358,
+    "phytosim_project_knowledge": 2
+  },
+  "crops_count": 36
+}

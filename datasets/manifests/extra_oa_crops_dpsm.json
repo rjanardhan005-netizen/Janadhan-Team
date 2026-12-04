@@ -1,0 +1,273 @@
+{
+  "rice": [
+    {
+      "pmcid": "PMC3398977",
+      "pmid": "22866179",
+      "doi": "10.1371/journal.pone.0040695",
+      "year": "2012",
+      "journal": null,
+      "citedByCount": 194,
+      "title": "Integrated metabolo-proteomic approach to decipher the mechanisms by which wheat QTL (Fhb1) contributes to resistance against Fusarium graminearum.",
+      "license_note": "Europe PMC Open Access Subset",
+      "xml_saved": true,
+      "abstract_snippet": "<h4>Background</h4>Resistance in plants to pathogen attack can be qualitative or quantitative. For the latter, hundreds of quantitative trait loci (QTLs) have been identified, but the mechanisms of resistance are largely unknown. Integrated non-target metabolomics and proteomics, using high resolution hybrid mass spectrometry, were applied to identify the mechanisms of resistance governed by the fusarium head blight resistance locus, Fhb1, in the near isogenic lines derived from wheat genotype Nyubai.<h4>Findings</h4>The metabolomic and proteomic profiles were compared between the near isogeni",
+      "quant_snippets": [
+        "FHB disease severity on NILs, with resistant and susceptible alleles of Fhb1, was assessed following point inoculation of a pair of middle spikelets with spores of F. graminearum. Dark brown discoloration of inoculated spikelets due to necrotropic feeding by the pathogen was observed at 3 days post inoculation (dpi) in both resistant and susceptible NILs. By 9 dpi, the non-inoculated spikelets above and below the point of inoculation were bleached and started drying up (Fig.1). Both dark brown a",
+        "A data dimension reduction technique, canonical discriminant analysis, was applied to classify the treatment effects based on metabolites [19]. In rachises, a total of 672 metabolites, present in all the four treatments (excluding qualitative metabolites) and with significant treatment effects, were subjected to canonical discriminant analysis. The CAN1 vector explained 78.5% variance, and it identified the constitutive resistance function, discriminating the NIL-R from NIL-S. The CAN2 vector ex",
+        "Wheat NIL-R and NIL-S were grown in greenhouse at 25\u00b13\u00b0C with 70\u00b110% relative humidity and 16 h of light & 8 h of darkness. F. graminearum (Schwabe) isolate 15\u201335 (obtained from Dr. S. Rioux, CEROM, Quebec) was maintained on PDA media. For spore production, cultures were grown on rye B agar media, under UV light and darkness, for 16 h and 8 h, respectively, at 25\u00b0C. Macroconidia were harvested and the spore count was adjusted to 1\u00d7105 macroconidia ml\u22121. Wheat spikelets were point inoculated with"
+      ]
+    }
+  ],
+  "tomato": [],
+  "strawberry": [
+    {
+      "pmcid": "PMC5418358",
+      "pmid": "28529517",
+      "doi": "10.3389/fpls.2017.00701",
+      "year": "2017",
+      "journal": null,
+      "citedByCount": 156,
+      "title": "Role of Silicon on Plant-Pathogen Interactions.",
+      "license_note": "Europe PMC Open Access Subset",
+      "xml_saved": true,
+      "abstract_snippet": "Although silicon (Si) is not recognized as an essential element for general higher plants, it has beneficial effects on the growth and production of a wide range of plant species. Si is known to effectively mitigate various environmental stresses and enhance plant resistance against both fungal and bacterial pathogens. In this review, the effects of Si on plant-pathogen interactions are analyzed, mainly on physical, biochemical, and molecular aspects. In most cases, the Si-induced biochemical/molecular resistance during plant-pathogen interactions were dominated as joint resistance, involving ",
+      "quant_snippets": []
+    }
+  ],
+  "groundnut": [
+    {
+      "pmcid": "PMC5807350",
+      "pmid": "29459876",
+      "doi": "10.3389/fpls.2018.00083",
+      "year": "2018",
+      "journal": null,
+      "citedByCount": 74,
+      "title": "Mapping Late Leaf Spot Resistance in Peanut (<i>Arachis hypogaea</i>) Using QTL-seq Reveals Markers for Marker-Assisted Selection.",
+      "license_note": "Europe PMC Open Access Subset",
+      "xml_saved": false,
+      "abstract_snippet": "Late leaf spot (LLS; <i>Cercosporidium personatum</i>) is a major fungal disease of cultivated peanut (<i>Arachis hypogaea</i>). A recombinant inbred line population segregating for quantitative field resistance was used to identify quantitative trait loci (QTL) using QTL-seq. High rates of false positive SNP calls using established methods in this allotetraploid crop obscured significant QTLs. To resolve this problem, robust parental SNPs were first identified using polyploid-specific SNP identification pipelines, leading to discovery of significant QTLs for LLS resistance. These QTLs were co",
+      "quant_snippets": []
+    },
+    {
+      "pmcid": "PMC6625158",
+      "pmid": "31333711",
+      "doi": "10.3389/fpls.2019.00883",
+      "year": "2019",
+      "journal": null,
+      "citedByCount": 30,
+      "title": "Major QTLs for Resistance to Early and Late Leaf Spot Diseases Are Identified on Chromosomes 3 and 5 in Peanut (&lt;i&gt;Arachis hypogaea&lt;/i&gt;).",
+      "license_note": "Europe PMC Open Access Subset",
+      "xml_saved": true,
+      "abstract_snippet": "Early and late leaf spots (LLSs) are the major foliar diseases of peanut responsible for severely decreased yield in the absence of intensive fungicide spray programs. Pyramiding host resistance to leaf spots in elite cultivars is a sustainable solution to mitigate the diseases. In order to determine the genetic control of leaf spot disease resistance in peanut, a recombinant inbred line population (Florida-07 \u00d7 GP-NC WS16) segregating for resistance to both diseases was used to construct a SNP-based linkage map consisting of 855 loci. QTL mapping revealed three resistance QTLs for LLS <i>qLLS",
+      "quant_snippets": [
+        "Peanut (Arachis hypogaea L.) is an important row crop rich in oil, protein, vitamins and other micronutrients (Settaluri et al., 2012). World peanut production exceeded 100 thousand metric tons in year 2016. The United States is the most efficient peanut producing country and accounts for 6% of world production1. Peanut production is threatened by multiple biotic stresses, of which the two foliar fungal diseases, early leaf spot (ELS) caused by Passalora arachidicola (Hori) U. Braun (syn. Cercos",
+        "The GA subpopulation together with the two parents was planted for LLS evaluation following a randomized complete block design with three replications at the University of Georgia, Tifton, GA described previously (Clevenger et al., 2018). In order to more precisely measure the leaf spot disease progression after the emergence of disease symptoms, disease ratings were taken four times, at 10 to 14 days intervals. The Florida rating scale, which takes into account both lesion coverage and percent ",
+        "Field trials for ELS were conducted in 2013 and 2014 for the GA subpopulation at the NCDA Peanut Belt Research Station located at Lewiston-Woodville, NC State University, NC. In 2015, the NC subpopulation was phenotyped for ELS resistance. A 14 \u00d7 14 lattice design was used with three field replications. Each plot consisted of two rows of 3.7 m in length with 14 seeds per plot row planted at 12.7 cm spacing. Four disease ratings were taken with an interval of 8 to 10 days since the emergence of t"
+      ]
+    }
+  ],
+  "chilli": [],
+  "cotton": [
+    {
+      "pmcid": "PMC5418358",
+      "pmid": "28529517",
+      "doi": "10.3389/fpls.2017.00701",
+      "year": "2017",
+      "journal": null,
+      "citedByCount": 156,
+      "title": "Role of Silicon on Plant-Pathogen Interactions.",
+      "license_note": "Europe PMC Open Access Subset",
+      "xml_saved": true,
+      "abstract_snippet": "Although silicon (Si) is not recognized as an essential element for general higher plants, it has beneficial effects on the growth and production of a wide range of plant species. Si is known to effectively mitigate various environmental stresses and enhance plant resistance against both fungal and bacterial pathogens. In this review, the effects of Si on plant-pathogen interactions are analyzed, mainly on physical, biochemical, and molecular aspects. In most cases, the Si-induced biochemical/molecular resistance during plant-pathogen interactions were dominated as joint resistance, involving ",
+      "quant_snippets": []
+    },
+    {
+      "pmcid": "PMC4883744",
+      "pmid": "27232496",
+      "doi": "10.1371/journal.pone.0155851",
+      "year": "2016",
+      "journal": null,
+      "citedByCount": 83,
+      "title": "Integrated Metabolo-Transcriptomics Reveals Fusarium Head Blight Candidate Resistance Genes in Wheat QTL-Fhb2.",
+      "license_note": "Europe PMC Open Access Subset",
+      "xml_saved": true,
+      "abstract_snippet": "<h4>Background</h4>Fusarium head blight (FHB) caused by Fusarium graminearum not only causes severe losses in yield, but also reduces quality of wheat grain by accumulating mycotoxins. Breeding for host plant resistance is considered as the best strategy to manage FHB. Resistance in wheat to FHB is quantitative in nature, involving cumulative effects of many genes governing resistance. The poor understanding of genetics and lack of precise phenotyping has hindered the development of FHB resistant cultivars. Though more than 100 QTLs imparting FHB resistance have been reported, none discovered ",
+      "quant_snippets": [
+        "Some of the identified genes within the QTL region are associated with structural resistance through cell wall reinforcement, reducing the spread of pathogen through rachis within a spike and few other genes that detoxify DON, the virulence factor, thus eventually reducing disease severity. In conclusion, we report that the wheat resistance QTL-Fhb2 is associated with high rachis resistance through additive resistance effects of genes, based on cell wall enforcement and detoxification of DON. Fo",
+        "Spikelets showing necrotic lesions and bleaching symptoms were considered as diseased. The diseased symptoms were visible at 3 dpi as small, tiny necrotic spots on the inoculated pair of spikelets. The numbers of spikelets diseased in R-RIL were very few; the fungus was able to colonize only spikelets adjacent to the inoculated pair of spikelet, not further, even at 21 dpi. On other hand, in S-RIL the fungus was able to spread through rachis making the whole spike diseased at 21 dpi (Fig 1A). Th",
+        "(A). Spike and rachis of R-RIL and S-RIL, 21 dpi with F. graminearum spore suspension. A single alternate pair of spikelets in a spike was inoculated; black arrows indicate the site of inoculation. The spike and rachis in R-RIL shows only necrotic spots or diseased symptoms limited to the inoculated spikelet, while in S-RIL both spikelet and rachis are entirely diseased. (B). Proportion of Spikelets Diseased (PSD). A single pair of spikelets of a spike was inoculated in both the RILs and the pro"
+      ]
+    }
+  ],
+  "peach": [
+    {
+      "pmcid": "PMC6308375",
+      "pmid": "30622544",
+      "doi": "10.3389/fpls.2018.01836",
+      "year": "2018",
+      "journal": null,
+      "citedByCount": 301,
+      "title": "Glutathione S-Transferase Enzymes in Plant-Pathogen Interactions.",
+      "license_note": "Europe PMC Open Access Subset",
+      "xml_saved": true,
+      "abstract_snippet": "Plant glutathione S-transferases (GSTs) are ubiquitous and multifunctional enzymes encoded by large gene families. A characteristic feature of <i>GST</i> genes is their high inducibility by a wide range of stress conditions including biotic stress. Early studies on the role of GSTs in plant biotic stress showed that certain <i>GST</i> genes are specifically up-regulated by microbial infections. Later numerous transcriptome-wide investigations proved that distinct groups of <i>GST</i>s are markedly induced in the early phase of bacterial, fungal and viral infections. Proteomic investigations al",
+      "quant_snippets": [
+        "Typical chemical reactions catalyzed by plant glutathione S-transferase (GST) enzymes. (A) Nucleophilic substitution reaction between 1-chloro-2,4-dinitrobenzene (CDNB) and reduced glutathione (GSH). CDNB has been extensively used as a xenobiotic model substrate for GST activity determination (Habig et al., 1974). (B) Nucleophilic addition reaction between cinnamic acid and GSH (Edwards and Dixon, 1991). (C) Reduction (detoxification) of fatty acid hydroperoxides to corresponding hydroxy derivat",
+        "The soil borne necrotrophic fungus Verticillium dahliae causes the very destructive Verticillium wilt disease in a wide range of host plants including cotton plants. A genome-wide association study identified the GaGSTF9 gene in V. dahliae-infected tree cotton (Gossypium arboreum) as a positive key regulator of resistance against Verticillium wilt. Silencing of GaGSTF9 in a resistant G. arboreum accession resulted in significantly more fungal colonies after V. dahliae infection. Transgenic A. th"
+      ]
+    },
+    {
+      "pmcid": "PMC5247434",
+      "pmid": "28163700",
+      "doi": "10.3389/fmicb.2017.00034",
+      "year": "2017",
+      "journal": null,
+      "citedByCount": 276,
+      "title": "Bacteriophages and Bacterial Plant Diseases.",
+      "license_note": "Europe PMC Open Access Subset",
+      "xml_saved": true,
+      "abstract_snippet": "Losses in crop yields due to disease need to be reduced in order to meet increasing global food demands associated with growth in the human population. There is a well-recognized need to develop new environmentally friendly control strategies to combat bacterial crop disease. Current control measures involving the use of traditional chemicals or antibiotics are losing their efficacy due to the natural development of bacterial resistance to these agents. In addition, there is an increasing awareness that their use is environmentally unfriendly. Bacteriophages, the viruses of bacteria, have rece",
+      "quant_snippets": [
+        "The main limitation for the application of phages in biocontrol in most settings is bacterial host-range. While this can be an advantage in certain circumstances, developing a phage-biocide that eliminates every member of a particular bacterial genus or species can be a challenge. Frequently the development of phage mixtures (cocktails) overcomes this disadvantage. Occasionally (but nevertheless, rarely) a phage is isolated which has an unexpectedly broad host-range. One example of this is a pha",
+        "Bacteria developing resistance against phage infection is not necessarily a negative development in the context of phage biocontrol. Phage-resistance mutations in bacteria frequently are accompanied by a fitness cost, one example being a reduction in virulence, resulting in reduced disease severity. This results from the fact that molecules involved in phage attachment are frequently also involved in the virulence process. Examples include lipopolysaccharide (LPS) (Evans et al., 2010a), extracel",
+        "There are a number of important bacterial plant pathogens that have received attention for phage biocontrol in recent years (Table 1) as existing approaches are having limited efficacy or their use is restricted in certain regions of the world. The following section discusses selected crop pathogens where phage biocontrol has been evaluated and is showing promise."
+      ]
+    },
+    {
+      "pmcid": "PMC8042644",
+      "pmid": "31578554",
+      "doi": "10.1093/femsre/fuz024",
+      "year": "2020",
+      "journal": null,
+      "citedByCount": 192,
+      "title": "Mechanistic insights into host adaptation, virulence and epidemiology of the phytopathogen Xanthomonas.",
+      "license_note": "Europe PMC Open Access Subset",
+      "xml_saved": true,
+      "abstract_snippet": "Xanthomonas is a well-studied genus of bacterial plant pathogens whose members cause a variety of diseases in economically important crops worldwide. Genomic and functional studies of these phytopathogens have provided significant understanding of microbial-host interactions, bacterial virulence and host adaptation mechanisms including microbial ecology and epidemiology. In addition, several strains of Xanthomonas are important as producers of the extracellular polysaccharide, xanthan, used in the food and pharmaceutical industries. This polymer has also been implicated in several phases of th",
+      "quant_snippets": [
+        "While biofilm formation, stability and composition have been extensively examined in Xanthomonas spp., very few studies directly tested the effect of biofilm disruption on epiphytic fitness or analysed biofilm composition under environmental conditions. EPS biosynthesis deficient mutants (gumB and gumD, in particular) displayed significant reduction in leaf surface survival compared to the wild type X. citri pv. citri (Xcci) and X. axonopodis pv. manihotis (Xam) (Kemp et al. 2004; Dunger et al. ",
+        "Many bacterial isolates were reported to exert biocontrol through SAR induction. Repeated applications of P. fluorescens by foliar spray suppressed the disease severity of bacterial blight in repeated field trials and improved yield (Vidhyasekaran et al. 2001). Several rhizosphere isolates of Burkholderia and Stenotrophomonas geniculata with SAR-inducing traits successfully inhibited X. citri infection of grapefruit through soil drench treatment in greenhouse experiments (Riera et al. 2018).",
+        "Few studies have introduced bacterial genes into crops to combat Xanthomonas diseases in greenhouse conditions. For example, Caserta and colleagues have introduced DSF producing gene rpfF from Xylella into citrus and demonstrated enhanced resistance to X. citri, possibly through misregulation of virulence-associated genes in an improper bacterial quorum (Caserta et al. 2014). In addition, Zhang and colleagues expressed Pantoea albD, which was shown to detoxify the X. albilineans toxin albicidin "
+      ]
+    },
+    {
+      "pmcid": "PMC7734056",
+      "pmid": "33330142",
+      "doi": "10.3389/fcimb.2020.604923",
+      "year": "2020",
+      "journal": null,
+      "citedByCount": 167,
+      "title": "Fungi vs. Fungi in Biocontrol: An Overview of Fungal Antagonists Applied Against Fungal Plant Pathogens.",
+      "license_note": "Europe PMC Open Access Subset",
+      "xml_saved": true,
+      "abstract_snippet": "Plant pathogens cause severe losses or damage to crops worldwide and thereby significantly reduce the quality and quantity of agricultural commodities. World tendencies are shifting towards reducing the usage of chemically synthesized pesticides, while various biocontrol methods, strategies and approaches are being used in plant disease management. Fungal antagonists play a significant role in controlling plant pathogens and diseases and they are used as Biocontrol Agents (BCAs) throughout the world. This review provides a comprehensive list of fungal BCAs used against fungal plant pathogens a",
+      "quant_snippets": [
+        "Since ancient times man has attempted to increase crop production and control disease severity of crop plants by altering cultivation practices, which reduce both initial inoculum as well as infection rate (Singh and Chawla, 2012; Gupta and Sharma, 2014). With the finding of microorganisms and their interactions, many methods have been employed to control pathogens through the use of fungal antagonists."
+      ]
+    },
+    {
+      "pmcid": "PMC9952301",
+      "pmid": "36830185",
+      "doi": "10.3390/antibiotics12020274",
+      "year": "2023",
+      "journal": null,
+      "citedByCount": 133,
+      "title": "Antimicrobial Resistance and Recent Alternatives to Antibiotics for the Control of Bacterial Pathogens with an Emphasis on Foodborne Pathogens.",
+      "license_note": "Europe PMC Open Access Subset",
+      "xml_saved": true,
+      "abstract_snippet": "Antimicrobial resistance (AMR) is one of the most important global public health problems. The imprudent use of antibiotics in humans and animals has resulted in the emergence of antibiotic-resistant bacteria. The dissemination of these strains and their resistant determinants could endanger antibiotic efficacy. Therefore, there is an urgent need to identify and develop novel strategies to combat antibiotic resistance. This review provides insights into the evolution and the mechanisms of AMR. Additionally, it discusses alternative approaches that might be used to control AMR, including probio",
+      "quant_snippets": [
+        "Limitations of QSIs include (1) the development of resistance to QSIs: bacteria might evolve and develop resistance to QSIs due to the presence of plenty of QS systems in bacteria. Bacteria can regulate and induce their QS system by activating and enhancing the production of QS signal molecules, which enhance virulence factor production to promote bacterial resilience to the environment [137]. (2) Modification of virulence genes: Gram-negative bacteria can evade the action of QSIs by developing ",
+        "Probiotics are microorganisms that live in a symbiotic relationship with the host. They provide health benefits and perform several biological functions when provided in adequate amounts. Probiotics were discovered and selected based on certain criteria, which ensure safety and effectiveness requirements [166]. The FAO/WHO have specified several parameters that should be assessed in vitro when selecting probiotics, such as safety, efficacy, cost effectiveness, function, and technological and phy",
+        "Prebiotics have also shown potential to eliminate harmful bacteria, such as Salmonella, Campylobacter, Clostridium and E. coli [258,259]; however, their mechanism of action remains to be elucidated. Fermentation of prebiotics by the gut\u2019s resident microbiota and the subsequent production of SCFAs results in a reduction in the gut pH, which, in turn, make the condition unfavorable for the growth and colonization of invading pathogens [260]. It was reported that the activity of probiotic Bifidobac"
+      ]
+    }
+  ],
+  "orange": [
+    {
+      "pmcid": "PMC5698050",
+      "pmid": "28371200",
+      "doi": "10.1111/pbi.12733",
+      "year": "2017",
+      "journal": null,
+      "citedByCount": 363,
+      "title": "Engineering canker-resistant plants through CRISPR/Cas9-targeted editing of the susceptibility gene CsLOB1 promoter in citrus.",
+      "license_note": "Europe PMC Open Access Subset",
+      "xml_saved": true,
+      "abstract_snippet": "Citrus canker, caused by Xanthomonas citri subsp. citri (Xcc), is severely damaging to the global citrus industry. Targeted editing of host disease-susceptibility genes represents an interesting and potentially durable alternative in plant breeding for resistance. Here, we report improvement of citrus canker resistance through CRISPR/Cas9-targeted modification of the susceptibility gene CsLOB1 promoter in citrus. Wanjincheng orange (Citrus sinensis Osbeck) harbours at least three copies of the CsLOB1<sup>G</sup> allele and one copy of the CsLOB1<sup>-</sup> allele. The promoter of both alleles",
+      "quant_snippets": [
+        "Statistical analysis showed that diseased lesions in S2\u20105, S2\u20106, S2\u201012 and S5\u201013 were significantly smaller than those in the wild type at 9 dpi (Figure 4c). The lesion area in S2\u20106 and S5\u201013 was 0.17 \u00b1 0.02 mm2 and 0.30 \u00b1 0.10 mm2, respectively, which was not significantly different from the puncture size of the inoculating pin (0.20 mm2); thus, pathogen spread on the leaf surface was entirely suppressed. Other mutants showed no difference in area of the diseased lesion compared with the wild t",
+        "The S2 sgRNA more efficiently mediated Cas9 nuclease to delete the TATA box from the CsLOB1 promoter compared with the other four sgRNAs tested. Cas9 nuclease cuts specifically between the third and fourth nucleotides upstream of the PAM (Anders et al., 2014), whereas the cut site mediated by S2 sgRNA was between the second and third bases in the TATA box (Figure 2a). This is likely to be an important factor in the efficacy of S2 sgRNA. The result provides useful information for the design of ef",
+        "In summary, we demonstrated that promoter editing of the disease\u2010susceptibility gene CsLOB1 in Wanjincheng orange confers resistance to citrus canker. All mutant plants were morphologically normal compared with the wild type (Figure S9), indicating that modification of the CsLOB1 promoter does not disrupt plant development. Further research is in progress to dissect the different resistance mechanisms among the mutant lines obtained, and to edit other economically important citrus cultivars usin"
+      ]
+    },
+    {
+      "pmcid": "PMC8951280",
+      "pmid": "35336171",
+      "doi": "10.3390/microorganisms10030596",
+      "year": "2022",
+      "journal": null,
+      "citedByCount": 300,
+      "title": "Biological Control of Plant Pathogens: A Global Perspective.",
+      "license_note": "Europe PMC Open Access Subset",
+      "xml_saved": true,
+      "abstract_snippet": "The increase in the world population has generated an important need for both quality and quantity agricultural products, which has led to a significant surge in the use of chemical pesticides to fight crop diseases. Consumers, however, have become very concerned in recent years over the side effects of chemical fungicides on human health and the environment. As a result, research into alternative solutions to protect crops has been imposed and attracted wide attention from researchers worldwide. Among these alternatives, biological controls through beneficial microorganisms have gained consid",
+      "quant_snippets": [
+        "Promising achievements in terms of biological control have emerged, especially after the successful use of certain antagonistic biocontrol agents (BCAs), in particular Pseudomonas spp., Bacillus spp., Burkholderia spp., and Trichoderma sp. against pathogens causing foliar and soilborne diseases like Agrobacterium radiobacter var radiobacter, Erwinia spp., Fusarium spp., Rhizoctonia solani, Phytophthora spp. and Pythium spp. diseases [13,17]. Additional BCAs have showed an antagonistic effect aga",
+        "In a dual culture bioassay, endophytic Bacillus strains obtained from cotton roots have demonstrated an inhibitory efficacy against Verticillium dahliae strain VD-080. Scanning electron microscopy examination underlined mycelial disintegration, curling, and shrinkage of V. dahliae hyphae after treatment with methanolic extracts of isolated endophytes. Furthermore, when compared to control treatments, cotton plants treated with two Bacillus strains (HNH7 and HNH9) showed a considerable reduction ",
+        "Millan et al. [71] investigated the in vivo and in vitro effects of 69 yeast strains isolated from Spanish vineyards against Alternaria alternata, Penicillium expansum, and B. cinerea, as well as soil-borne diseases V. dahliae and Fusarium oxysporum, to find a potential yeast with high biocontrol capabilities against postharvest diseases and wilt diseases. As a result, Wickerhamomyces anomalus Wa-32 reduced the severity of disease caused by V. dahliae up to 40%, and that due to F. oxysporum up t"
+      ]
+    },
+    {
+      "pmcid": "PMC5247434",
+      "pmid": "28163700",
+      "doi": "10.3389/fmicb.2017.00034",
+      "year": "2017",
+      "journal": null,
+      "citedByCount": 276,
+      "title": "Bacteriophages and Bacterial Plant Diseases.",
+      "license_note": "Europe PMC Open Access Subset",
+      "xml_saved": true,
+      "abstract_snippet": "Losses in crop yields due to disease need to be reduced in order to meet increasing global food demands associated with growth in the human population. There is a well-recognized need to develop new environmentally friendly control strategies to combat bacterial crop disease. Current control measures involving the use of traditional chemicals or antibiotics are losing their efficacy due to the natural development of bacterial resistance to these agents. In addition, there is an increasing awareness that their use is environmentally unfriendly. Bacteriophages, the viruses of bacteria, have rece",
+      "quant_snippets": [
+        "The main limitation for the application of phages in biocontrol in most settings is bacterial host-range. While this can be an advantage in certain circumstances, developing a phage-biocide that eliminates every member of a particular bacterial genus or species can be a challenge. Frequently the development of phage mixtures (cocktails) overcomes this disadvantage. Occasionally (but nevertheless, rarely) a phage is isolated which has an unexpectedly broad host-range. One example of this is a pha",
+        "Bacteria developing resistance against phage infection is not necessarily a negative development in the context of phage biocontrol. Phage-resistance mutations in bacteria frequently are accompanied by a fitness cost, one example being a reduction in virulence, resulting in reduced disease severity. This results from the fact that molecules involved in phage attachment are frequently also involved in the virulence process. Examples include lipopolysaccharide (LPS) (Evans et al., 2010a), extracel",
+        "There are a number of important bacterial plant pathogens that have received attention for phage biocontrol in recent years (Table 1) as existing approaches are having limited efficacy or their use is restricted in certain regions of the world. The following section discusses selected crop pathogens where phage biocontrol has been evaluated and is showing promise."
+      ]
+    },
+    {
+      "pmcid": "PMC7762048",
+      "pmid": "33291811",
+      "doi": "10.3390/microorganisms8121930",
+      "year": "2020",
+      "journal": null,
+      "citedByCount": 194,
+      "title": "Combining Biocontrol Agents with Chemical Fungicides for Integrated Plant Fungal Disease Control.",
+      "license_note": "Europe PMC Open Access Subset",
+      "xml_saved": true,
+      "abstract_snippet": "Feeding a rising population of currently 7.8 billion people globally requires efficient agriculture, which is preferably sustainable. Today, farmers are largely dependent on synthetic fungicides to avoid food losses caused by fungal diseases. However, the extensive use of these has resulted in the emergence of fungicide-resistant pathogens and concerns have been raised over the residual effects on the environment and human health. In this regard, biocontrol agents (BCAs) have been proposed as an alternative to standard fungicides but their disease management capacity is usually incomplete and ",
+      "quant_snippets": [
+        "Derivatives of living organisms like plant extracts are also known as direct BCAs that can be combined with fungicides. Synergy was observed between either CHOS or chitosan and various synthetic fungicides on strawberry flowers [56]. The combination of the fungicide at a 100-fold reduced dose and chitosan or CHOS yielded a protection level against B. cinerea similar to the fungicide at full dose. A similar combination with a 10-fold reduction of the fungicide dithianon was more effective in cont",
+        "Trichoderma spp. are beneficial fungi in the rhizosphere of plants of which some species are reported to act as BCAs either by directly antagonizing other pathogens or indirectly by inducing ISR [67]. When applied in alteration with a fungicide, the latter does not impact the growth of the BCA, and disease control performance is enhanced. In corn, for example, the spray application of difenoconazole-propiconazole followed by Trichoderma harzianum SH2303 was as effective in reducing southern corn",
+        "Even in combination with fungicides, the use of biological inducers of resistance can result in variable disease control, as their mode of action might be independent and just additive, or more variable results might be related to the lowered dose rate of the fungicide. A combination of carbendazim and Trichoderma sp. Tri-1 could reduce the fungicide dose by 25\u201350% to control Sclerotinia sclerotiorum on oilseed rape [70]. The highest disease control was obtained in fields where a rice\u2013oilseed ro"
+      ]
+    },
+    {
+      "pmcid": "PMC8042644",
+      "pmid": "31578554",
+      "doi": "10.1093/femsre/fuz024",
+      "year": "2020",
+      "journal": null,
+      "citedByCount": 192,
+      "title": "Mechanistic insights into host adaptation, virulence and epidemiology of the phytopathogen Xanthomonas.",
+      "license_note": "Europe PMC Open Access Subset",
+      "xml_saved": true,
+      "abstract_snippet": "Xanthomonas is a well-studied genus of bacterial plant pathogens whose members cause a variety of diseases in economically important crops worldwide. Genomic and functional studies of these phytopathogens have provided significant understanding of microbial-host interactions, bacterial virulence and host adaptation mechanisms including microbial ecology and epidemiology. In addition, several strains of Xanthomonas are important as producers of the extracellular polysaccharide, xanthan, used in the food and pharmaceutical industries. This polymer has also been implicated in several phases of th",
+      "quant_snippets": [
+        "While biofilm formation, stability and composition have been extensively examined in Xanthomonas spp., very few studies directly tested the effect of biofilm disruption on epiphytic fitness or analysed biofilm composition under environmental conditions. EPS biosynthesis deficient mutants (gumB and gumD, in particular) displayed significant reduction in leaf surface survival compared to the wild type X. citri pv. citri (Xcci) and X. axonopodis pv. manihotis (Xam) (Kemp et al. 2004; Dunger et al. ",
+        "Many bacterial isolates were reported to exert biocontrol through SAR induction. Repeated applications of P. fluorescens by foliar spray suppressed the disease severity of bacterial blight in repeated field trials and improved yield (Vidhyasekaran et al. 2001). Several rhizosphere isolates of Burkholderia and Stenotrophomonas geniculata with SAR-inducing traits successfully inhibited X. citri infection of grapefruit through soil drench treatment in greenhouse experiments (Riera et al. 2018).",
+        "Few studies have introduced bacterial genes into crops to combat Xanthomonas diseases in greenhouse conditions. For example, Caserta and colleagues have introduced DSF producing gene rpfF from Xylella into citrus and demonstrated enhanced resistance to X. citri, possibly through misregulation of virulence-associated genes in an improper bacterial quorum (Caserta et al. 2014). In addition, Zhang and colleagues expressed Pantoea albD, which was shown to detoxify the X. albilineans toxin albicidin "
+      ]
+    }
+  ]
+}

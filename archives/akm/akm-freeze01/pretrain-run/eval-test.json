@@ -1,0 +1,13 @@
+{
+  "split": "test",
+  "epoch": 7,
+  "synthetic_test": false,
+  "units": 3586726,
+  "seconds": 37.67240139999194,
+  "units_per_second": 95208.3187349126,
+  "sampled_rss_mib": 1562.63671875,
+  "cuda_peak_allocated_mib": 441.8818359375,
+  "cuda_peak_reserved_mib": 584.0,
+  "loss": 3.23344307536906,
+  "perplexity": 25.366846749572957
+}

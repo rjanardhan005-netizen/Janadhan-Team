@@ -1,0 +1,18 @@
+{
+  "model_key": "efficientnet_b3",
+  "paper_name": "EfficientNet-B3",
+  "epochs_trained": 5,
+  "params_m": 10.862,
+  "trainable_parameters": 10862228,
+  "micro_batch": 32,
+  "accumulation": 1,
+  "t1_39_acc_pct": 96.785,
+  "t1_39_macro_f1_pct": 96.183,
+  "t2_108_acc_pct": 95.363,
+  "t2_108_macro_prec_pct": 86.321,
+  "t2_108_macro_rec_pct": 87.293,
+  "t2_108_macro_f1_pct": 86.184,
+  "latency_ms": 13.938,
+  "peak_gpu_mib": 3552.0,
+  "duration_s": 2731.8
+}

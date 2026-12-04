@@ -1,0 +1,106 @@
+{
+  "audit_target": "C:\\Users\\Janardhan\\Desktop\\Project\\PhytoSim-AI",
+  "llm_used": false,
+  "akm_available": false,
+  "suites": [
+    {
+      "name": "self_contained_gpu_full_suite (RUN_TESTS.bat / .venv_gpu)",
+      "command": "RUN_TESTS.bat",
+      "passed": 48,
+      "failed": 0,
+      "skipped": 1,
+      "duration_sec": 16.85,
+      "status": "PASS",
+      "log": "review_readiness/logs/run_tests_bat.log"
+    },
+    {
+      "name": "self_contained_gpu_e2e_pipeline (.venv_gpu)",
+      "command": ".\\.venv_gpu\\Scripts\\python.exe -m pytest tests\\test_e2e_pipeline.py -v",
+      "passed": 6,
+      "failed": 0,
+      "skipped": 0,
+      "duration_sec": 7.83,
+      "status": "PASS",
+      "log": "review_readiness/logs/self_contained_gpu_e2e.log"
+    },
+    {
+      "name": "cpu_only_regression_suite (.venv)",
+      "command": ".\\.venv\\Scripts\\python.exe -m pytest tests -v",
+      "passed": 45,
+      "failed": 0,
+      "skipped": 4,
+      "duration_sec": 10.89,
+      "status": "PASS",
+      "log": "review_readiness/logs/cpu_only_pytest.log"
+    },
+    {
+      "name": "cvddm_real_heldout_rtx4050 (Project/.venv)",
+      "command": ".\\.venv\\Scripts\\python.exe -m pytest tests_v2\\test_cvddm_real.py -v",
+      "passed": 6,
+      "failed": 0,
+      "skipped": 0,
+      "duration_sec": 7.29,
+      "status": "PASS"
+    },
+    {
+      "name": "mcce_real_cpu (Project/.venv)",
+      "command": ".\\.venv\\Scripts\\python.exe -m pytest tests_v2\\test_mcce_real.py -v",
+      "passed": 5,
+      "failed": 0,
+      "skipped": 0,
+      "duration_sec": null,
+      "status": "PASS"
+    },
+    {
+      "name": "dpsm_real_cpu (Project/.venv)",
+      "command": ".\\.venv\\Scripts\\python.exe -m pytest tests_v2\\test_dpsm_real.py -v",
+      "passed": 5,
+      "failed": 0,
+      "skipped": 0,
+      "duration_sec": null,
+      "status": "PASS"
+    },
+    {
+      "name": "frontend_nextjs_build",
+      "command": "npm run build",
+      "passed": 35,
+      "failed": 0,
+      "skipped": 0,
+      "duration_sec": null,
+      "status": "PASS",
+      "notes": "35/35 static pages generated",
+      "log": "review_readiness/logs/frontend_build.log"
+    },
+    {
+      "name": "playwright_e2e_browser_gpu (.venv_gpu)",
+      "command": "npx playwright test -c review_readiness/playwright.qa.config.mjs",
+      "passed": 4,
+      "failed": 0,
+      "skipped": 0,
+      "duration_sec": 13.7,
+      "status": "PASS",
+      "notes": "POST /api/pipeline/diagnose -> 200 OK; 0 Axe WCAG 2.1 AA violations",
+      "log": "review_readiness/logs/playwright_gpu_e2e.log"
+    },
+    {
+      "name": "playwright_e2e_browser_cpu (.venv)",
+      "command": "npx playwright test -c review_readiness/playwright.qa.config.mjs",
+      "passed": 4,
+      "failed": 0,
+      "skipped": 0,
+      "duration_sec": 13.7,
+      "status": "PASS",
+      "log": "review_readiness/logs/playwright_e2e.log"
+    },
+    {
+      "name": "server_restart_reliability",
+      "command": "START_PHYTOSIM_REVIEW.bat --no-browser -> /api/health -> STOP_PHYTOSIM.bat (x2)",
+      "passed": 2,
+      "failed": 0,
+      "skipped": 0,
+      "duration_sec": null,
+      "status": "PASS",
+      "notes": "Both cycles returned inference=enabled, llm=disabled"
+    }
+  ]
+}

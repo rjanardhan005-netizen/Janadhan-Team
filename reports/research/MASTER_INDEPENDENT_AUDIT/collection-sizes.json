@@ -1,0 +1,2214 @@
+{
+  "data/manifests/_verify_img_v3": [
+    2,
+    89367492
+  ],
+  "data/processed/images": [
+    94072,
+    5075240881
+  ],
+  "data/processed/sft_v2": [
+    4,
+    34795783
+  ],
+  "data/processed/text": [
+    6,
+    324457971
+  ],
+  "data/processed/text_v3": [
+    16,
+    4964839956
+  ],
+  "data/rag/index": [
+    2,
+    5090431
+  ],
+  "data/rag/models": [
+    4,
+    134178633
+  ],
+  "data/raw/dpsm/oa_xml": [
+    12,
+    3554273
+  ],
+  "data/raw/dpsm/zenodo_13346022": [
+    2,
+    34562
+  ],
+  "data/raw/dpsm/zenodo_15077508": [
+    8,
+    52247
+  ],
+  "data/raw/dpsm/zenodo_15081264": [
+    2,
+    68898
+  ],
+  "data/raw/dpsm/zenodo_17242190": [
+    2,
+    45613
+  ],
+  "data/raw/dpsm/zenodo_4976364": [
+    3,
+    267529
+  ],
+  "data/raw/dpsm/zenodo_5011313": [
+    5,
+    543250
+  ],
+  "data/raw/dpsm/zenodo_5521310": [
+    2,
+    71589
+  ],
+  "data/raw/dpsm/zenodo_6352735": [
+    6,
+    8435892
+  ],
+  "data/raw/dpsm/zenodo_6520484": [
+    6,
+    4254950
+  ],
+  "data/raw/dpsm/zenodo_8226344": [
+    7,
+    197355
+  ],
+  "data/raw/images/github_baxade_tomato_severity": [
+    2408,
+    106691759
+  ],
+  "data/raw/images/hf_apple_pp2021_sample": [
+    5,
+    1939957448
+  ],
+  "data/raw/images/hf_chilli_cold_raw": [
+    5,
+    13487163
+  ],
+  "data/raw/images/hf_corn_maize_raw": [
+    3,
+    7170588
+  ],
+  "data/raw/images/hf_cotton_bd2_raw": [
+    5,
+    300251689
+  ],
+  "data/raw/images/hf_cotton_raw": [
+    3,
+    61253260
+  ],
+  "data/raw/images/hf_grape": [
+    5,
+    26038573
+  ],
+  "data/raw/images/hf_groundnut": [
+    4,
+    521024249
+  ],
+  "data/raw/images/hf_potato": [
+    7,
+    754481804
+  ],
+  "data/raw/images/hf_rice_bangladesh_raw": [
+    3,
+    550368945
+  ],
+  "data/raw/images/hf_rice_dhan_shomadhan": [
+    7,
+    669741773
+  ],
+  "data/raw/images/hf_rice_india": [
+    5,
+    207797272
+  ],
+  "data/raw/images/hf_tomato_tom2024_raw": [
+    5,
+    131745973
+  ],
+  "data/raw/images/mendeley_cotton_severity": [
+    983,
+    230520149
+  ],
+  "data/raw/images/mendeley_groundnut_sasmal": [
+    1721,
+    520952834
+  ],
+  "data/raw/images/mendeley_rice_bd_86s4jzj2m4": [
+    3,
+    653938
+  ],
+  "data/raw/images/mendeley_rice_env_dwtn3c6w6p": [
+    4687,
+    371478540
+  ],
+  "data/raw/images/mendeley_rice_sheath_severity_489spnkhp5": [
+    1613,
+    8847914153
+  ],
+  "data/raw/images/mendeley_soybean_disease": [
+    500,
+    2037868667
+  ],
+  "data/raw/images/plantdoc_extracted": [
+    2572,
+    994698538
+  ],
+  "data/raw/images/plantdoc_github": [
+    29,
+    978336660
+  ],
+  "data/raw/images/plantvillage_github": [
+    54355,
+    1738025056
+  ],
+  "data/raw/images/zenodo_chilli_cercospora": [
+    1741,
+    587433911
+  ],
+  "data/raw/images/zenodo_chilli_yellow": [
+    6571,
+    320672683
+  ],
+  "data/raw/images/zenodo_grape_fieldvitis": [
+    558,
+    404187995
+  ],
+  "data/raw/images/zenodo_orange_citrusuat": [
+    2862,
+    3790578953
+  ],
+  "data/raw/images/zenodo_potato_stage_22059910": [
+    2,
+    146602583
+  ],
+  "data/raw/images/zenodo_strawberry_smartberry": [
+    1289,
+    1142282658
+  ],
+  "data/raw/rag_cache/00167e7f4239ad1ca0d37955.html": [
+    1,
+    53431
+  ],
+  "data/raw/rag_cache/00c48c6d4460875be49a61f6.html": [
+    1,
+    47541
+  ],
+  "data/raw/rag_cache/0221865750e55b702aa79def.html": [
+    1,
+    31072
+  ],
+  "data/raw/rag_cache/027c60c9071762dbf5aa2c48.html": [
+    1,
+    37786
+  ],
+  "data/raw/rag_cache/042fff79a7dc65f4eab5b497.html": [
+    1,
+    43152
+  ],
+  "data/raw/rag_cache/04775bcd4a9430fde7232a5a.html": [
+    1,
+    30138
+  ],
+  "data/raw/rag_cache/04f6c41dca39835f262bb7b9.html": [
+    1,
+    58180
+  ],
+  "data/raw/rag_cache/05733b1e445304e4d4c03283.html": [
+    1,
+    32517
+  ],
+  "data/raw/rag_cache/05cdf457234dde692c74b661.html": [
+    1,
+    28814
+  ],
+  "data/raw/rag_cache/061b8bdba02c9353e61907cf.html": [
+    1,
+    38140
+  ],
+  "data/raw/rag_cache/065b60f81533addbc87fa292.html": [
+    1,
+    38610
+  ],
+  "data/raw/rag_cache/0671a6d2606f9d6d94eb4230.html": [
+    1,
+    32335
+  ],
+  "data/raw/rag_cache/06c0a92be1c42fc68f679226.html": [
+    1,
+    30947
+  ],
+  "data/raw/rag_cache/084a7b4051c8815255adf330.html": [
+    1,
+    65455
+  ],
+  "data/raw/rag_cache/08c2c3acd12f2d030336b280.html": [
+    1,
+    26144
+  ],
+  "data/raw/rag_cache/08cb4dcba557eb8b478c155a.html": [
+    1,
+    31488
+  ],
+  "data/raw/rag_cache/08ed72de3a747f1cf0d60619.html": [
+    1,
+    25159
+  ],
+  "data/raw/rag_cache/08f4a41f49e9e5c42cf648b6.html": [
+    1,
+    54758
+  ],
+  "data/raw/rag_cache/0ae6b4d894cb97773e3ecbf8.html": [
+    1,
+    29204
+  ],
+  "data/raw/rag_cache/0c48ece4d164ffb40867cf05.html": [
+    1,
+    29016
+  ],
+  "data/raw/rag_cache/0c51cf646869cfe5c191476d.html": [
+    1,
+    93598
+  ],
+  "data/raw/rag_cache/0c6046122f4a9652fff56512.html": [
+    1,
+    32133
+  ],
+  "data/raw/rag_cache/0d908c3b0cdbee9c515d5f68.html": [
+    1,
+    25739
+  ],
+  "data/raw/rag_cache/0ff6a484e2d3e25470629e50.html": [
+    1,
+    34446
+  ],
+  "data/raw/rag_cache/1039dd005fc3194181ba5ff7.html": [
+    1,
+    34340
+  ],
+  "data/raw/rag_cache/10fcb0933bd2d295c482505a.html": [
+    1,
+    46117
+  ],
+  "data/raw/rag_cache/111afec6eea01634e4ce8468.html": [
+    1,
+    47205
+  ],
+  "data/raw/rag_cache/118f0bfcbf5712fc6e7c0310.html": [
+    1,
+    55792
+  ],
+  "data/raw/rag_cache/120574065414591f9c391e09.html": [
+    1,
+    33584
+  ],
+  "data/raw/rag_cache/1369878d0227d4011dbf7c39.html": [
+    1,
+    37980
+  ],
+  "data/raw/rag_cache/13d01d4d00e8ca81820b5e88.html": [
+    1,
+    34050
+  ],
+  "data/raw/rag_cache/14e9443ffc0a44cc73b73347.html": [
+    1,
+    29632
+  ],
+  "data/raw/rag_cache/1581040eef25778dfb15341a.html": [
+    1,
+    26100
+  ],
+  "data/raw/rag_cache/16cbdc4a39057c15ad6eb531.html": [
+    1,
+    28971
+  ],
+  "data/raw/rag_cache/1805aedd6bf612bbc9dfdddc.html": [
+    1,
+    44351
+  ],
+  "data/raw/rag_cache/18c2304cb1c845c4bfe5a1f7.html": [
+    1,
+    34015
+  ],
+  "data/raw/rag_cache/1a31a5267493370baf73be9f.html": [
+    1,
+    36476
+  ],
+  "data/raw/rag_cache/1a56fbc7d49c279a09a3e990.html": [
+    1,
+    48612
+  ],
+  "data/raw/rag_cache/1b08189654433ccab5a16f05.html": [
+    1,
+    63840
+  ],
+  "data/raw/rag_cache/1b241a6cb166dc794ec51f5f.html": [
+    1,
+    94946
+  ],
+  "data/raw/rag_cache/1c0b8764c44a3dee878a2631.html": [
+    1,
+    61982
+  ],
+  "data/raw/rag_cache/1c842f5c50e901c825488c66.html": [
+    1,
+    44467
+  ],
+  "data/raw/rag_cache/1ce24ab33af02ddbeea94303.html": [
+    1,
+    27173
+  ],
+  "data/raw/rag_cache/1dcc7d48354351c48bc0b9e8.html": [
+    1,
+    29222
+  ],
+  "data/raw/rag_cache/1e0065d233f8d653af1af9bf.html": [
+    1,
+    28063
+  ],
+  "data/raw/rag_cache/1e1f82f6bef2af1d684910cf.html": [
+    1,
+    26805
+  ],
+  "data/raw/rag_cache/1ef66f94a7e6ae552940fce8.html": [
+    1,
+    26158
+  ],
+  "data/raw/rag_cache/1f1277bf1cf8b74b009757db.html": [
+    1,
+    70331
+  ],
+  "data/raw/rag_cache/1fbba00144410c82e6e96720.html": [
+    1,
+    38446
+  ],
+  "data/raw/rag_cache/209e355b7f10937c1e0d6c2a.html": [
+    1,
+    25077
+  ],
+  "data/raw/rag_cache/22e490d9a6f006412d0e5908.html": [
+    1,
+    47437
+  ],
+  "data/raw/rag_cache/23c1805a51014342975faaff.html": [
+    1,
+    57846
+  ],
+  "data/raw/rag_cache/255b44285c51d2decd7a1a8b.html": [
+    1,
+    32913
+  ],
+  "data/raw/rag_cache/264ea3b7e70a7f740a7d598c.html": [
+    1,
+    38120
+  ],
+  "data/raw/rag_cache/267a16bf3bbc7000ef6fdec8.html": [
+    1,
+    30194
+  ],
+  "data/raw/rag_cache/26a0eaf92883fada10d1a881.html": [
+    1,
+    38442
+  ],
+  "data/raw/rag_cache/278b0f2349f76789827f4e45.html": [
+    1,
+    34913
+  ],
+  "data/raw/rag_cache/27b636331cb4cb3e12f765f4.html": [
+    1,
+    24622
+  ],
+  "data/raw/rag_cache/28f0d8d7f8e1ccc31280e7e0.html": [
+    1,
+    25261
+  ],
+  "data/raw/rag_cache/2a525e58602998b6ba05825f.html": [
+    1,
+    29194
+  ],
+  "data/raw/rag_cache/2acc558cc798201ddd48480e.html": [
+    1,
+    54132
+  ],
+  "data/raw/rag_cache/2c02100d37e2d75740f88b92.html": [
+    1,
+    32463
+  ],
+  "data/raw/rag_cache/2c66e5e56071c74c95395913.html": [
+    1,
+    32521
+  ],
+  "data/raw/rag_cache/2cc5d103ada18d2e1bc86985.html": [
+    1,
+    29362
+  ],
+  "data/raw/rag_cache/2cefad2dee31b6ed1358ba2d.html": [
+    1,
+    159339
+  ],
+  "data/raw/rag_cache/2d65f9c7a5238b78d3eac311.html": [
+    1,
+    24599
+  ],
+  "data/raw/rag_cache/2e3b2dafb0890e81079b6d8b.html": [
+    1,
+    26657
+  ],
+  "data/raw/rag_cache/2ef6e00b4c4031476662fd34.html": [
+    1,
+    40935
+  ],
+  "data/raw/rag_cache/2f13006861001f1b59f4e404.html": [
+    1,
+    30803
+  ],
+  "data/raw/rag_cache/2f3032cdc6fc27a094da6eea.html": [
+    1,
+    32633
+  ],
+  "data/raw/rag_cache/2f38ea158133b4c3de9fe5ac.html": [
+    1,
+    32603
+  ],
+  "data/raw/rag_cache/34865373c36d11a74f195853.html": [
+    1,
+    33594
+  ],
+  "data/raw/rag_cache/34d1bc53d0cd7ee41e9c7c0b.html": [
+    1,
+    138182
+  ],
+  "data/raw/rag_cache/35197e0287397420253ecb20.html": [
+    1,
+    55821
+  ],
+  "data/raw/rag_cache/351ef6544804c9650c03ab6f.html": [
+    1,
+    46259
+  ],
+  "data/raw/rag_cache/3588ab305624c39c4c5797f4.html": [
+    1,
+    28037
+  ],
+  "data/raw/rag_cache/35d56e9c88c894c7ac8bf32a.html": [
+    1,
+    44248
+  ],
+  "data/raw/rag_cache/37dec7b540fb9751de579a3e.html": [
+    1,
+    27822
+  ],
+  "data/raw/rag_cache/382a6b1c0d93eb8b305bb44e.html": [
+    1,
+    257969
+  ],
+  "data/raw/rag_cache/38aab34c8801b5cc47a0d1c5.html": [
+    1,
+    50024
+  ],
+  "data/raw/rag_cache/39105bfd09914f813b3ef982.html": [
+    1,
+    65248
+  ],
+  "data/raw/rag_cache/39b1d584e2247ed7d183a510.html": [
+    1,
+    35543
+  ],
+  "data/raw/rag_cache/39f6ccbeefa233aed109447e.html": [
+    1,
+    35808
+  ],
+  "data/raw/rag_cache/3a689eeff1ff514981e57cb3.html": [
+    1,
+    23378
+  ],
+  "data/raw/rag_cache/3a8e4ab6df8217a9a2b0cc4a.html": [
+    1,
+    31118
+  ],
+  "data/raw/rag_cache/3b9765cf48d47e1e069fe971.html": [
+    1,
+    43053
+  ],
+  "data/raw/rag_cache/3bab510352c998464ec509e7.html": [
+    1,
+    33971
+  ],
+  "data/raw/rag_cache/3bfe43b0d013467d6734d5d8.html": [
+    1,
+    35395
+  ],
+  "data/raw/rag_cache/3cfce43575f9efabc9eb7f8a.html": [
+    1,
+    41437
+  ],
+  "data/raw/rag_cache/3d13f6027fa7f82f04563445.html": [
+    1,
+    34446
+  ],
+  "data/raw/rag_cache/3e318cddf886f0e68e13e8ac.html": [
+    1,
+    28016
+  ],
+  "data/raw/rag_cache/3fbc01af0c0806710154f79b.html": [
+    1,
+    32738
+  ],
+  "data/raw/rag_cache/40cf40f2f4c5fe1a3104ea63.html": [
+    1,
+    36454
+  ],
+  "data/raw/rag_cache/437a984768d576b24d6d9110.html": [
+    1,
+    29813
+  ],
+  "data/raw/rag_cache/440cac97385ece94e8987972.html": [
+    1,
+    180835
+  ],
+  "data/raw/rag_cache/4410616df8ea4137cae573ac.html": [
+    1,
+    125390
+  ],
+  "data/raw/rag_cache/459d5d55e2e4668bda5629da.html": [
+    1,
+    39951
+  ],
+  "data/raw/rag_cache/46123c7b10b5e9c28972db5c.html": [
+    1,
+    26552
+  ],
+  "data/raw/rag_cache/46dc954676f473087231476e.html": [
+    1,
+    167430
+  ],
+  "data/raw/rag_cache/46faa8efa3f6cd2ef3f8e96e.html": [
+    1,
+    26236
+  ],
+  "data/raw/rag_cache/482718f85f54c8b06ac2e8c9.html": [
+    1,
+    26939
+  ],
+  "data/raw/rag_cache/483a29e68af6bd44c0d53bac.html": [
+    1,
+    148858
+  ],
+  "data/raw/rag_cache/483a41b0c6233a34ab0370fd.html": [
+    1,
+    160595
+  ],
+  "data/raw/rag_cache/4860958d1ee95fe60fd1ec39.html": [
+    1,
+    28802
+  ],
+  "data/raw/rag_cache/490910d3cc27b1cef20df3ef.html": [
+    1,
+    34544
+  ],
+  "data/raw/rag_cache/4936b1896ad638c1d8ee8441.html": [
+    1,
+    29071
+  ],
+  "data/raw/rag_cache/4a2059a32576964b20bf9b54.html": [
+    1,
+    25266
+  ],
+  "data/raw/rag_cache/4ace7eedbbdc2867761a44fb.html": [
+    1,
+    32958
+  ],
+  "data/raw/rag_cache/4b126a981be04cc43f78fc08.html": [
+    1,
+    29556
+  ],
+  "data/raw/rag_cache/4bfc31847afb3169696c6114.html": [
+    1,
+    43422
+  ],
+  "data/raw/rag_cache/4cb355dcad2355a110069cf5.html": [
+    1,
+    35574
+  ],
+  "data/raw/rag_cache/4d78d63f56fa7304261c76a9.html": [
+    1,
+    26302
+  ],
+  "data/raw/rag_cache/4d800d1cb10012712f1a3486.html": [
+    1,
+    43389
+  ],
+  "data/raw/rag_cache/4ec4acf1c23fe175d25687b2.html": [
+    1,
+    37259
+  ],
+  "data/raw/rag_cache/4f8b520fe4409ae5ed51f9d2.html": [
+    1,
+    47871
+  ],
+  "data/raw/rag_cache/53185bcf46a2050baef210b6.html": [
+    1,
+    32848
+  ],
+  "data/raw/rag_cache/53f2bc183c61072e696e8e4f.html": [
+    1,
+    35214
+  ],
+  "data/raw/rag_cache/5420ddc8b7d5884229c7df99.html": [
+    1,
+    35229
+  ],
+  "data/raw/rag_cache/547040c7faa81f870c7ca1f1.html": [
+    1,
+    31339
+  ],
+  "data/raw/rag_cache/54cfb7e0d44a218366e22b9f.html": [
+    1,
+    27089
+  ],
+  "data/raw/rag_cache/55418d8289749b3cf86cf876.html": [
+    1,
+    30811
+  ],
+  "data/raw/rag_cache/569e5e69b21f4ce1b9226e75.html": [
+    1,
+    25174
+  ],
+  "data/raw/rag_cache/56e36e0b7382f2e500eaed4e.html": [
+    1,
+    156794
+  ],
+  "data/raw/rag_cache/57897ddf55ee69cf3402bff1.html": [
+    1,
+    37108
+  ],
+  "data/raw/rag_cache/594b5af05c5c7b49d03a5f66.html": [
+    1,
+    31434
+  ],
+  "data/raw/rag_cache/5abb570ade405fa17997caa1.html": [
+    1,
+    25179
+  ],
+  "data/raw/rag_cache/5c0d08ab6a9b8841cdd42714.html": [
+    1,
+    111051
+  ],
+  "data/raw/rag_cache/5c64d08ad99d7f274cd23f11.html": [
+    1,
+    37467
+  ],
+  "data/raw/rag_cache/5caf81b8ffc232369c6bb93f.html": [
+    1,
+    138453
+  ],
+  "data/raw/rag_cache/5d290ae4c30fb48905e4b35f.html": [
+    1,
+    247123
+  ],
+  "data/raw/rag_cache/5d70f12a0437c5a0e13ee022.html": [
+    1,
+    158966
+  ],
+  "data/raw/rag_cache/5de30e2bd66214f9e3362845.html": [
+    1,
+    31085
+  ],
+  "data/raw/rag_cache/5df8cd8ffc0396e2fd3bf4de.html": [
+    1,
+    58286
+  ],
+  "data/raw/rag_cache/5f94aed6e85bfacfcf0b90a8.html": [
+    1,
+    37599
+  ],
+  "data/raw/rag_cache/5fe8c608bc3f70cf28dc25aa.html": [
+    1,
+    36481
+  ],
+  "data/raw/rag_cache/6041be80bfa52ff684bedb41.html": [
+    1,
+    24953
+  ],
+  "data/raw/rag_cache/614378509d221008d87ed81d.html": [
+    1,
+    26293
+  ],
+  "data/raw/rag_cache/6207a0e3f869635ae12a5de0.html": [
+    1,
+    32871
+  ],
+  "data/raw/rag_cache/625e865d73bb53e6a4cc1f62.html": [
+    1,
+    76340
+  ],
+  "data/raw/rag_cache/62f29e231b9c3b2b4928bf6b.html": [
+    1,
+    26605
+  ],
+  "data/raw/rag_cache/6303ed18eab0b2675a1497b1.html": [
+    1,
+    65861
+  ],
+  "data/raw/rag_cache/633f596d376e6c4b82cca91e.html": [
+    1,
+    160652
+  ],
+  "data/raw/rag_cache/646fcfb2f27e2bca54f6599f.html": [
+    1,
+    35202
+  ],
+  "data/raw/rag_cache/6559e3a01e6ea9857ea3bc6a.html": [
+    1,
+    29685
+  ],
+  "data/raw/rag_cache/665c72794067485a222230eb.html": [
+    1,
+    28726
+  ],
+  "data/raw/rag_cache/669e6e3363dac8fbf190e364.html": [
+    1,
+    28261
+  ],
+  "data/raw/rag_cache/669eeb9a988b9317e9541be6.html": [
+    1,
+    28587
+  ],
+  "data/raw/rag_cache/67e5563518262aed1d89888f.html": [
+    1,
+    42019
+  ],
+  "data/raw/rag_cache/680d4dbcc1c22ca46d13eaae.html": [
+    1,
+    31348
+  ],
+  "data/raw/rag_cache/68c9c7f69a0d7eb2c527b404.html": [
+    1,
+    35534
+  ],
+  "data/raw/rag_cache/68e43241146f46a3a48755df.html": [
+    1,
+    57846
+  ],
+  "data/raw/rag_cache/695cf0a349e0448893f344ec.html": [
+    1,
+    26316
+  ],
+  "data/raw/rag_cache/69f04e1a8bd766388c636c8b.html": [
+    1,
+    29221
+  ],
+  "data/raw/rag_cache/6a8f4063a3e811e50e0c7bdb.html": [
+    1,
+    38488
+  ],
+  "data/raw/rag_cache/6aad36b54fc4c6e9dd7b9b82.html": [
+    1,
+    29850
+  ],
+  "data/raw/rag_cache/6c030743fc3eeefc0b680ca6.html": [
+    1,
+    39473
+  ],
+  "data/raw/rag_cache/6cb7d78e71eae0896842cc30.html": [
+    1,
+    31396
+  ],
+  "data/raw/rag_cache/6cc1a02c93a71e3067ca7ada.html": [
+    1,
+    30913
+  ],
+  "data/raw/rag_cache/6ceb0a4a36dec3f64ab3d572.html": [
+    1,
+    47205
+  ],
+  "data/raw/rag_cache/6cfb04836212f1b18c807ccf.html": [
+    1,
+    149305
+  ],
+  "data/raw/rag_cache/6e4bcd986c9c6f03da646adb.html": [
+    1,
+    36892
+  ],
+  "data/raw/rag_cache/6fa480b5b67c5c78f0822195.html": [
+    1,
+    36235
+  ],
+  "data/raw/rag_cache/71296c08cba4720d44677a8e.html": [
+    1,
+    31693
+  ],
+  "data/raw/rag_cache/72c6d681f7c57fee6f8c8701.html": [
+    1,
+    40758
+  ],
+  "data/raw/rag_cache/72e8aa4550df946b5d723022.html": [
+    1,
+    32555
+  ],
+  "data/raw/rag_cache/73b6c04392ca6c3477619148.html": [
+    1,
+    137359
+  ],
+  "data/raw/rag_cache/73fbc7c52e7fddeee35b96e0.html": [
+    1,
+    118944
+  ],
+  "data/raw/rag_cache/741f631919995cbcd7b9bd56.html": [
+    1,
+    50562
+  ],
+  "data/raw/rag_cache/74770fd5f9b569a435e685a8.html": [
+    1,
+    29978
+  ],
+  "data/raw/rag_cache/74ba9a8df3b4af9ce1645151.html": [
+    1,
+    27328
+  ],
+  "data/raw/rag_cache/7589f39294313a5e8d88de40.html": [
+    1,
+    18477
+  ],
+  "data/raw/rag_cache/75f237fe88450e1f4b787990.html": [
+    1,
+    38671
+  ],
+  "data/raw/rag_cache/76bccb2b9a22911491ca5f7c.html": [
+    1,
+    24851
+  ],
+  "data/raw/rag_cache/76d60b3125aa02b47d353cd4.html": [
+    1,
+    81451
+  ],
+  "data/raw/rag_cache/76e7d1dafd90ffb3850e0fbd.html": [
+    1,
+    39106
+  ],
+  "data/raw/rag_cache/7840c43c405ab9e474af0ae7.html": [
+    1,
+    25708
+  ],
+  "data/raw/rag_cache/798e4a7905368e77bb144955.html": [
+    1,
+    26121
+  ],
+  "data/raw/rag_cache/7a3a68daff2a97407cd1e9cf.html": [
+    1,
+    28584
+  ],
+  "data/raw/rag_cache/7c1be8ca5b66bddfb391cda5.html": [
+    1,
+    25165
+  ],
+  "data/raw/rag_cache/7de60c429e1fd22988660ce6.html": [
+    1,
+    33846
+  ],
+  "data/raw/rag_cache/7f63dbda831c1d0dd2348502.html": [
+    1,
+    33527
+  ],
+  "data/raw/rag_cache/7f674b61a02ed92f6b0977ce.html": [
+    1,
+    41099
+  ],
+  "data/raw/rag_cache/7fdfb8ca62a655dc1131311c.html": [
+    1,
+    221215
+  ],
+  "data/raw/rag_cache/8047b052ace9a76738aee542.html": [
+    1,
+    26576
+  ],
+  "data/raw/rag_cache/804aed2ea83bfb2f2c270707.html": [
+    1,
+    23508
+  ],
+  "data/raw/rag_cache/80e20c86b5ddb3feaf386254.html": [
+    1,
+    41337
+  ],
+  "data/raw/rag_cache/81dd80de9d4107b52fa66933.html": [
+    1,
+    29427
+  ],
+  "data/raw/rag_cache/827782308f1ceb9c8cc14cb2.html": [
+    1,
+    52556
+  ],
+  "data/raw/rag_cache/82cd1de966e0845fcd034e6b.html": [
+    1,
+    39431
+  ],
+  "data/raw/rag_cache/83b158d29a1011b37ed7828d.html": [
+    1,
+    31565
+  ],
+  "data/raw/rag_cache/84da9415a5a6930b7743524e.html": [
+    1,
+    37239
+  ],
+  "data/raw/rag_cache/84df27fa7af78d63e7c65290.html": [
+    1,
+    35345
+  ],
+  "data/raw/rag_cache/859e4d9941c3d2386ff61589.html": [
+    1,
+    40563
+  ],
+  "data/raw/rag_cache/8705e3d0645a7e772b45bf4c.html": [
+    1,
+    281652
+  ],
+  "data/raw/rag_cache/870aed1f518c1c1c4a9a25fa.html": [
+    1,
+    35080
+  ],
+  "data/raw/rag_cache/87660575484c372e9ebb87cf.html": [
+    1,
+    149568
+  ],
+  "data/raw/rag_cache/88b6180437229b170c4100ce.html": [
+    1,
+    34350
+  ],
+  "data/raw/rag_cache/899f684778be46041d3b8b11.html": [
+    1,
+    32958
+  ],
+  "data/raw/rag_cache/8a35037f190a827e3217eb7d.html": [
+    1,
+    28873
+  ],
+  "data/raw/rag_cache/8ab6ce07b30957506c280bc6.html": [
+    1,
+    29188
+  ],
+  "data/raw/rag_cache/8afe27e88592893b9708ce57.html": [
+    1,
+    41845
+  ],
+  "data/raw/rag_cache/8b6ea0709d2c5baf1a27dd3b.html": [
+    1,
+    39467
+  ],
+  "data/raw/rag_cache/8cde94d73669de9f41313496.html": [
+    1,
+    31158
+  ],
+  "data/raw/rag_cache/8d18800cf8d5af62b5fe2550.html": [
+    1,
+    25135
+  ],
+  "data/raw/rag_cache/8d66a7f3298e0e114926959d.html": [
+    1,
+    37242
+  ],
+  "data/raw/rag_cache/8e029cc643111e02ee32fd79.html": [
+    1,
+    169185
+  ],
+  "data/raw/rag_cache/8e39a420f610e095c5297f42.html": [
+    1,
+    28692
+  ],
+  "data/raw/rag_cache/8ff2d225de3164d86d1d29b6.html": [
+    1,
+    78600
+  ],
+  "data/raw/rag_cache/902592aee6bf6746ac63917d.html": [
+    1,
+    39095
+  ],
+  "data/raw/rag_cache/902f761d26f032ab6123a2b5.html": [
+    1,
+    39857
+  ],
+  "data/raw/rag_cache/9177f0910bc2e845bab1fd30.html": [
+    1,
+    25806
+  ],
+  "data/raw/rag_cache/91b33284bd11c61d37c0e3be.html": [
+    1,
+    35825
+  ],
+  "data/raw/rag_cache/91b8816edbd5947d90e62b0e.html": [
+    1,
+    28651
+  ],
+  "data/raw/rag_cache/92f7d4639311da920f57ff9f.html": [
+    1,
+    35152
+  ],
+  "data/raw/rag_cache/944fcf8a4491bd24199d9b80.html": [
+    1,
+    37486
+  ],
+  "data/raw/rag_cache/9459860b05af0b63877c9f80.html": [
+    1,
+    31993
+  ],
+  "data/raw/rag_cache/946dab5eda25becac5791039.html": [
+    1,
+    60520
+  ],
+  "data/raw/rag_cache/94c91a59f10b8fb767359e17.html": [
+    1,
+    26860
+  ],
+  "data/raw/rag_cache/9570112e06708fe5b65f0746.html": [
+    1,
+    25452
+  ],
+  "data/raw/rag_cache/95e7acbadf4dee046fc9db90.html": [
+    1,
+    29964
+  ],
+  "data/raw/rag_cache/9626b7b3858dc4f7976d410f.html": [
+    1,
+    25267
+  ],
+  "data/raw/rag_cache/964baf2fd1d4b6162151c741.html": [
+    1,
+    30994
+  ],
+  "data/raw/rag_cache/96b48d692f6a7ba3f54aa0e3.html": [
+    1,
+    41253
+  ],
+  "data/raw/rag_cache/96ceccf19c8a108e552e0738.html": [
+    1,
+    55062
+  ],
+  "data/raw/rag_cache/97522474afcb113bdaae81f7.html": [
+    1,
+    32548
+  ],
+  "data/raw/rag_cache/97fe693c86296105e6ddee5e.html": [
+    1,
+    32463
+  ],
+  "data/raw/rag_cache/985aa4909185eefe9cbd524e.html": [
+    1,
+    142238
+  ],
+  "data/raw/rag_cache/995f2a4f952350418c8c596e.html": [
+    1,
+    27230
+  ],
+  "data/raw/rag_cache/9ad82d1b0a1a1a45c0f9f877.html": [
+    1,
+    53064
+  ],
+  "data/raw/rag_cache/9b2251e4934567d754fcdddd.html": [
+    1,
+    34753
+  ],
+  "data/raw/rag_cache/9bcff9f75dbef7c586b8f832.html": [
+    1,
+    33618
+  ],
+  "data/raw/rag_cache/9c8cf96945103617d5bbdd7c.html": [
+    1,
+    222369
+  ],
+  "data/raw/rag_cache/9ce34429b8f729114e5f2390.html": [
+    1,
+    37954
+  ],
+  "data/raw/rag_cache/9f1a6d1a53bc9e80ec739a35.html": [
+    1,
+    32468
+  ],
+  "data/raw/rag_cache/9f49e51bbbdf1b1d43101b41.html": [
+    1,
+    28335
+  ],
+  "data/raw/rag_cache/9f4ca98b65f85e8af8a8d67e.html": [
+    1,
+    25468
+  ],
+  "data/raw/rag_cache/9f640f61969590a03727c3dc.html": [
+    1,
+    33954
+  ],
+  "data/raw/rag_cache/a0e699c30b3321fc00d3db7a.html": [
+    1,
+    36177
+  ],
+  "data/raw/rag_cache/a14c4fee444405b24686ad40.html": [
+    1,
+    44699
+  ],
+  "data/raw/rag_cache/a1b5ae406bca1826d32853d9.html": [
+    1,
+    30396
+  ],
+  "data/raw/rag_cache/a1cf9eba780fdd6a4c30a5cd.html": [
+    1,
+    34622
+  ],
+  "data/raw/rag_cache/a2672a277e7a155cf78960c4.html": [
+    1,
+    51927
+  ],
+  "data/raw/rag_cache/a3e41cb22e019efd1c77bf50.html": [
+    1,
+    33041
+  ],
+  "data/raw/rag_cache/a46f8cc7a81c3c736007bde5.html": [
+    1,
+    25795
+  ],
+  "data/raw/rag_cache/a4f7f78acb8224e625dbc7a7.html": [
+    1,
+    25889
+  ],
+  "data/raw/rag_cache/a7165edcb6fb43852c62e1b2.html": [
+    1,
+    42064
+  ],
+  "data/raw/rag_cache/aa80002e5535e7eb0e7a6d01.html": [
+    1,
+    24948
+  ],
+  "data/raw/rag_cache/aa8af27194c0c5c2ea901701.html": [
+    1,
+    56818
+  ],
+  "data/raw/rag_cache/aac52558c16d8ec6c36736c7.html": [
+    1,
+    133956
+  ],
+  "data/raw/rag_cache/ab8c9e5405b50995a80a22f2.html": [
+    1,
+    36313
+  ],
+  "data/raw/rag_cache/ad47fe6b330b54f598f9bf43.html": [
+    1,
+    32208
+  ],
+  "data/raw/rag_cache/aef8a9428b8aac73cdc9e1d7.html": [
+    1,
+    31903
+  ],
+  "data/raw/rag_cache/af435a426a2ece7d265d689c.html": [
+    1,
+    28365
+  ],
+  "data/raw/rag_cache/af551ead582c133823267820.html": [
+    1,
+    73673
+  ],
+  "data/raw/rag_cache/all_extension_pages.json": [
+    1,
+    2435595
+  ],
+  "data/raw/rag_cache/b072318fd3bce80ac0382702.html": [
+    1,
+    26059
+  ],
+  "data/raw/rag_cache/b0d9df71f7a8c73585cbc90a.html": [
+    1,
+    26397
+  ],
+  "data/raw/rag_cache/b116189b8dc2d60797147861.html": [
+    1,
+    30497
+  ],
+  "data/raw/rag_cache/b14e5e9d5a210f62aecc3339.html": [
+    1,
+    36787
+  ],
+  "data/raw/rag_cache/b1d5603091dce8e10235c25d.html": [
+    1,
+    231914
+  ],
+  "data/raw/rag_cache/b1e15b8204784097b575d634.html": [
+    1,
+    38645
+  ],
+  "data/raw/rag_cache/b1eb9999365ce5262b705e32.html": [
+    1,
+    32775
+  ],
+  "data/raw/rag_cache/b24ffa0fce38e4197f837132.html": [
+    1,
+    50560
+  ],
+  "data/raw/rag_cache/b251d7437f27d2b1faf8787c.html": [
+    1,
+    30220
+  ],
+  "data/raw/rag_cache/b3012ec2f92d348289f50458.html": [
+    1,
+    34753
+  ],
+  "data/raw/rag_cache/b30ee1491a9e6a06a0b19e0c.html": [
+    1,
+    147243
+  ],
+  "data/raw/rag_cache/b36fa15b65e1cf87f8bd4f3d.html": [
+    1,
+    36703
+  ],
+  "data/raw/rag_cache/b4aab92d5f17476ed49ad9c6.html": [
+    1,
+    32562
+  ],
+  "data/raw/rag_cache/b4d3b27fedfbcb2a56aa7b74.html": [
+    1,
+    38816
+  ],
+  "data/raw/rag_cache/b58bbf1b101138c4dbb3ad57.html": [
+    1,
+    40083
+  ],
+  "data/raw/rag_cache/b605c92995e2b7987d6f9d60.html": [
+    1,
+    30770
+  ],
+  "data/raw/rag_cache/b86c8fedf0f3b0858ea24bbc.html": [
+    1,
+    33503
+  ],
+  "data/raw/rag_cache/b88f6733e96c8bfa52cf114a.html": [
+    1,
+    30686
+  ],
+  "data/raw/rag_cache/b8fc8b1954ea6b56750b28b9.html": [
+    1,
+    27239
+  ],
+  "data/raw/rag_cache/ba50f2f3a73debd97af928ab.html": [
+    1,
+    85014
+  ],
+  "data/raw/rag_cache/baae674c19a9bac34541daf7.html": [
+    1,
+    34589
+  ],
+  "data/raw/rag_cache/bab6a06e9f9be2cbaff94d4b.html": [
+    1,
+    36470
+  ],
+  "data/raw/rag_cache/bb1f8f270cde9db1ef6623a6.html": [
+    1,
+    26977
+  ],
+  "data/raw/rag_cache/bb476689a0240dfd9afa7962.html": [
+    1,
+    26280
+  ],
+  "data/raw/rag_cache/bbc86faf654b74dab4596300.html": [
+    1,
+    26135
+  ],
+  "data/raw/rag_cache/bbc9657a250c8b9ac3fcd29d.html": [
+    1,
+    31766
+  ],
+  "data/raw/rag_cache/bc3a3f18fbfe68d24ea418f1.html": [
+    1,
+    25952
+  ],
+  "data/raw/rag_cache/bc914474acc5ea58205318f4.html": [
+    1,
+    155850
+  ],
+  "data/raw/rag_cache/bcf1b9b913e3cc712a28069e.html": [
+    1,
+    29618
+  ],
+  "data/raw/rag_cache/bd4c86377b82c3397fd51947.html": [
+    1,
+    58137
+  ],
+  "data/raw/rag_cache/bdc564deb3c698927ca2fe48.html": [
+    1,
+    37841
+  ],
+  "data/raw/rag_cache/be02c43aed1cb88c52b86bca.html": [
+    1,
+    36280
+  ],
+  "data/raw/rag_cache/bf0399b7e2e67a44fbc2ac8b.html": [
+    1,
+    37472
+  ],
+  "data/raw/rag_cache/bf1f1fdc5821694e580b9a9d.html": [
+    1,
+    50447
+  ],
+  "data/raw/rag_cache/bfb6a5ed9369282d3142f776.html": [
+    1,
+    26998
+  ],
+  "data/raw/rag_cache/c16d3f21ff415012fe660239.html": [
+    1,
+    35147
+  ],
+  "data/raw/rag_cache/c2afeb238c1adadf8bdbb903.html": [
+    1,
+    32115
+  ],
+  "data/raw/rag_cache/c310d3536c07b5f243e3b220.html": [
+    1,
+    26435
+  ],
+  "data/raw/rag_cache/c3682b12403365ea405fa9b1.html": [
+    1,
+    26583
+  ],
+  "data/raw/rag_cache/c3e4dee62638fff63ca77221.html": [
+    1,
+    31763
+  ],
+  "data/raw/rag_cache/c3e8f6d83e30c945bebc45df.html": [
+    1,
+    30916
+  ],
+  "data/raw/rag_cache/c58a102bc9c16cbba905ebb4.html": [
+    1,
+    37309
+  ],
+  "data/raw/rag_cache/c6a837585d25fb65a3972c37.html": [
+    1,
+    61885
+  ],
+  "data/raw/rag_cache/c6dcf2c8202f36c34f6adaf5.html": [
+    1,
+    56809
+  ],
+  "data/raw/rag_cache/c703a85406948f72f993f3c0.html": [
+    1,
+    25101
+  ],
+  "data/raw/rag_cache/c7ecbcfd9fb5a601954750db.html": [
+    1,
+    43389
+  ],
+  "data/raw/rag_cache/c805b8fbbc765afd7e0af496.html": [
+    1,
+    25288
+  ],
+  "data/raw/rag_cache/c92d4ea940fac052c6dfa20b.html": [
+    1,
+    33547
+  ],
+  "data/raw/rag_cache/c930ed0b7273d157147fe318.html": [
+    1,
+    85014
+  ],
+  "data/raw/rag_cache/ca8a775c79022c3165ffd939.html": [
+    1,
+    28805
+  ],
+  "data/raw/rag_cache/cba1bb90a627be5e9ccda552.html": [
+    1,
+    30150
+  ],
+  "data/raw/rag_cache/cc3c6a6e4ab8cb86a8fc4c1d.html": [
+    1,
+    36731
+  ],
+  "data/raw/rag_cache/cdca9e26fb574f8c172bdd7d.html": [
+    1,
+    32387
+  ],
+  "data/raw/rag_cache/ce18c991279141018584c872.html": [
+    1,
+    27210
+  ],
+  "data/raw/rag_cache/ce470edcf897112fcec43a62.html": [
+    1,
+    26761
+  ],
+  "data/raw/rag_cache/cf74a63946b64aaa7f28890a.html": [
+    1,
+    26584
+  ],
+  "data/raw/rag_cache/cfcee6153763343813118ad0.html": [
+    1,
+    38877
+  ],
+  "data/raw/rag_cache/d0fa20bd02d94761ddf81457.html": [
+    1,
+    46198
+  ],
+  "data/raw/rag_cache/d219dcddbbe2a7669eec6eb3.html": [
+    1,
+    39842
+  ],
+  "data/raw/rag_cache/d22510c8ce62db0c7d6de42d.html": [
+    1,
+    34532
+  ],
+  "data/raw/rag_cache/d2db9a5f3e06c777e8b8ff61.html": [
+    1,
+    38049
+  ],
+  "data/raw/rag_cache/d3a217ff392f306177f9015f.html": [
+    1,
+    64921
+  ],
+  "data/raw/rag_cache/d43ebb50b14c3fc508a7452a.html": [
+    1,
+    25426
+  ],
+  "data/raw/rag_cache/d57f44db854e3768ba9a33a8.html": [
+    1,
+    25591
+  ],
+  "data/raw/rag_cache/d5c33775930e9d6df63a0e3a.html": [
+    1,
+    60080
+  ],
+  "data/raw/rag_cache/d6a554bdfcff3a49b4df3862.html": [
+    1,
+    24690
+  ],
+  "data/raw/rag_cache/d70f807a81b2cc2a09eda8fd.html": [
+    1,
+    46733
+  ],
+  "data/raw/rag_cache/d7cb3e9a97de42a2623d271d.html": [
+    1,
+    165123
+  ],
+  "data/raw/rag_cache/d81ac5d82acd80abb8e63a90.html": [
+    1,
+    26054
+  ],
+  "data/raw/rag_cache/d9ffb1b5121882385bb6e9d2.html": [
+    1,
+    29843
+  ],
+  "data/raw/rag_cache/dc5e28d12a511e41ff5bf1c5.html": [
+    1,
+    65506
+  ],
+  "data/raw/rag_cache/dd79a6377f676ce471e4ab65.html": [
+    1,
+    34820
+  ],
+  "data/raw/rag_cache/dd96b2927d52cf8d60714567.html": [
+    1,
+    36730
+  ],
+  "data/raw/rag_cache/de2bf7177a01f59654b05bce.html": [
+    1,
+    55721
+  ],
+  "data/raw/rag_cache/de366bc67625ff45f3fe9a8a.html": [
+    1,
+    44248
+  ],
+  "data/raw/rag_cache/de55e9c21e089682bde9bcc4.html": [
+    1,
+    27120
+  ],
+  "data/raw/rag_cache/df610491b0a288d0f5a1842b.html": [
+    1,
+    32896
+  ],
+  "data/raw/rag_cache/dfb1091020329d458d389eae.html": [
+    1,
+    29721
+  ],
+  "data/raw/rag_cache/dfdcbd833c6bf73d72c7c8f2.html": [
+    1,
+    58514
+  ],
+  "data/raw/rag_cache/e0502c2e7ceff8a71d1b51fc.html": [
+    1,
+    37006
+  ],
+  "data/raw/rag_cache/e09285bf31620b3227f22ce3.html": [
+    1,
+    25085
+  ],
+  "data/raw/rag_cache/e13561e8ff3f3ab36d8167a4.html": [
+    1,
+    48612
+  ],
+  "data/raw/rag_cache/e14f4c9d1ec62b7eef6fba77.html": [
+    1,
+    28082
+  ],
+  "data/raw/rag_cache/e1c2adf0ce749029b4bd5d0b.html": [
+    1,
+    114238
+  ],
+  "data/raw/rag_cache/e1c37235477cbfa407bcaffe.html": [
+    1,
+    35419
+  ],
+  "data/raw/rag_cache/e21fdfcb7055e03653dce013.html": [
+    1,
+    30531
+  ],
+  "data/raw/rag_cache/e33a2104e23a277578a4b195.html": [
+    1,
+    33107
+  ],
+  "data/raw/rag_cache/e346cc4f7583a9e22cee6691.html": [
+    1,
+    69624
+  ],
+  "data/raw/rag_cache/e40188eba7ce5899b0dd1e51.html": [
+    1,
+    39318
+  ],
+  "data/raw/rag_cache/e4cd1e5a4cf3109ff10b1d0c.html": [
+    1,
+    34666
+  ],
+  "data/raw/rag_cache/e5370373301ed6f82fef6ac0.html": [
+    1,
+    24983
+  ],
+  "data/raw/rag_cache/e5598fce3f10c616d6ee840d.html": [
+    1,
+    32646
+  ],
+  "data/raw/rag_cache/e5e57c0612d97a30ca67c733.html": [
+    1,
+    58137
+  ],
+  "data/raw/rag_cache/e63d0e6c5f4dfba8e1d4963c.html": [
+    1,
+    32956
+  ],
+  "data/raw/rag_cache/e6e3b94c7e6450421ed2eb1d.html": [
+    1,
+    53799
+  ],
+  "data/raw/rag_cache/e7dfee11c8329e640c8ce7a7.html": [
+    1,
+    156063
+  ],
+  "data/raw/rag_cache/e901418cb8601a8afafea40b.html": [
+    1,
+    33801
+  ],
+  "data/raw/rag_cache/e905f9ebbbb5032964979b8f.html": [
+    1,
+    30477
+  ],
+  "data/raw/rag_cache/e917bca87f1b2c254fda2513.html": [
+    1,
+    171835
+  ],
+  "data/raw/rag_cache/e942e07f51d8e115a44e9fa6.html": [
+    1,
+    30254
+  ],
+  "data/raw/rag_cache/eb14b6fb6febaa18ef323f4a.html": [
+    1,
+    29583
+  ],
+  "data/raw/rag_cache/ebdba7db653e43cd369f4947.html": [
+    1,
+    30800
+  ],
+  "data/raw/rag_cache/ec13ad86c83cd8d9ad077b2c.html": [
+    1,
+    33830
+  ],
+  "data/raw/rag_cache/ec7c6932b19014056680576f.html": [
+    1,
+    32983
+  ],
+  "data/raw/rag_cache/ed493a57f55c42701b3de267.html": [
+    1,
+    38703
+  ],
+  "data/raw/rag_cache/ee552a8e239588609d0ec712.html": [
+    1,
+    24926
+  ],
+  "data/raw/rag_cache/ee7e82105d23db04ef50a8e6.html": [
+    1,
+    24216
+  ],
+  "data/raw/rag_cache/epmc_01bc96883a5c7ef4546e.json": [
+    1,
+    5121
+  ],
+  "data/raw/rag_cache/epmc_028b1df42a8faf374f68.json": [
+    1,
+    7200
+  ],
+  "data/raw/rag_cache/epmc_07124fde6c9527b7cb06.json": [
+    1,
+    2
+  ],
+  "data/raw/rag_cache/epmc_071761ae0201547c2ec3.json": [
+    1,
+    5952
+  ],
+  "data/raw/rag_cache/epmc_0903cf45b104b86bacb9.json": [
+    1,
+    7232
+  ],
+  "data/raw/rag_cache/epmc_09663a0c4b8bf2584f7d.json": [
+    1,
+    7599
+  ],
+  "data/raw/rag_cache/epmc_0ae8f8894a9cc8e99ea2.json": [
+    1,
+    4889
+  ],
+  "data/raw/rag_cache/epmc_0ee8cb61ff49fc1c4186.json": [
+    1,
+    3444
+  ],
+  "data/raw/rag_cache/epmc_114606dd7d8114b3633d.json": [
+    1,
+    4449
+  ],
+  "data/raw/rag_cache/epmc_15c39fbaa60ef4ee0e48.json": [
+    1,
+    2
+  ],
+  "data/raw/rag_cache/epmc_16a53f5af5ecbbb76268.json": [
+    1,
+    4536
+  ],
+  "data/raw/rag_cache/epmc_1e616617f4321ff6207e.json": [
+    1,
+    4016
+  ],
+  "data/raw/rag_cache/epmc_1f676166c8bb98684874.json": [
+    1,
+    2
+  ],
+  "data/raw/rag_cache/epmc_22a03ca86403d8975db3.json": [
+    1,
+    2
+  ],
+  "data/raw/rag_cache/epmc_27a3e7654855c7f7751f.json": [
+    1,
+    6721
+  ],
+  "data/raw/rag_cache/epmc_2d2aae80b54aeef5c78c.json": [
+    1,
+    2
+  ],
+  "data/raw/rag_cache/epmc_31aa46c7dc24701f548f.json": [
+    1,
+    5683
+  ],
+  "data/raw/rag_cache/epmc_338e8c36d14e635d3f6f.json": [
+    1,
+    2
+  ],
+  "data/raw/rag_cache/epmc_341e820d765204ed8221.json": [
+    1,
+    2
+  ],
+  "data/raw/rag_cache/epmc_36873b4f099805d6b28e.json": [
+    1,
+    2
+  ],
+  "data/raw/rag_cache/epmc_368b80e94c7e2633a620.json": [
+    1,
+    2
+  ],
+  "data/raw/rag_cache/epmc_3b05d6bbacc201b61bd3.json": [
+    1,
+    6537
+  ],
+  "data/raw/rag_cache/epmc_3ba57be66f4d12528d30.json": [
+    1,
+    8364
+  ],
+  "data/raw/rag_cache/epmc_3bc8bcd2ca31be6495ef.json": [
+    1,
+    2
+  ],
+  "data/raw/rag_cache/epmc_42fdcdb1c12b51859b23.json": [
+    1,
+    6211
+  ],
+  "data/raw/rag_cache/epmc_45664911b1cb0c6f16e3.json": [
+    1,
+    6007
+  ],
+  "data/raw/rag_cache/epmc_490dedf4f9024359f87f.json": [
+    1,
+    6203
+  ],
+  "data/raw/rag_cache/epmc_4b6185f7d3b357ca7f71.json": [
+    1,
+    2
+  ],
+  "data/raw/rag_cache/epmc_51a166b85b73b41337bb.json": [
+    1,
+    3901
+  ],
+  "data/raw/rag_cache/epmc_52a29179058b0d5cfae2.json": [
+    1,
+    5436
+  ],
+  "data/raw/rag_cache/epmc_5483e47a9ada47a1160a.json": [
+    1,
+    5395
+  ],
+  "data/raw/rag_cache/epmc_5681aa10bb2cd23a2cf8.json": [
+    1,
+    5780
+  ],
+  "data/raw/rag_cache/epmc_5748a5b3a932ca619655.json": [
+    1,
+    5731
+  ],
+  "data/raw/rag_cache/epmc_57ddd8b6b4a0eec51144.json": [
+    1,
+    2
+  ],
+  "data/raw/rag_cache/epmc_58142f4bb555bc5fcc26.json": [
+    1,
+    6016
+  ],
+  "data/raw/rag_cache/epmc_5acdfa41992058c05b73.json": [
+    1,
+    3323
+  ],
+  "data/raw/rag_cache/epmc_5cd71a649cbca8beaa24.json": [
+    1,
+    2
+  ],
+  "data/raw/rag_cache/epmc_60b3ef3bf82b8a6ed545.json": [
+    1,
+    2
+  ],
+  "data/raw/rag_cache/epmc_65e68cc07a3f46775ac1.json": [
+    1,
+    4941
+  ],
+  "data/raw/rag_cache/epmc_662ea955e2031b81939f.json": [
+    1,
+    6079
+  ],
+  "data/raw/rag_cache/epmc_68b4c1fd48ba18ff6dd1.json": [
+    1,
+    2
+  ],
+  "data/raw/rag_cache/epmc_69ea541494888f47a71c.json": [
+    1,
+    5473
+  ],
+  "data/raw/rag_cache/epmc_6f4ceef6dd0adbe27883.json": [
+    1,
+    5671
+  ],
+  "data/raw/rag_cache/epmc_701e9f587a22b51c2564.json": [
+    1,
+    2
+  ],
+  "data/raw/rag_cache/epmc_725ff6571bdeb78c0148.json": [
+    1,
+    5520
+  ],
+  "data/raw/rag_cache/epmc_77562be4d1cb72f78bd9.json": [
+    1,
+    2
+  ],
+  "data/raw/rag_cache/epmc_7a5594fa8f3a090ee8af.json": [
+    1,
+    6532
+  ],
+  "data/raw/rag_cache/epmc_7dfb50a064ffc5951082.json": [
+    1,
+    3761
+  ],
+  "data/raw/rag_cache/epmc_800fc0272aab6b589eb1.json": [
+    1,
+    6505
+  ],
+  "data/raw/rag_cache/epmc_81a55f43cf757d95e7fb.json": [
+    1,
+    6033
+  ],
+  "data/raw/rag_cache/epmc_81e8be85c35ab051d846.json": [
+    1,
+    6740
+  ],
+  "data/raw/rag_cache/epmc_84d1b8ec159d8903b6a6.json": [
+    1,
+    5752
+  ],
+  "data/raw/rag_cache/epmc_881e6c690fddcebe8a7f.json": [
+    1,
+    2
+  ],
+  "data/raw/rag_cache/epmc_88968b97e92722f91f26.json": [
+    1,
+    2
+  ],
+  "data/raw/rag_cache/epmc_8f7d71e3e6a341a0902f.json": [
+    1,
+    7681
+  ],
+  "data/raw/rag_cache/epmc_8faa39be32ff65613da6.json": [
+    1,
+    5656
+  ],
+  "data/raw/rag_cache/epmc_9221bb69475abf4a2190.json": [
+    1,
+    7040
+  ],
+  "data/raw/rag_cache/epmc_93882d4554f515f54d76.json": [
+    1,
+    5365
+  ],
+  "data/raw/rag_cache/epmc_9676946e20cdbd3edbe7.json": [
+    1,
+    5161
+  ],
+  "data/raw/rag_cache/epmc_96a52ad3faf346d64f6a.json": [
+    1,
+    5402
+  ],
+  "data/raw/rag_cache/epmc_9828853e6fca4901cfa7.json": [
+    1,
+    2
+  ],
+  "data/raw/rag_cache/epmc_987de8a25df7b8c5eac7.json": [
+    1,
+    7763
+  ],
+  "data/raw/rag_cache/epmc_988a3e17c79fe1a5fe3f.json": [
+    1,
+    6067
+  ],
+  "data/raw/rag_cache/epmc_9e450b13f453d12ce461.json": [
+    1,
+    5510
+  ],
+  "data/raw/rag_cache/epmc_a0a23fc89022d6039851.json": [
+    1,
+    5532
+  ],
+  "data/raw/rag_cache/epmc_a0df260c7f2d0e582d46.json": [
+    1,
+    2
+  ],
+  "data/raw/rag_cache/epmc_a1ecabda577c9ae7995c.json": [
+    1,
+    2
+  ],
+  "data/raw/rag_cache/epmc_a3a92e71a54f02574bd8.json": [
+    1,
+    4851
+  ],
+  "data/raw/rag_cache/epmc_a48eb37e315611c112ae.json": [
+    1,
+    4437
+  ],
+  "data/raw/rag_cache/epmc_a4b4e71c0d72d7943fcb.json": [
+    1,
+    5041
+  ],
+  "data/raw/rag_cache/epmc_a56982987cd145c4ee59.json": [
+    1,
+    2
+  ],
+  "data/raw/rag_cache/epmc_a6bb30fa13cc6b9ae664.json": [
+    1,
+    6378
+  ],
+  "data/raw/rag_cache/epmc_abc81a90d0b5e9ad6ecc.json": [
+    1,
+    6346
+  ],
+  "data/raw/rag_cache/epmc_abf7332d9916b84334e7.json": [
+    1,
+    6403
+  ],
+  "data/raw/rag_cache/epmc_ad09b471df34ac568e23.json": [
+    1,
+    2
+  ],
+  "data/raw/rag_cache/epmc_ada1f87f10e16c9adaff.json": [
+    1,
+    4097
+  ],
+  "data/raw/rag_cache/epmc_all108_abstracts.json": [
+    1,
+    578537
+  ],
+  "data/raw/rag_cache/epmc_b19e61c56d2d66535940.json": [
+    1,
+    4938
+  ],
+  "data/raw/rag_cache/epmc_b253391baaf36576c131.json": [
+    1,
+    5577
+  ],
+  "data/raw/rag_cache/epmc_b683634ecea00add95c4.json": [
+    1,
+    8050
+  ],
+  "data/raw/rag_cache/epmc_b7b9a2db1e26817597f2.json": [
+    1,
+    8141
+  ],
+  "data/raw/rag_cache/epmc_be7e96a2e6911b74ef9c.json": [
+    1,
+    5789
+  ],
+  "data/raw/rag_cache/epmc_c436aac424a4f05016e6.json": [
+    1,
+    4938
+  ],
+  "data/raw/rag_cache/epmc_c6a806a656eeb928efab.json": [
+    1,
+    6808
+  ],
+  "data/raw/rag_cache/epmc_c7d2c07d60a64afec466.json": [
+    1,
+    6493
+  ],
+  "data/raw/rag_cache/epmc_c88ea04efc897de6221e.json": [
+    1,
+    2
+  ],
+  "data/raw/rag_cache/epmc_c8cdc85a00ad85982790.json": [
+    1,
+    6655
+  ],
+  "data/raw/rag_cache/epmc_c9c01bd2d45c61f43819.json": [
+    1,
+    5096
+  ],
+  "data/raw/rag_cache/epmc_c9ede011b331dd48008a.json": [
+    1,
+    5893
+  ],
+  "data/raw/rag_cache/epmc_ca31937ad295137e7b71.json": [
+    1,
+    2
+  ],
+  "data/raw/rag_cache/epmc_cd0374e5144f9af3c2eb.json": [
+    1,
+    5893
+  ],
+  "data/raw/rag_cache/epmc_cfe7258d8f94ffb3052c.json": [
+    1,
+    4218
+  ],
+  "data/raw/rag_cache/epmc_d0af728707f9835fbdad.json": [
+    1,
+    2
+  ],
+  "data/raw/rag_cache/epmc_d569b886b22c3276d3f7.json": [
+    1,
+    4694
+  ],
+  "data/raw/rag_cache/epmc_d5fdb9ba8664825c2b5d.json": [
+    1,
+    5854
+  ],
+  "data/raw/rag_cache/epmc_d8a5f9c60627807a71d7.json": [
+    1,
+    4452
+  ],
+  "data/raw/rag_cache/epmc_e0175c9cc09e6d477fde.json": [
+    1,
+    5301
+  ],
+  "data/raw/rag_cache/epmc_e1cb809358d1f3dccd4d.json": [
+    1,
+    5177
+  ],
+  "data/raw/rag_cache/epmc_e5389fecb06868f777ef.json": [
+    1,
+    3556
+  ],
+  "data/raw/rag_cache/epmc_eb9730fe3d1fedfb081f.json": [
+    1,
+    2
+  ],
+  "data/raw/rag_cache/epmc_f268ea632758c14be353.json": [
+    1,
+    5925
+  ],
+  "data/raw/rag_cache/epmc_f8a7f2cefc0e373624a6.json": [
+    1,
+    2
+  ],
+  "data/raw/rag_cache/epmc_fa9233321635fdaf4a63.json": [
+    1,
+    2
+  ],
+  "data/raw/rag_cache/epmc_fc2293666b6b50ef8226.json": [
+    1,
+    5853
+  ],
+  "data/raw/rag_cache/epmc_ff3300c40eb3f213ce1c.json": [
+    1,
+    6000
+  ],
+  "data/raw/rag_cache/epmc_ff4cf914d714870752d6.json": [
+    1,
+    2
+  ],
+  "data/raw/rag_cache/epmc_ffc7d082fcd58c0fd3d3.json": [
+    1,
+    6856
+  ],
+  "data/raw/rag_cache/epmc_ffd4fc2dfeaff2848375.json": [
+    1,
+    5188
+  ],
+  "data/raw/rag_cache/epmc_ffe6e8e4bc862c6b0368.json": [
+    1,
+    8235
+  ],
+  "data/raw/rag_cache/f0547911e7b177fb37a5488f.html": [
+    1,
+    26097
+  ],
+  "data/raw/rag_cache/f3ebf13c6b82a1e779b71bfb.html": [
+    1,
+    26543
+  ],
+  "data/raw/rag_cache/f56befb89937ddac5abb5f88.html": [
+    1,
+    35086
+  ],
+  "data/raw/rag_cache/f6ac1f4f7d2f34f05fe035c6.html": [
+    1,
+    68380
+  ],
+  "data/raw/rag_cache/f6c03efdb51ba67214e188d8.html": [
+    1,
+    25896
+  ],
+  "data/raw/rag_cache/f6f5cf48c447bafd08b745c1.html": [
+    1,
+    347136
+  ],
+  "data/raw/rag_cache/f78fe18149ff4652f8c4203f.html": [
+    1,
+    37853
+  ],
+  "data/raw/rag_cache/f84237c8a8c77c8f1334a888.html": [
+    1,
+    32660
+  ],
+  "data/raw/rag_cache/f84d76dc3ccae87d2b924993.html": [
+    1,
+    25265
+  ],
+  "data/raw/rag_cache/f884d0f2cb1f01cf2071f4a3.html": [
+    1,
+    33171
+  ],
+  "data/raw/rag_cache/f88d2d69d3cece1f4eb3dd82.html": [
+    1,
+    160120
+  ],
+  "data/raw/rag_cache/f8d13b95074948fd9f8d3ff8.html": [
+    1,
+    25309
+  ],
+  "data/raw/rag_cache/f92c166cb32e2bccc1fce408.html": [
+    1,
+    30900
+  ],
+  "data/raw/rag_cache/fc157f84b0269b3a92b0109f.html": [
+    1,
+    53038
+  ],
+  "data/raw/rag_cache/fc3c44b7114bb602c9313687.html": [
+    1,
+    28738
+  ],
+  "data/raw/rag_cache/fcaf557f4663fcf852ab2c5a.html": [
+    1,
+    28100
+  ],
+  "data/raw/rag_cache/fd1c8739be2c02869217dfae.html": [
+    1,
+    154536
+  ],
+  "data/raw/rag_cache/fd859287eb73a28adb268a77.html": [
+    1,
+    24423
+  ],
+  "data/raw/rag_cache/fdcaaab20da855ea29d6507a.html": [
+    1,
+    36216
+  ],
+  "data/raw/rag_cache/fe4a669ab8f6846b029c926b.html": [
+    1,
+    40903
+  ],
+  "data/raw/rag_cache/fe6327004cbc904e1993ec8a.html": [
+    1,
+    34270
+  ],
+  "data/raw/rag_cache/ff32988969b7dc3997db2ccc.html": [
+    1,
+    32810
+  ],
+  "data/raw/rag_cache/ff782069cfcc5945df61bc76.html": [
+    1,
+    41133
+  ],
+  "data/raw/rag_cache/scraped_extension_pages.json": [
+    1,
+    768161
+  ],
+  "data/raw/text/BAAI__IndustryCorpus_agriculture": [
+    2,
+    441147366
+  ],
+  "data/raw/text/CABInternational__Plant-Health-Content": [
+    18,
+    26390
+  ],
+  "data/raw/text/flamiinngo__agronomy-qa-agriculture": [
+    5,
+    563071
+  ],
+  "data/raw/text/KisanVaani__agriculture-qa-english-only": [
+    5,
+    1971716
+  ],
+  "data/raw/text/manifesta__verified-agronomy-17k": [
+    7,
+    17105463
+  ],
+  "data/raw/text/talhakk__agriculture-qa": [
+    5,
+    4545525
+  ],
+  "data/raw/text/wikipedia": [
+    1,
+    2078329
+  ],
+  "data/staged/images/hf_agml_soybean_brazil": [
+    2,
+    865233140
+  ],
+  "data/staged/images/mendeley_multifruit_fhbvmpcyy2": [
+    9860,
+    393580998
+  ],
+  "data/staged/images/mendeley_tricrop_m4m6j2tjfj": [
+    9543,
+    400419081
+  ],
+  "data/staged/images/zenodo_asdid_soybean_7304859": [
+    380,
+    2017351685
+  ],
+  "data/staged/images/zenodo_citrus_11148332": [
+    1,
+    4498
+  ]
+}

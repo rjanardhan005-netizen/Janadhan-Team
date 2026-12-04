@@ -1,0 +1,12 @@
+{
+  "shard": "pretrain_train_part_001.jsonl",
+  "bin": "pretrain_train_part_001.bin",
+  "len_npy": "pretrain_train_part_001.len.npy",
+  "docs": 74786,
+  "raw_tokens": 111019627,
+  "target_tokens": 55601126,
+  "micro_batches": 27413,
+  "optimizer_steps": 6853,
+  "token_budget": 2048,
+  "accum": 4
+}

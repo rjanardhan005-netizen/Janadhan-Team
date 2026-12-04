@@ -1,0 +1,17 @@
+# PhytoSim-AI — Final Module Status Table
+
+**Application Root:** `C:\Users\Janardhan\Desktop\Project\PhytoSim-AI`  
+**Audit Mode:** Independent QA & Research Audit (Strictly Non-LLM)  
+**Hardware Verified:** NVIDIA GeForce RTX 4050 Laptop GPU (`torch 2.5.1+cu121`, `cuda=True`) + CPU-only `.venv` fallback
+
+| Module | Implementation | Runtime / Env | Verified Status | Evidence & Key Metrics |
+| :--- | :--- | :--- | :--- | :--- |
+| **CVDDM & Severity** | `PaperCVDDMPredictor` (`src/phytosim_v4/cvddm_infer.py`), `models/cvddm/best.pt` | `.venv_gpu` (CUDA) / `.venv` (disabled) | **PASS** | `108` classes / `13` crops, `94.52%` test acc (`eval-test.json`), `97.35%` 5-stage exact severity (`QWK=0.9238`), `26/26` sample check (`severity_level` matches `severity_stage`, `severity_reliable`/`severity_note` active), `15.20 ms` mean GPU latency |
+| **MCCE Cause Analysis** | `BayesianMCCE` / `explain_causes` (`src/phytosim_v2/mcce.py`) | CPU & GPU | **PASS** | `7` causal posteriors summing to `1.0`, `10` env/context features with `observed_mask`, zero missing-value fabrication (`test_mcce_real.py`: `5/5`) |
+| **DPSM Simulation** | `ContextMarkovDPSM` / `run_dpsm_projection` (`src/phytosim_v2/dpsm.py`) | CPU & GPU | **PASS (with caveat)** | `5`-state tridiagonal Markov chain, `5` scenarios, `recommended_mode="persistence_fallback"`, `fallback_used=True`, `persistence_fallback` trajectory + Corteva RMSE caveat (`0.0459`/`0.0200` vs `0.0623`/`0.0535`) (`test_dpsm_real.py`: `5/5`) |
+| **Environmental Engine** | `build_env_vector` (`backend/services.py`) | CPU & GPU | **PASS** | Physical bounds validation (`HTTP 422` on NaN/Inf/bool/out-of-range/conflicts), zero fabrication on missing fields/offline weather (`test_env_engine.py`: `25/25`) |
+| **Treatment & Prevention** | `recommend_management` (`backend/treatment.py`, `resources/references.json`) | CPU & GPU | **PASS** | `646` indexed refs across `13` crops & `114` pairs, healthy-plant handling, exact URL citations, `dosages_generated=False`, `efficacy_fabricated=False` (`test_treatment_engine.py`: `7/7`) |
+| **Backend Integration** | `backend/{gateway.py,contracts.py,main.py}` | CPU-only `.venv` & `.venv_gpu` | **PASS** | `GET /api/health` per-module status, `GET /api/catalog` (`108` vision vs `114` catalog), `POST /api/pipeline/diagnose`, `/api/gateway`, `/api/history`, `48 passed, 1 skipped` in `RUN_TESTS.bat` (`17.85s`); `45 passed, 4 skipped` in CPU `.venv` (`10.78s`) |
+| **Frontend & UX** | Next.js (`app/pipeline.tsx`, `client.tsx`, `workflows.tsx`, `views.ts`, `style.css`) | Static SSG (`35/35`) + Playwright | **PASS** | `npm run build` exited `0` (`35/35` pages); default `npx playwright test` (`application.spec.ts`, `field.spec.ts`, `pipeline.spec.ts`): `4/4 passed (20.4s)` with `POST /api/pipeline/diagnose -> 200 OK`, `severity_note` & `persistence_fallback` UI, 0 Axe WCAG 2.1 AA violations |
+| **AKM / LLM** | Disabled (`gateway.py`, `main.py`, UI banners) | All | **DISABLED (INTENDED)** | `llm_used=False`, `akm.available=False`, `status="unavailable"` verified in `/api/health`, `/api/gateway`, `/api/pipeline/diagnose`, and UI |
+| **Self-Containment & Ops** | `SETUP.bat`, `RUN_TESTS.bat`, `START_PHYTOSIM.bat`, `START_PHYTOSIM_REVIEW.bat`, `models/ARTIFACT_MANIFEST.json`, `SHA256SUMS.txt` | Windows | **PASS** | `0` external path references (`../src`, `../runs`, `DINO`, user-home) in `backend/`, `src/`, or `.bat` scripts; `START_PHYTOSIM_REVIEW.bat` start/stop/restart verified |

@@ -1,0 +1,1358 @@
+{
+  "hf_targets": {
+    "mohanty/PlantVillage": {
+      "error": "[WinError 10054] An existing connection was forcibly closed by the remote host"
+    },
+    "Omarrs11/PlantVillage-Original": {
+      "error": "[WinError 10054] An existing connection was forcibly closed by the remote host"
+    },
+    "Project-AgML/rice_leaf_disease_classification_india": {
+      "downloads": 524,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant"
+      ],
+      "total_mb": 198.17,
+      "num_files": 3,
+      "files": [
+        {
+          "file": ".gitattributes",
+          "mb": 0.0
+        },
+        {
+          "file": "README.md",
+          "mb": 0.0
+        },
+        {
+          "file": "data/train-00000-of-00001.parquet",
+          "mb": 198.17
+        }
+      ]
+    },
+    "Project-AgML/Dhan-Shomadhan_rice_leaf_disease_classification": {
+      "downloads": 218,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "modality:image",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "arxiv:2309.07515"
+      ],
+      "total_mb": 638.72,
+      "num_files": 4,
+      "files": [
+        {
+          "file": ".gitattributes",
+          "mb": 0.0
+        },
+        {
+          "file": "README.md",
+          "mb": 0.0
+        },
+        {
+          "file": "data/train-00000-of-00002.parquet",
+          "mb": 393.54
+        },
+        {
+          "file": "data/train-00001-of-00002.parquet",
+          "mb": 245.17
+        }
+      ]
+    },
+    "Project-AgML/rice_disease_classification_bangladesh": {
+      "downloads": 221,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "modality:image",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant"
+      ],
+      "total_mb": 3221.57,
+      "num_files": 9,
+      "files": [
+        {
+          "file": ".gitattributes",
+          "mb": 0.0
+        },
+        {
+          "file": "README.md",
+          "mb": 0.0
+        },
+        {
+          "file": "augmented/train-00000-of-00005.parquet",
+          "mb": 519.81
+        },
+        {
+          "file": "augmented/train-00001-of-00005.parquet",
+          "mb": 592.05
+        },
+        {
+          "file": "augmented/train-00002-of-00005.parquet",
+          "mb": 547.5
+        },
+        {
+          "file": "augmented/train-00003-of-00005.parquet",
+          "mb": 534.1
+        },
+        {
+          "file": "augmented/train-00004-of-00005.parquet",
+          "mb": 503.24
+        },
+        {
+          "file": "raw/train-00000-of-00002.parquet",
+          "mb": 277.89
+        },
+        {
+          "file": "raw/train-00001-of-00002.parquet",
+          "mb": 246.98
+        }
+      ]
+    },
+    "Project-AgML/cotton_leaf_disease_classification_bangladesh_2": {
+      "downloads": 152,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant"
+      ],
+      "total_mb": 1526.07,
+      "num_files": 6,
+      "files": [
+        {
+          "file": ".gitattributes",
+          "mb": 0.0
+        },
+        {
+          "file": "README.md",
+          "mb": 0.0
+        },
+        {
+          "file": "augmented/train-00000-of-00003.parquet",
+          "mb": 394.2
+        },
+        {
+          "file": "augmented/train-00001-of-00003.parquet",
+          "mb": 392.86
+        },
+        {
+          "file": "augmented/train-00002-of-00003.parquet",
+          "mb": 452.67
+        },
+        {
+          "file": "raw/train-00000-of-00001.parquet",
+          "mb": 286.34
+        }
+      ]
+    },
+    "Project-AgML/cotton_leaf_disease_classification": {
+      "downloads": 173,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-nc-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant"
+      ],
+      "total_mb": 400.99,
+      "num_files": 4,
+      "files": [
+        {
+          "file": ".gitattributes",
+          "mb": 0.0
+        },
+        {
+          "file": "README.md",
+          "mb": 0.0
+        },
+        {
+          "file": "augmented/train-00000-of-00001.parquet",
+          "mb": 342.57
+        },
+        {
+          "file": "raw/train-00000-of-00001.parquet",
+          "mb": 58.41
+        }
+      ]
+    },
+    "Project-AgML/groundnut_leaf_disease_classification": {
+      "downloads": 125,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant"
+      ],
+      "total_mb": 496.89,
+      "num_files": 4,
+      "files": [
+        {
+          "file": ".gitattributes",
+          "mb": 0.0
+        },
+        {
+          "file": "README.md",
+          "mb": 0.0
+        },
+        {
+          "file": "data/train-00000-of-00002.parquet",
+          "mb": 246.44
+        },
+        {
+          "file": "data/train-00001-of-00002.parquet",
+          "mb": 250.44
+        }
+      ]
+    },
+    "Project-AgML/COLD_chili_leaf_disease_classification": {
+      "downloads": 256,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant"
+      ],
+      "total_mb": 107.49,
+      "num_files": 4,
+      "files": [
+        {
+          "file": ".gitattributes",
+          "mb": 0.0
+        },
+        {
+          "file": "README.md",
+          "mb": 0.0
+        },
+        {
+          "file": "augmented/train-00000-of-00001.parquet",
+          "mb": 94.63
+        },
+        {
+          "file": "raw/train-00000-of-00001.parquet",
+          "mb": 12.86
+        }
+      ]
+    },
+    "Project-AgML/TOM2024_disease_classification": {
+      "downloads": 134,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant"
+      ],
+      "total_mb": 870.84,
+      "num_files": 5,
+      "files": [
+        {
+          "file": ".gitattributes",
+          "mb": 0.0
+        },
+        {
+          "file": "README.md",
+          "mb": 0.0
+        },
+        {
+          "file": "augmented/train-00000-of-00002.parquet",
+          "mb": 385.33
+        },
+        {
+          "file": "augmented/train-00001-of-00002.parquet",
+          "mb": 359.87
+        },
+        {
+          "file": "raw/train-00000-of-00001.parquet",
+          "mb": 125.64
+        }
+      ]
+    },
+    "Project-AgML/potato_leaf_disease_classification": {
+      "downloads": 154,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant"
+      ],
+      "total_mb": 719.61,
+      "num_files": 4,
+      "files": [
+        {
+          "file": ".gitattributes",
+          "mb": 0.08
+        },
+        {
+          "file": "README.md",
+          "mb": 0.0
+        },
+        {
+          "file": "data/train-00000-of-00002.parquet",
+          "mb": 363.63
+        },
+        {
+          "file": "data/train-00001-of-00002.parquet",
+          "mb": 355.89
+        }
+      ]
+    },
+    "Project-AgML/potato_leaf_blight_classification": {
+      "downloads": 87,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:10K<n<100K",
+        "format:imagefolder",
+        "modality:image",
+        "library:datasets",
+        "library:mlcroissant"
+      ],
+      "total_mb": 6838.3,
+      "num_files": 3,
+      "files": [
+        {
+          "file": ".gitattributes",
+          "mb": 0.0
+        },
+        {
+          "file": "README.md",
+          "mb": 0.0
+        },
+        {
+          "file": "potato_leaf_blight.zip",
+          "mb": 6838.3
+        }
+      ]
+    },
+    "Project-AgML/grape_leaf_disease_classification": {
+      "downloads": 134,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant"
+      ],
+      "total_mb": 24.83,
+      "num_files": 3,
+      "files": [
+        {
+          "file": ".gitattributes",
+          "mb": 0.0
+        },
+        {
+          "file": "README.md",
+          "mb": 0.0
+        },
+        {
+          "file": "data/train-00000-of-00001.parquet",
+          "mb": 24.83
+        }
+      ]
+    },
+    "Project-AgML/EfficientMaize_classification": {
+      "downloads": 84,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:1K<n<10K",
+        "modality:image"
+      ],
+      "total_mb": 70.18,
+      "num_files": 4,
+      "files": [
+        {
+          "file": ".gitattributes",
+          "mb": 0.0
+        },
+        {
+          "file": "README.md",
+          "mb": 0.0
+        },
+        {
+          "file": "augmented/augmented.zip",
+          "mb": 63.34
+        },
+        {
+          "file": "raw/train-00000-of-00001.parquet",
+          "mb": 6.84
+        }
+      ]
+    },
+    "Project-AgML/soybean_variety_classification": {
+      "downloads": 229,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant"
+      ],
+      "total_mb": 817.6,
+      "num_files": 4,
+      "files": [
+        {
+          "file": ".gitattributes",
+          "mb": 0.0
+        },
+        {
+          "file": "README.md",
+          "mb": 0.0
+        },
+        {
+          "file": "data/train-00000-of-00002.parquet",
+          "mb": 401.21
+        },
+        {
+          "file": "data/train-00001-of-00002.parquet",
+          "mb": 416.38
+        }
+      ]
+    },
+    "Project-AgML/lemon_leaf_disease_classification": {
+      "downloads": 105,
+      "tags": [
+        "task_categories:image-classification",
+        "license:cc-by-4.0",
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant"
+      ],
+      "total_mb": 3066.87,
+      "num_files": 9,
+      "files": [
+        {
+          "file": ".gitattributes",
+          "mb": 1.03
+        },
+        {
+          "file": "README.md",
+          "mb": 0.0
+        },
+        {
+          "file": "augmented/train-00000-of-00006.parquet",
+          "mb": 436.93
+        },
+        {
+          "file": "augmented/train-00001-of-00006.parquet",
+          "mb": 449.26
+        },
+        {
+          "file": "augmented/train-00002-of-00006.parquet",
+          "mb": 407.49
+        },
+        {
+          "file": "augmented/train-00003-of-00006.parquet",
+          "mb": 480.14
+        },
+        {
+          "file": "augmented/train-00004-of-00006.parquet",
+          "mb": 476.02
+        },
+        {
+          "file": "augmented/train-00005-of-00006.parquet",
+          "mb": 475.87
+        },
+        {
+          "file": "raw/train-00000-of-00001.parquet",
+          "mb": 340.13
+        }
+      ]
+    },
+    "LeafNet75/Rice-Disease-Classification-Dataset": {
+      "downloads": 158,
+      "tags": [
+        "task_categories:image-classification",
+        "language:en",
+        "license:apache-2.0",
+        "size_categories:1K<n<10K",
+        "biology"
+      ],
+      "total_mb": 1911.66,
+      "num_files": 3,
+      "files": [
+        {
+          "file": ".gitattributes",
+          "mb": 0.0
+        },
+        {
+          "file": "README.md",
+          "mb": 0.0
+        },
+        {
+          "file": "rename.zip",
+          "mb": 1911.65
+        }
+      ]
+    },
+    "timm/plant-pathology-2021": {
+      "downloads": 1243,
+      "tags": [
+        "task_categories:image-classification",
+        "license:apache-2.0",
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "modality:image",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant",
+        "multi-label"
+      ],
+      "total_mb": 15348.85,
+      "num_files": 36,
+      "files": [
+        {
+          "file": ".gitattributes",
+          "mb": 0.0
+        },
+        {
+          "file": "README.md",
+          "mb": 0.0
+        },
+        {
+          "file": "data/train-00000-of-00030.parquet",
+          "mb": 466.45
+        },
+        {
+          "file": "data/train-00001-of-00030.parquet",
+          "mb": 458.36
+        },
+        {
+          "file": "data/train-00002-of-00030.parquet",
+          "mb": 465.86
+        },
+        {
+          "file": "data/train-00003-of-00030.parquet",
+          "mb": 459.42
+        },
+        {
+          "file": "data/train-00004-of-00030.parquet",
+          "mb": 460.08
+        },
+        {
+          "file": "data/train-00005-of-00030.parquet",
+          "mb": 463.67
+        },
+        {
+          "file": "data/train-00006-of-00030.parquet",
+          "mb": 458.96
+        },
+        {
+          "file": "data/train-00007-of-00030.parquet",
+          "mb": 459.94
+        },
+        {
+          "file": "data/train-00008-of-00030.parquet",
+          "mb": 462.34
+        },
+        {
+          "file": "data/train-00009-of-00030.parquet",
+          "mb": 456.36
+        },
+        {
+          "file": "data/train-00010-of-00030.parquet",
+          "mb": 466.75
+        },
+        {
+          "file": "data/train-00011-of-00030.parquet",
+          "mb": 454.44
+        },
+        {
+          "file": "data/train-00012-of-00030.parquet",
+          "mb": 456.84
+        }
+      ]
+    },
+    "BAAI/IndustryCorpus_agriculture": {
+      "downloads": 124,
+      "tags": [
+        "task_categories:text-generation",
+        "language:zh",
+        "language:en",
+        "license:apache-2.0",
+        "size_categories:1M<n<10M",
+        "format:json",
+        "modality:text",
+        "library:datasets",
+        "library:dask",
+        "library:polars",
+        "library:mlcroissant"
+      ],
+      "total_mb": 15794.45,
+      "num_files": 20,
+      "files": [
+        {
+          "file": ".gitattributes",
+          "mb": 0.0
+        },
+        {
+          "file": "README.md",
+          "mb": 0.0
+        },
+        {
+          "file": "README_ZH.md",
+          "mb": 0.0
+        },
+        {
+          "file": "en/rank_250.jsonl.gz",
+          "mb": 1024.41
+        },
+        {
+          "file": "en/rank_251.jsonl.gz",
+          "mb": 1025.16
+        },
+        {
+          "file": "en/rank_252.jsonl.gz",
+          "mb": 1025.14
+        },
+        {
+          "file": "en/rank_253.jsonl.gz",
+          "mb": 1025.32
+        },
+        {
+          "file": "en/rank_254.jsonl.gz",
+          "mb": 1025.29
+        },
+        {
+          "file": "en/rank_255.jsonl.gz",
+          "mb": 1024.12
+        },
+        {
+          "file": "en/rank_256.jsonl.gz",
+          "mb": 1022.56
+        },
+        {
+          "file": "en/rank_257.jsonl.gz",
+          "mb": 212.68
+        },
+        {
+          "file": "zh/rank_1009.jsonl.gz",
+          "mb": 1036.9
+        },
+        {
+          "file": "zh/rank_1010.jsonl.gz",
+          "mb": 1025.11
+        },
+        {
+          "file": "zh/rank_1011.jsonl.gz",
+          "mb": 1033.78
+        },
+        {
+          "file": "zh/rank_1012.jsonl.gz",
+          "mb": 1024.74
+        }
+      ]
+    },
+    "CGIAR/usda-nal-ai-documents-en": {
+      "downloads": 217,
+      "tags": [
+        "task_categories:summarization",
+        "task_categories:text-retrieval",
+        "task_categories:question-answering",
+        "task_categories:text-generation",
+        "task_categories:feature-extraction",
+        "license:cc-by-4.0",
+        "size_categories:10K<n<100K",
+        "modality:text",
+        "doi:10.57967/hf/9130",
+        "science",
+        "agriculture",
+        "academic",
+        "grobid",
+        "rag",
+        "cgiar",
+        "multilingual",
+        "documents",
+        "research",
+        "food-security",
+        "climate-adaptation",
+        "genes",
+        "models",
+        "leaves",
+        "cultivars",
+        "species",
+        "soil",
+        "humans",
+        "pathogens",
+        "corn",
+        "temperature",
+        "phenotype",
+        "gene expression",
+        "genomics",
+        "nitrogen"
+      ],
+      "total_mb": 89.43,
+      "num_files": 22531,
+      "files": [
+        {
+          "file": ".gitattributes",
+          "mb": 0.0
+        },
+        {
+          "file": "README.md",
+          "mb": 0.0
+        },
+        {
+          "file": "data/part_1/0001669742.json",
+          "mb": 0.0
+        },
+        {
+          "file": "data/part_1/0002677091.json",
+          "mb": 0.0
+        },
+        {
+          "file": "data/part_1/0005478312.json",
+          "mb": 0.0
+        },
+        {
+          "file": "data/part_1/0005981879.json",
+          "mb": 0.0
+        },
+        {
+          "file": "data/part_1/0006461377.json",
+          "mb": 0.0
+        },
+        {
+          "file": "data/part_1/0007111784.json",
+          "mb": 0.0
+        },
+        {
+          "file": "data/part_1/0007364975.json",
+          "mb": 0.0
+        },
+        {
+          "file": "data/part_1/0008309372.json",
+          "mb": 0.0
+        },
+        {
+          "file": "data/part_1/0011399655.json",
+          "mb": 0.0
+        },
+        {
+          "file": "data/part_1/0011897040.json",
+          "mb": 0.0
+        },
+        {
+          "file": "data/part_1/0012336182.json",
+          "mb": 0.0
+        },
+        {
+          "file": "data/part_1/0013493965.json",
+          "mb": 0.01
+        },
+        {
+          "file": "data/part_1/0013989100.json",
+          "mb": 0.01
+        }
+      ]
+    },
+    "CABInternational/Plant-Health-Content": {
+      "downloads": 85,
+      "tags": [
+        "language:en",
+        "language:kn",
+        "language:or",
+        "language:sw",
+        "language:ta",
+        "language:te",
+        "license:cc-by-nc-4.0",
+        "size_categories:10K<n<100K",
+        "format:text",
+        "modality:text",
+        "library:datasets",
+        "library:mlcroissant"
+      ],
+      "total_mb": 2.09,
+      "num_files": 348,
+      "files": [
+        {
+          "file": ".gitattributes",
+          "mb": 0.0
+        },
+        {
+          "file": "README.md",
+          "mb": 0.01
+        },
+        {
+          "file": "data/pfff/pfff_20187800457.txt",
+          "mb": 0.0
+        },
+        {
+          "file": "data/pfff/pfff_20187800458.txt",
+          "mb": 0.0
+        },
+        {
+          "file": "data/pfff/pfff_20198000095.txt",
+          "mb": 0.0
+        },
+        {
+          "file": "data/pfff/pfff_20227800021.txt",
+          "mb": 0.0
+        },
+        {
+          "file": "data/pfff/pfff_20238000001.txt",
+          "mb": 0.0
+        },
+        {
+          "file": "data/pfff/pfff_20238000002.txt",
+          "mb": 0.0
+        },
+        {
+          "file": "data/pfff/pfff_20238000003.txt",
+          "mb": 0.0
+        },
+        {
+          "file": "data/pfff/pfff_20238000004.txt",
+          "mb": 0.0
+        },
+        {
+          "file": "data/pfff/pfff_20238000005.txt",
+          "mb": 0.0
+        },
+        {
+          "file": "data/pfff/pfff_20238000006.txt",
+          "mb": 0.0
+        },
+        {
+          "file": "data/pfff/pfff_20238000007.txt",
+          "mb": 0.0
+        },
+        {
+          "file": "data/pfff/pfff_20238000008.txt",
+          "mb": 0.0
+        },
+        {
+          "file": "data/pfff/pfff_20238000009.txt",
+          "mb": 0.0
+        }
+      ]
+    },
+    "manifesta/verified-agronomy-17k": {
+      "downloads": 91,
+      "tags": [
+        "task_categories:text-generation",
+        "task_categories:question-answering",
+        "language:en",
+        "license:cc0-1.0",
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "agriculture",
+        "agronomy",
+        "reasoning",
+        "verified",
+        "synthetic",
+        "hallucination",
+        "autoscientist",
+        "adaption"
+      ],
+      "total_mb": 24.07,
+      "num_files": 12,
+      "files": [
+        {
+          "file": ".gitattributes",
+          "mb": 0.0
+        },
+        {
+          "file": "README.md",
+          "mb": 0.02
+        },
+        {
+          "file": "build/README.md",
+          "mb": 0.0
+        },
+        {
+          "file": "build/agri_calc.py",
+          "mb": 0.01
+        },
+        {
+          "file": "build/check_agri.py",
+          "mb": 0.01
+        },
+        {
+          "file": "build/gen_agri.py",
+          "mb": 0.03
+        },
+        {
+          "file": "build/test_agri_calc.py",
+          "mb": 0.0
+        },
+        {
+          "file": "data/train-00000-of-00001.parquet",
+          "mb": 1.14
+        },
+        {
+          "file": "extras/BLUEPRINT.md",
+          "mb": 0.0
+        },
+        {
+          "file": "extras/agri_trainset.csv",
+          "mb": 7.7
+        },
+        {
+          "file": "extras/agri_trainset.jsonl",
+          "mb": 15.15
+        },
+        {
+          "file": "extras/build_manifest.json",
+          "mb": 0.0
+        }
+      ]
+    },
+    "KisanVaani/agriculture-qa-english-only": {
+      "downloads": 389,
+      "tags": [
+        "task_categories:question-answering",
+        "license:apache-2.0",
+        "size_categories:10K<n<100K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars",
+        "Agriculture",
+        "agriculture_qa"
+      ],
+      "total_mb": 1.88,
+      "num_files": 3,
+      "files": [
+        {
+          "file": ".gitattributes",
+          "mb": 0.0
+        },
+        {
+          "file": "README.md",
+          "mb": 0.0
+        },
+        {
+          "file": "data/train-00000-of-00001.parquet",
+          "mb": 1.88
+        }
+      ]
+    },
+    "talhakk/agriculture-qa": {
+      "downloads": 107,
+      "tags": [
+        "task_categories:question-answering",
+        "language:en",
+        "license:apache-2.0",
+        "size_categories:10K<n<100K",
+        "format:csv",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "agriculture",
+        "crops",
+        "farming",
+        "soil-science",
+        "rag"
+      ],
+      "total_mb": 4.34,
+      "num_files": 3,
+      "files": [
+        {
+          "file": ".gitattributes",
+          "mb": 0.0
+        },
+        {
+          "file": "README.md",
+          "mb": 0.0
+        },
+        {
+          "file": "merged_agriculture_dataset.csv",
+          "mb": 4.33
+        }
+      ]
+    },
+    "flamiinngo/agronomy-qa-agriculture": {
+      "downloads": 90,
+      "tags": [
+        "task_categories:question-answering",
+        "task_categories:text-generation",
+        "source_datasets:KisanVaani/agriculture-qa-english-only",
+        "language:en",
+        "license:apache-2.0",
+        "size_categories:1K<n<10K",
+        "format:csv",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "agriculture",
+        "agronomy",
+        "farming",
+        "crop-management",
+        "instruction-tuning"
+      ],
+      "total_mb": 0.54,
+      "num_files": 3,
+      "files": [
+        {
+          "file": ".gitattributes",
+          "mb": 0.0
+        },
+        {
+          "file": "README.md",
+          "mb": 0.01
+        },
+        {
+          "file": "agriculture_dataset.csv",
+          "mb": 0.53
+        }
+      ]
+    },
+    "SyedNazmusSakib/PlantVillageVQA": {
+      "downloads": 172,
+      "tags": [
+        "task_categories:visual-question-answering",
+        "task_categories:image-text-to-text",
+        "language:en",
+        "license:cc-by-4.0",
+        "size_categories:10K<n<100K",
+        "format:imagefolder",
+        "modality:image",
+        "library:datasets",
+        "library:mlcroissant",
+        "arxiv:2508.17117",
+        "plant-science",
+        "agriculture",
+        "vqa",
+        "plant-pathology"
+      ],
+      "total_mb": 830.24,
+      "num_files": 3,
+      "files": [
+        {
+          "file": ".gitattributes",
+          "mb": 0.0
+        },
+        {
+          "file": "PlantVillageVQA.zip",
+          "mb": 830.23
+        },
+        {
+          "file": "README.md",
+          "mb": 0.01
+        }
+      ]
+    },
+    "argilla/farming": {
+      "downloads": 326,
+      "tags": [
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars",
+        "library:argilla",
+        "rlfh",
+        "argilla",
+        "human-feedback"
+      ],
+      "total_mb": 2.44,
+      "num_files": 10,
+      "files": [
+        {
+          "file": ".gitattributes",
+          "mb": 0.0
+        },
+        {
+          "file": "README.md",
+          "mb": 0.01
+        },
+        {
+          "file": "argilla.yaml",
+          "mb": 0.0
+        },
+        {
+          "file": "data/train-00000-of-00001.parquet",
+          "mb": 2.38
+        },
+        {
+          "file": "defaults.py",
+          "mb": 0.0
+        },
+        {
+          "file": "domain.py",
+          "mb": 0.0
+        },
+        {
+          "file": "farming_seed_data.json",
+          "mb": 0.0
+        },
+        {
+          "file": "pipeline.py",
+          "mb": 0.01
+        },
+        {
+          "file": "pipeline.yaml",
+          "mb": 0.02
+        },
+        {
+          "file": "seed_data.json",
+          "mb": 0.0
+        }
+      ]
+    },
+    "dvgodoy/argilla-farming-cleaned": {
+      "downloads": 32,
+      "tags": [
+        "task_categories:question-answering",
+        "language:en",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:mlcroissant",
+        "library:polars",
+        "farming",
+        "qa"
+      ],
+      "total_mb": 2.33,
+      "num_files": 3,
+      "files": [
+        {
+          "file": ".gitattributes",
+          "mb": 0.0
+        },
+        {
+          "file": "README.md",
+          "mb": 0.0
+        },
+        {
+          "file": "data/train-00000-of-00001-486ab15a7ddb4c82.parquet",
+          "mb": 2.33
+        }
+      ]
+    },
+    "YuvrajSingh9886/Agriculture-Plan-Diseases-QA-Pairs-Dataset": {
+      "downloads": 33,
+      "tags": [
+        "size_categories:1K<n<10K",
+        "format:csv",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant"
+      ],
+      "total_mb": 0.85,
+      "num_files": 3,
+      "files": [
+        {
+          "file": ".gitattributes",
+          "mb": 0.0
+        },
+        {
+          "file": "README.md",
+          "mb": 0.0
+        },
+        {
+          "file": "qna-dataset-farmgenie-plant-diseases_v2.csv",
+          "mb": 0.85
+        }
+      ]
+    },
+    "YuvrajSingh9886/Agriculture-Soil-QA-Pairs-Dataset": {
+      "downloads": 83,
+      "tags": [
+        "size_categories:1K<n<10K",
+        "format:csv",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant"
+      ],
+      "total_mb": 1.19,
+      "num_files": 3,
+      "files": [
+        {
+          "file": ".gitattributes",
+          "mb": 0.0
+        },
+        {
+          "file": "README.md",
+          "mb": 0.0
+        },
+        {
+          "file": "qna-dataset-farmgenie-soil-v2.csv",
+          "mb": 1.19
+        }
+      ]
+    },
+    "PandyaJeet/gemma4-plant-pathology-3k": {
+      "downloads": 101,
+      "tags": [
+        "task_categories:image-text-to-text",
+        "task_categories:object-detection",
+        "task_categories:image-classification",
+        "language:en",
+        "license:apache-2.0",
+        "size_categories:1K<n<10K",
+        "format:parquet",
+        "format:optimized-parquet",
+        "modality:image",
+        "modality:text",
+        "library:datasets",
+        "library:pandas",
+        "library:polars",
+        "library:mlcroissant",
+        "agriculture",
+        "plant-pathology",
+        "vision-language-model",
+        "gemma-4",
+        "unsloth",
+        "bounding-boxes",
+        "multimodal",
+        "visual-grounding"
+      ],
+      "total_mb": 486.44,
+      "num_files": 4,
+      "files": [
+        {
+          "file": ".gitattributes",
+          "mb": 0.0
+        },
+        {
+          "file": "README.md",
+          "mb": 0.01
+        },
+        {
+          "file": "data/train-00000-of-00001.parquet",
+          "mb": 433.18
+        },
+        {
+          "file": "data/validation-00000-of-00001.parquet",
+          "mb": 53.25
+        }
+      ]
+    }
+  },
+  "mendeley_licenses": {
+    "74jsdxtmx2": [
+      "CC BY 4.0",
+      "Creative Commons licensing terms apply.",
+      "Creative Commons Attribution 4.0 International",
+      "CC BY license, and indicate if chan"
+    ],
+    "x6x5jkk873": [
+      "CC BY 4.0",
+      "Creative Commons licensing terms apply.",
+      "Creative Commons Attribution 4.0 International",
+      "CC BY license, and indicate if chan"
+    ],
+    "22p2vcbxfk": [
+      "CC BY 4.0",
+      "Creative Commons licensing terms apply.",
+      "Creative Commons Attribution 4.0 International",
+      "CC BY license, and indicate if chan"
+    ],
+    "tm3v4zmh7c": [
+      "CC BY 4.0",
+      "Creative Commons licensing terms apply.",
+      "Creative Commons Attribution 4.0 International",
+      "CC BY license, and indicate if chan"
+    ],
+    "wzc6r6w5w5": [
+      "CC BY 4.0",
+      "Creative Commons licensing terms apply.",
+      "Creative Commons Attribution 4.0 International",
+      "CC BY license, and indicate if chan"
+    ],
+    "n8jpkpfz5p": [
+      "CC BY 4.0",
+      "Creative Commons licensing terms apply.",
+      "Creative Commons Attribution 4.0 International",
+      "CC BY license, and indicate if chan"
+    ],
+    "tf9dtfz9m6": [
+      "CC BY 4.0",
+      "Creative Commons licensing terms apply.",
+      "Creative Commons Attribution 4.0 International",
+      "CC BY license, and indicate if chan"
+    ]
+  }
+}

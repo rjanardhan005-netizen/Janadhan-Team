@@ -1,0 +1,98 @@
+{
+  "all_units_valid": true,
+  "studies": [
+    {
+      "study_id": "zenodo_6352735",
+      "time_span": "2013-06-18 to 2017-09-28",
+      "time_unit": "calendar_date (days computed chronologically per Trial-Plot)",
+      "severity_unit": "0-100% foliar blight",
+      "value_min_max": [
+        0.0,
+        100.0
+      ],
+      "units_valid": true,
+      "control_arm_obs": 11684,
+      "treated_arm_obs": 115350,
+      "trials_with_both_arms": 8
+    },
+    {
+      "study_id": "zenodo_5521310_potato_rpi_1to8dpi",
+      "time_span": "1 dpi to 8 dpi",
+      "time_unit": "days post inoculation (dpi)",
+      "severity_unit": "0-8 ordinal lesion/mycelia scale (per Info sheet; normalized by /8 -> [0, 1])",
+      "value_min_max": [
+        0.0,
+        8.0
+      ],
+      "units_valid": true,
+      "control_arm_obs": 1080,
+      "treated_arm_obs": 0,
+      "notes": "No chemical fungicide arm; compares Potato Rpi-Smira2/R8 genotypes across isolates."
+    },
+    {
+      "study_id": "zenodo_6520484",
+      "time_span": "2008-05-05 to 2018-09-10",
+      "time_unit": "calendar_date (days computed per Trial-Treatment)",
+      "severity_unit": "0-100% (LEAF_INTENSITY & LEAF_FREQ filtered in [0, 100]; raw file also contains negative Abbots/efficacy indices outside LEAF_INTENSITY/FREQ)",
+      "value_min_max": [
+        0.0,
+        100.0
+      ],
+      "units_valid": true,
+      "control_arm_obs": 370,
+      "treated_arm_obs": 1110
+    },
+    {
+      "study_id": "zenodo_15077508",
+      "time_span": "BBCH stages 69 to 89 across years [2020, 2021, 2022]",
+      "time_unit": "BBCH phenological growth stage + daily weather (2020-2022)",
+      "severity_unit": "0-100% leaf severity & AUDPC severity-days",
+      "value_min_max": [
+        0.0,
+        11.59
+      ],
+      "units_valid": true,
+      "control_arm_obs": 4,
+      "treated_arm_obs": 28
+    },
+    {
+      "study_id": "zenodo_5011313_corn_fungicide",
+      "time_span": "Years 2014 to 2015 (multi-state paired terminal severity)",
+      "time_unit": "single-season terminal comparison (no daily time-series)",
+      "severity_unit": "0-100% foliar disease rating (IEEE-754 -3.16e-16 zero-roundoff tolerated within 1e-9)",
+      "value_min_max": [
+        -0.0,
+        70.0
+      ],
+      "units_valid": true,
+      "control_arm_obs": 392,
+      "treated_arm_obs": 392
+    },
+    {
+      "study_id": "zenodo_15081264_soybean_rust",
+      "time_span": "1 WAI to 5 WAI (28 days)",
+      "time_unit": "weeks after inoculation (WAI = 7-day intervals)",
+      "severity_unit": "0-100% foliar severity & AUDPC (%-days)",
+      "value_min_max": [
+        0.0,
+        40.0
+      ],
+      "units_valid": true,
+      "control_arm_obs": 36,
+      "treated_arm_obs": 0
+    },
+    {
+      "study_id": "zenodo_4976364_soybean_rust_ril",
+      "time_span": "Multi-rating season AUDPC (Vietnam) + 1-5 ordinal severity (Quincy, FL)",
+      "time_unit": "season AUDPC",
+      "severity_unit": "AUDPC (%-days) & 1-5 field severity scale",
+      "value_min_max": [
+        309.8,
+        2113.0
+      ],
+      "units_valid": true,
+      "control_arm_obs": 240,
+      "treated_arm_obs": 0
+    }
+  ]
+}

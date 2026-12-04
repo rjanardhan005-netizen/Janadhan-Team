@@ -1,12 +1,12 @@
 {
-  "executed_utc": "2026-12-03T03:29:25.031781+00:00",
+  "executed_utc": "2026-12-04T03:06:19.851360+00:00",
   "storage": "disposable SQLite, removed after execution",
   "transport": "in-process ASGI; no sockets, model weights or external providers",
   "source_sha256": {
-    "main": "c2d7e0cd52a8f6c245650d5bee4a26b85fcc3ceeccb15d605681e34094075857",
+    "main": "71869f1d8be49261b1aa51e60539a838f2ae3fffb4c33c70779ef83ad57f1502",
     "db": "c7656d9abd60d3c537e05bfc7d10c129b5312ba584c78d586b50332fa0d9e63a",
-    "services": "27069bf9b607b070c3fe346d7287ee193941cd9d3b90090cb057a1a8ca77dfa8",
-    "gateway": "5f00d63a4a5da8cad106a294338af589d9779d9177221d9321ee4cde936c3abf",
+    "services": "1b8dae61bf085d519876a43422cc00aa9ef156028c8874b7dfead1d786dbf61f",
+    "gateway": "45047100203938047307a12c38f7491c38c52f63d48330e94309845642087c6b",
     "reports": "5eb8ee806a05541c8cbb3855bcbfab5a6dd6e70a0d013892a0c87a813db3e9e0",
     "extra": "bb2b7b24e94bcd7d866b5297492579b9506449caf5dcd52d08aefaa0956f2f5f",
     "aggregates": "00a3b476a1f8da2c5d110c0bbff37989a4743e1bd610ffeec79ba0ca0e7a1243"
@@ -371,26 +371,26 @@
         "passed": true,
         "observed": {
           "known_ms": [
-            47.728,
-            45.715,
-            43.65,
-            44.317,
-            44.68,
-            43.623,
-            41.591,
-            38.277
+            38.282,
+            34.079,
+            37.831,
+            33.846,
+            34.596,
+            34.181,
+            33.664,
+            34.096
           ],
           "unknown_ms": [
-            50.007,
-            48.53,
-            40.758,
-            44.551,
-            45.327,
-            44.522,
-            44.193,
-            39.698
+            36.204,
+            33.824,
+            36.105,
+            34.454,
+            33.79,
+            35.559,
+            33.991,
+            35.449
           ],
-          "median_gap_ms": -0.553
+          "median_gap_ms": -0.813
         }
       }
     ],

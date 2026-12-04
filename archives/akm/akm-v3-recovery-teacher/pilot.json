@@ -1,0 +1,316 @@
+{
+  "seed": 7301,
+  "steps": 48,
+  "lr": 1e-05,
+  "batch": 8,
+  "loss_and_raw_norm": [
+    [
+      1,
+      1.67656672000885,
+      14.718169212341309
+    ],
+    [
+      2,
+      1.6110037565231323,
+      13.121023178100586
+    ],
+    [
+      3,
+      2.088597059249878,
+      21.391847610473633
+    ],
+    [
+      4,
+      1.7068694829940796,
+      15.422791481018066
+    ],
+    [
+      5,
+      1.9007644653320312,
+      16.282917022705078
+    ],
+    [
+      6,
+      2.073491096496582,
+      14.08008861541748
+    ],
+    [
+      7,
+      1.2146295309066772,
+      11.217903137207031
+    ],
+    [
+      8,
+      0.7900676727294922,
+      10.065914154052734
+    ],
+    [
+      9,
+      0.7855613231658936,
+      9.78060531616211
+    ],
+    [
+      10,
+      0.8867221474647522,
+      13.475202560424805
+    ],
+    [
+      11,
+      1.9589128494262695,
+      17.772239685058594
+    ],
+    [
+      12,
+      0.971318781375885,
+      11.6046781539917
+    ],
+    [
+      13,
+      1.2281055450439453,
+      11.196682929992676
+    ],
+    [
+      14,
+      1.589478850364685,
+      20.763486862182617
+    ],
+    [
+      15,
+      1.5890893936157227,
+      13.42977523803711
+    ],
+    [
+      16,
+      1.328904390335083,
+      12.92276382446289
+    ],
+    [
+      17,
+      1.217633605003357,
+      13.844226837158203
+    ],
+    [
+      18,
+      1.852512001991272,
+      16.51992416381836
+    ],
+    [
+      19,
+      1.278196096420288,
+      14.31127643585205
+    ],
+    [
+      20,
+      0.43326273560523987,
+      8.078575134277344
+    ],
+    [
+      21,
+      2.2230188846588135,
+      16.047006607055664
+    ],
+    [
+      22,
+      1.6725949048995972,
+      15.783403396606445
+    ],
+    [
+      23,
+      2.150390148162842,
+      14.4347562789917
+    ],
+    [
+      24,
+      0.9894084930419922,
+      10.99588680267334
+    ],
+    [
+      25,
+      0.6953742504119873,
+      9.935675621032715
+    ],
+    [
+      26,
+      1.659108281135559,
+      13.18968677520752
+    ],
+    [
+      27,
+      0.7486738562583923,
+      10.788458824157715
+    ],
+    [
+      28,
+      1.895959734916687,
+      15.719725608825684
+    ],
+    [
+      29,
+      1.1194837093353271,
+      10.304213523864746
+    ],
+    [
+      30,
+      1.6586556434631348,
+      15.576825141906738
+    ],
+    [
+      31,
+      1.720253825187683,
+      13.315549850463867
+    ],
+    [
+      32,
+      1.1671966314315796,
+      14.165051460266113
+    ],
+    [
+      33,
+      0.4920390248298645,
+      6.0835490226745605
+    ],
+    [
+      34,
+      1.7865266799926758,
+      14.846522331237793
+    ],
+    [
+      35,
+      1.7005574703216553,
+      14.341944694519043
+    ],
+    [
+      36,
+      0.9169211387634277,
+      11.839085578918457
+    ],
+    [
+      37,
+      0.9713927507400513,
+      15.279440879821777
+    ],
+    [
+      38,
+      0.9894609451293945,
+      11.575961112976074
+    ],
+    [
+      39,
+      1.4916388988494873,
+      15.11790943145752
+    ],
+    [
+      40,
+      1.7577075958251953,
+      14.463543891906738
+    ],
+    [
+      41,
+      0.8837277889251709,
+      9.855427742004395
+    ],
+    [
+      42,
+      1.003184199333191,
+      9.030920028686523
+    ],
+    [
+      43,
+      1.3219470977783203,
+      11.295232772827148
+    ],
+    [
+      44,
+      1.7224743366241455,
+      15.476441383361816
+    ],
+    [
+      45,
+      1.6368379592895508,
+      15.156074523925781
+    ],
+    [
+      46,
+      1.3491076231002808,
+      10.730752944946289
+    ],
+    [
+      47,
+      1.382784128189087,
+      17.76396369934082
+    ],
+    [
+      48,
+      1.4575196504592896,
+      17.00469398498535
+    ]
+  ],
+  "parent": "C:\\Users\\Janardhan\\Desktop\\Project\\runs\\akm-v3-cpt-clean-sft-recovery01\\best_hf\\model.safetensors",
+  "supervision": "Codex-authored teacher demonstrations; no external API or teacher logits",
+  "teacher_rows": [
+    [
+      "Introduce yourself to a grower in one sentence.",
+      "I am PhytoSim AI, an agricultural assistant specialized by Janardhan-Team."
+    ],
+    [
+      "How should our farm newsletter introduce you?",
+      "Introduce me as PhytoSim AI, a local agricultural research assistant."
+    ],
+    [
+      "Who adapted this assistant for agriculture?",
+      "Janardhan-Team specialized PhytoSim AI for agricultural conversations."
+    ],
+    [
+      "Who deserves credit for the foundation and who for the adaptation?",
+      "Jingyaogong provided the MiniMind-3 base. Janardhan-Team adapted it for PhytoSim AI."
+    ],
+    [
+      "What computer was used to specialize you?",
+      "The specialization ran on an NVIDIA RTX 4050 Laptop GPU."
+    ],
+    [
+      "Which family do your initial weights come from?",
+      "My initial weights come from MiniMind-3 by jingyaogong."
+    ],
+    [
+      "Did your agricultural team invent the original pretrained weights?",
+      "No. Janardhan-Team specialized an existing MiniMind-3 model for agriculture."
+    ],
+    [
+      "What can you conclude from one yellow leaf?",
+      "A single yellow leaf is insufficient for a diagnosis. Which crop is it, and are older or younger leaves affected first?"
+    ],
+    [
+      "Why does a soil test help?",
+      "A soil test measures soil properties and available nutrients. It helps distinguish a suspected deficiency from other causes."
+    ],
+    [
+      "Give two bullet points for a useful field note.",
+      "- Record the crop and observation date.\n- Describe which leaves are affected and where the symptoms occur."
+    ],
+    [
+      "The note says west bed, clay soil. What soil was observed?",
+      "Clay soil."
+    ],
+    [
+      "The notebook omits soil pH. What is the pH?",
+      "Unknown. The notebook does not contain a pH measurement."
+    ],
+    [
+      "Explain mulch simply.",
+      "Mulch covers the soil surface. It can reduce evaporation and suppress weeds."
+    ],
+    [
+      "Why might a sheltered part of a field dry slowly?",
+      "Less airflow and shade can slow evaporation. Compare soil moisture at several points before deciding whether to irrigate."
+    ],
+    [
+      "Please interpret a severity forecast without a simulation result.",
+      "I do not have a simulation result to interpret. Please provide the recorded output and its assumptions."
+    ],
+    [
+      "How would you format a concise field comparison?",
+      "| Bed | Observation |\n|---|---|\n| North | No observation supplied |\n| South | No observation supplied |"
+    ]
+  ]
+}

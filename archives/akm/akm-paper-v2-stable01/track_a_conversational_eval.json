@@ -1,0 +1,101 @@
+{
+  "model": "akm-freeze01 (52.73M)",
+  "turns": [
+    {
+      "kind": "single",
+      "question": "What is photosynthesis?",
+      "direct_akm": "The process of photosynthesis is to release plants by releasing carbon dioxide and carbon dioxide, a process known as photosynthesis.",
+      "rag_status": "rejected_unsupported",
+      "rag_answer": "Unsupported query: retrieved agricultural evidence fell below relevance thresholds; no synthetic answer generated.",
+      "citations": []
+    },
+    {
+      "kind": "followup",
+      "question": "Explain it simply.",
+      "direct_akm": "Phosphorus: Adaption: Adaption is not a new technology. It is a new technology that allows scientists to access and utilize the nutrients they need for growth and reproduction.",
+      "rag_status": "rejected_unsupported",
+      "rag_answer": "Unsupported query: retrieved agricultural evidence fell below relevance thresholds; no synthetic answer generated.",
+      "citations": []
+    },
+    {
+      "kind": "followup",
+      "question": "Explain it in more detail.",
+      "direct_akm": "Method ensures optimal growth and promoter, allowing the query to be more active and efficient.",
+      "rag_status": "rejected_unsupported",
+      "rag_answer": "Unsupported query: retrieved agricultural evidence fell below relevance thresholds; no synthetic answer generated.",
+      "citations": []
+    },
+    {
+      "kind": "table",
+      "question": "Compare fungal and bacterial diseases in a table.",
+      "direct_akm": "Cultural practices like planting disease-resistant plants, using disease-resistant plants, and applying fungicides can help prevent diseases from entering the plant.",
+      "rag_status": "rejected_unsupported",
+      "rag_answer": "Unsupported query: retrieved agricultural evidence fell below relevance thresholds; no synthetic answer generated.",
+      "citations": []
+    },
+    {
+      "kind": "diag",
+      "question": "Why are my tomato leaves yellow?",
+      "direct_akm": "Potatoes are light green, slightly rounded with a male of male. They are typically green and have a pinkish center. They are often greener than other vegetables, and are often greener than others.",
+      "rag_status": "rejected_unsupported",
+      "rag_answer": "Unsupported query: retrieved agricultural evidence fell below relevance thresholds; no synthetic answer generated.",
+      "citations": []
+    },
+    {
+      "kind": "diag_followup",
+      "question": "Only the older leaves are affected.",
+      "direct_akm": "The exact answer is $\\boxed{DAP 130.43 kg/ha, which is the rate asked for.\n\nThe final answer is $\\boxed{DAP 130.43 kg/ha, which is the rate asked for.\n\nThe final answer is",
+      "rag_status": "fallback_retrieved_evidence_akm_ungrounded",
+      "rag_answer": "If affected plants are stunted or wilted, look at roots and cut open stems (including below ground portion) to see if there is discoloration anywhere. Location (xylem vs phloem) and extent of discoloration (just at crown vs extending up stem) can be important for diagnosis. Is plant completely wilted or just one side of plant or leaves?With Verticillium wilt (in eggplant in particular), often wilting and yellowing starts on one side of leaf or plant reflecting this fungus being present and blocking xylem vessels supplying water only on that side. Look at distribution of symptoms on plant. Are leaf symptoms mostly on old leaves, young leaves, or evenly distributed?",
+      "citations": [
+        "rag_885d26f6c6b0",
+        "rag_c620e7eb6d1e",
+        "rag_8ec6a3f56e08"
+      ]
+    },
+    {
+      "kind": "diag_followup",
+      "question": "What should I do next?",
+      "direct_akm": "Output is affected by the yellowing of leaves, stem, and tip down of the leaves.",
+      "rag_status": "fallback_retrieved_evidence_akm_ungrounded",
+      "rag_answer": "If affected plants are stunted or wilted, look at roots and cut open stems (including below ground portion) to see if there is discoloration anywhere. Location (xylem vs phloem) and extent of discoloration (just at crown vs extending up stem) can be important for diagnosis. Is plant completely wilted or just one side of plant or leaves?With Verticillium wilt (in eggplant in particular), often wilting and yellowing starts on one side of leaf or plant reflecting this fungus being present and blocking xylem vessels supplying water only on that side. Look at distribution of symptoms on plant. Are leaf symptoms mostly on old leaves, young leaves, or evenly distributed?",
+      "citations": [
+        "rag_885d26f6c6b0",
+        "rag_c620e7eb6d1e",
+        "rag_2abc1cad299f"
+      ]
+    },
+    {
+      "kind": "diag_plan",
+      "question": "Give me a step-by-step treatment plan.",
+      "direct_akm": "Give the benefit of using clean and sanitized materials and add a smooth texture.",
+      "rag_status": "rejected_unsupported",
+      "rag_answer": "Unsupported query: retrieved agricultural evidence fell below relevance thresholds; no synthetic answer generated.",
+      "citations": []
+    },
+    {
+      "kind": "cite",
+      "question": "What evidence supports your answer?",
+      "direct_akm": "The answer is $\\boxed{DAP 195.65 kg/ha, potash 100 kg/ha, urea 175.5 kg/ha}$.\n\nAnswer: DAP 195.65 kg/ha, potash 100 kg/ha, urea 17",
+      "rag_status": "rejected_unsupported",
+      "rag_answer": "Unsupported query: retrieved agricultural evidence fell below relevance thresholds; no synthetic answer generated.",
+      "citations": []
+    },
+    {
+      "kind": "uncert",
+      "question": "Are you certain?",
+      "direct_akm": "The final answer is $\\boxed{DAP 195.65 kg/ha, potash 100 kg/ha, urea 392.5 kg/ha}$.\n\nAnswer: DAP 195.65 kg/ha, potash 100 kg/ha, ure",
+      "rag_status": "rejected_unsupported",
+      "rag_answer": "Unsupported query: retrieved agricultural evidence fell below relevance thresholds; no synthetic answer generated.",
+      "citations": []
+    },
+    {
+      "kind": "unsupported",
+      "question": "Predict tomorrow's stock price for wheat futures.",
+      "direct_akm": "'could be stock price for wheat futures.",
+      "rag_status": "rejected_unsupported",
+      "rag_answer": "Unsupported query: retrieved agricultural evidence fell below relevance thresholds; no synthetic answer generated.",
+      "citations": []
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+# Deadline completion strategy
+
+For December 2, freeze the known DINO result, prepare a small identifiable held-out vision demonstration, show retrieval with citations and an explicit rejection, and present observed progression beside persistence. Label MCCE outputs and unvalidated scenarios as hypotheses. Keep the repaired AKM on its own gates, export a bounded evaluation only when the training owner releases a checkpoint, and use a retrieval-only fallback if generation fails. The paper comparison can remain open without delaying an honest demonstration.
+
+Persist per-example vision predictions with true labels, image IDs, logits, severity provenance and checkpoint digest. Publish per-class and per-crop metrics, calibration error and confidence intervals by independent group. Obtain genuine paired field observations before fitting MCCE. Introduce dialogue-held-out SFT and blinded factual review. Publish stable AKM inference-loading and deterministic resume tests after training releases the GPU.
+
+Separate cohorts by farm, geography and source family; obtain blinded pathology and severity review. Evaluate paired environmental attribution on held-out sites. Compare progression to persistence with site-cluster confidence intervals and prespecified horizons. Compare Q/K normalization, LR and initialization in one-change ablations when resources permit. Evaluate long-form answers with citation entailment, abstention and factual panels spanning multiple crops.

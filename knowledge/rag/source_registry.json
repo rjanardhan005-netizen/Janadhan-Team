@@ -1,0 +1,106 @@
+{
+  "total_documents": 2925,
+  "unique_sources": 16,
+  "rejected_contamination_or_duplicates": {
+    "overlap_with_pretrain_or_sft": 538,
+    "internal_duplicate": 12
+  },
+  "sources": [
+    {
+      "source_organization": "UC IPM (UC ANR)",
+      "document_count": 1646,
+      "sample_url": "https://ipm.ucanr.edu/PMG/selectnewpest.apples.html",
+      "license": "UC ANR Public Educational Resource (non-commercial research)"
+    },
+    {
+      "source_organization": "Europe PMC / Peer-Reviewed Journal",
+      "document_count": 404,
+      "sample_url": "https://europepmc.org/article/PMC/PMC8142022",
+      "license": "PubMed/Europe PMC Indexed Abstract (Fair Research Citation)"
+    },
+    {
+      "source_organization": "Clemson Cooperative Extension HGIC",
+      "document_count": 297,
+      "sample_url": "https://hgic.clemson.edu/factsheet/peach-diseases/",
+      "license": "Public University Extension Educational Resource"
+    },
+    {
+      "source_organization": "Cornell University Cooperative Extension",
+      "document_count": 293,
+      "sample_url": "https://www.vegetables.cornell.edu/pest-management/disease-factsheets/",
+      "license": "Public University Extension Educational Resource"
+    },
+    {
+      "source_organization": "CGIAR IRRI Rice Knowledge Bank",
+      "document_count": 190,
+      "sample_url": "http://www.knowledgebank.irri.org/training/fact-sheets/pest-management/diseases",
+      "license": "CC-BY-NC-SA-4.0 / CGIAR Open Access"
+    },
+    {
+      "source_organization": "University of Georgia Cooperative Extension",
+      "document_count": 83,
+      "sample_url": "https://extension.uga.edu/publications/detail.html?number=B1146",
+      "license": "Public University Extension Open Educational Resource"
+    },
+    {
+      "source_organization": "FAO Plant Production and Protection",
+      "document_count": 3,
+      "sample_url": "https://www.fao.org/agriculture/crops/thematic-sitemap/theme/pests/ipm/en/",
+      "license": "CC-BY-NC-SA-3.0 IGO (FAO Open Access)"
+    },
+    {
+      "source_organization": "Zenodo Empirical Field Archive (zenodo_6352735)",
+      "document_count": 1,
+      "sample_url": "https://doi.org/10.5281/zenodo.6352735",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "source_organization": "Zenodo Empirical Field Archive (zenodo_5521310_potato_rpi_1to8dpi)",
+      "document_count": 1,
+      "sample_url": "https://doi.org/10.5281/zenodo.5521310",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "source_organization": "Zenodo Empirical Field Archive (zenodo_6520484_leaf_intensity)",
+      "document_count": 1,
+      "sample_url": "https://doi.org/10.5281/zenodo.6520484",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "source_organization": "Zenodo Empirical Field Archive (zenodo_6520484_leaf_freq)",
+      "document_count": 1,
+      "sample_url": "https://doi.org/10.5281/zenodo.6520484",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "source_organization": "Zenodo Empirical Field Archive (zenodo_15077508_downy_mildew)",
+      "document_count": 1,
+      "sample_url": "https://doi.org/10.5281/zenodo.15077508",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "source_organization": "Zenodo Empirical Field Archive (zenodo_15077508_powdery_mildew)",
+      "document_count": 1,
+      "sample_url": "https://doi.org/10.5281/zenodo.15077508",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "source_organization": "Zenodo Empirical Field Archive (zenodo_5011313_corn_fungicide)",
+      "document_count": 1,
+      "sample_url": "https://doi.org/10.5061/dryad.2463f63",
+      "license": "CC-ZERO"
+    },
+    {
+      "source_organization": "Zenodo Empirical Field Archive (zenodo_15081264_soybean_rust)",
+      "document_count": 1,
+      "sample_url": "https://doi.org/10.5281/zenodo.15081264",
+      "license": "CC-BY-4.0"
+    },
+    {
+      "source_organization": "Zenodo Empirical Field Archive (zenodo_4976364_soybean_rust_ril)",
+      "document_count": 1,
+      "sample_url": "https://doi.org/10.5061/dryad.71qt7",
+      "license": "CC-ZERO"
+    }
+  ]
+}

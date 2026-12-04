@@ -1,0 +1,41 @@
+{
+  "device": "cuda",
+  "encoder_conditioning_max_diff": 2.1942,
+  "fp32_vs_bf16": {
+    "fp32": {
+      "loss": 9.8454,
+      "grad_norm": 25.8686
+    },
+    "bf16": {
+      "loss": 9.8453,
+      "grad_norm": 25.9154
+    }
+  },
+  "tiny_overfit": [
+    {
+      "step": 1,
+      "loss": 9.8453,
+      "gn": 25.9154
+    },
+    {
+      "step": 25,
+      "loss": 5.0556,
+      "gn": 3.6407
+    },
+    {
+      "step": 50,
+      "loss": 1.5653,
+      "gn": 2.0879
+    },
+    {
+      "step": 75,
+      "loss": 0.0321,
+      "gn": 0.0743
+    },
+    {
+      "step": 100,
+      "loss": 0.0189,
+      "gn": 0.0131
+    }
+  ]
+}

@@ -1,0 +1,969 @@
+{
+  "checkpoint": {
+    "path": "C:\\Users\\Janardhan\\Desktop\\Project\\runs\\akm-paper-v2-stable01\\step_5000.pt",
+    "bytes": 1342272742,
+    "sha256": "f586f38718518726e754d5421c15b9e4dd16a4285c8435ec0bc700ecb482c596",
+    "scheduler_last_epoch": 5000,
+    "scheduler_last_lr": [
+      4.993479483328232e-05
+    ]
+  },
+  "sft_checkpoint": "C:\\Users\\Janardhan\\Desktop\\Project\\runs\\akm-paper-v2-stable01-sft5k\\best.pt",
+  "summary": {
+    "continuation": {
+      "greedy": {
+        "avg_distinct_1": 0.4123,
+        "avg_repeat_3gram": 0.2637,
+        "avg_agri_hits": 1.0,
+        "avg_coherence": 0.6907
+      },
+      "temperature": {
+        "avg_distinct_1": 0.8347,
+        "avg_repeat_3gram": 0.0,
+        "avg_agri_hits": 1.2,
+        "avg_coherence": 0.9927
+      },
+      "top_p": {
+        "avg_distinct_1": 0.819,
+        "avg_repeat_3gram": 0.0,
+        "avg_agri_hits": 0.0,
+        "avg_coherence": 0.9917
+      },
+      "repetition_controlled": {
+        "avg_distinct_1": 0.9402,
+        "avg_repeat_3gram": 0.0,
+        "avg_agri_hits": 0.6,
+        "avg_coherence": 1.0
+      }
+    },
+    "multiturn_sft": {
+      "greedy": {
+        "avg_distinct_1": 0.8167,
+        "avg_repeat_3gram": 0.0597,
+        "avg_agri_hits": 0.7,
+        "avg_fact_recall": 0.02,
+        "avg_coherence": 0.8664
+      },
+      "temperature": {
+        "avg_distinct_1": 0.8957,
+        "avg_repeat_3gram": 0.0187,
+        "avg_agri_hits": 0.6,
+        "avg_fact_recall": 0.04,
+        "avg_coherence": 0.973
+      },
+      "top_p": {
+        "avg_distinct_1": 0.9844,
+        "avg_repeat_3gram": 0.0,
+        "avg_agri_hits": 1.1,
+        "avg_fact_recall": 0.04,
+        "avg_coherence": 1.0
+      },
+      "repetition_controlled": {
+        "avg_distinct_1": 0.9725,
+        "avg_repeat_3gram": 0.0,
+        "avg_agri_hits": 0.9,
+        "avg_fact_recall": 0.02,
+        "avg_coherence": 0.9972
+      }
+    }
+  },
+  "continuations": [
+    {
+      "prefix": "Late blight of potato and tomato is caused by the oomycete Phytophthora infestans, which thrives under cool, humid conditions and",
+      "outputs": {
+        "greedy": {
+          "text": "the most common species of the species. The species of the species is the most common species of the species. The species is a species of the species of the",
+          "metrics": {
+            "words": 30,
+            "distinct_1": 0.2333,
+            "distinct_2": 0.3793,
+            "repeat_3gram_rate": 0.5,
+            "agri_term_hits": 0,
+            "fact_recall": null,
+            "coherence_score": 0.4397
+          }
+        },
+        "temperature": {
+          "text": "this plant, which is occurring on the part of the Indian Islands. The plants of this plant grow not only in the world, but this is too a matter",
+          "metrics": {
+            "words": 29,
+            "distinct_1": 0.7241,
+            "distinct_2": 0.9643,
+            "repeat_3gram_rate": 0.0,
+            "agri_term_hits": 1,
+            "fact_recall": null,
+            "coherence_score": 0.9821
+          }
+        },
+        "top_p": {
+          "text": "us. The tarty foliage of the bottom of the torey (or in the edible crown) is referred to as a field or a very thick",
+          "metrics": {
+            "words": 25,
+            "distinct_1": 0.76,
+            "distinct_2": 0.9583,
+            "repeat_3gram_rate": 0.0,
+            "agri_term_hits": 0,
+            "fact_recall": null,
+            "coherence_score": 0.9792
+          }
+        },
+        "repetition_controlled": {
+          "text": "us. The tarty shrub is a virus in California and has a variety of other places to die down the land in the U.S. Ivy",
+          "metrics": {
+            "words": 26,
+            "distinct_1": 0.8462,
+            "distinct_2": 1.0,
+            "repeat_3gram_rate": 0.0,
+            "agri_term_hits": 0,
+            "fact_recall": null,
+            "coherence_score": 1.0
+          }
+        }
+      }
+    },
+    {
+      "prefix": "Integrated pest management combines cultural practices, resistant cultivars, biological control, and targeted chemical applications to",
+      "outputs": {
+        "greedy": {
+          "text": ", and the use of a plant in a field of plant breeding, and the use of a plant in a field of plant breeding.\nThe research is a",
+          "metrics": {
+            "words": 28,
+            "distinct_1": 0.3929,
+            "distinct_2": 0.5926,
+            "repeat_3gram_rate": 0.3846,
+            "agri_term_hits": 1,
+            "fact_recall": null,
+            "coherence_score": 0.604
+          }
+        },
+        "temperature": {
+          "text": "to develop innovative, difficult, improved methods that should be achieved.\nThe project allows us to grow not only one of the safer agricultural producers. Next year,",
+          "metrics": {
+            "words": 26,
+            "distinct_1": 0.9231,
+            "distinct_2": 1.0,
+            "repeat_3gram_rate": 0.0,
+            "agri_term_hits": 0,
+            "fact_recall": null,
+            "coherence_score": 1.0
+          }
+        },
+        "top_p": {
+          "text": ", environmental, public health and public health.\nCampors are interested in maintaining and using more and more sustainable habitat management practices. This project is conducting some",
+          "metrics": {
+            "words": 25,
+            "distinct_1": 0.8,
+            "distinct_2": 0.9583,
+            "repeat_3gram_rate": 0.0,
+            "agri_term_hits": 0,
+            "fact_recall": null,
+            "coherence_score": 0.9792
+          }
+        },
+        "repetition_controlled": {
+          "text": ", environmental and cultural problems in the farm fields. This important strategy is to promote research that help farmers increase production of soybeans from their crops through sustainable agriculture; not",
+          "metrics": {
+            "words": 29,
+            "distinct_1": 1.0,
+            "distinct_2": 1.0,
+            "repeat_3gram_rate": 0.0,
+            "agri_term_hits": 0,
+            "fact_recall": null,
+            "coherence_score": 1.0
+          }
+        }
+      }
+    },
+    {
+      "prefix": "Nitrogen deficiency typically appears first on older lower leaves as uniform chlorosis because nitrogen is",
+      "outputs": {
+        "greedy": {
+          "text": ". The most important part of the plant is to produce a good crop of a crop that is grown in a field or a field. The plant is a very",
+          "metrics": {
+            "words": 30,
+            "distinct_1": 0.6,
+            "distinct_2": 0.8966,
+            "repeat_3gram_rate": 0.0357,
+            "agri_term_hits": 2,
+            "fact_recall": null,
+            "coherence_score": 0.9304
+          }
+        },
+        "temperature": {
+          "text": "this crop, which is occurring on the part of the field. Mystel silage is removed from the ARS ARS program and is a major crop in the field",
+          "metrics": {
+            "words": 28,
+            "distinct_1": 0.7143,
+            "distinct_2": 0.963,
+            "repeat_3gram_rate": 0.0,
+            "agri_term_hits": 1,
+            "fact_recall": null,
+            "coherence_score": 0.9815
+          }
+        },
+        "top_p": {
+          "text": "which are not to have the more organic matter. It is one of the important ingredients of maize and is most important to the environment in particular and in developed countries",
+          "metrics": {
+            "words": 31,
+            "distinct_1": 0.7419,
+            "distinct_2": 1.0,
+            "repeat_3gram_rate": 0.0,
+            "agri_term_hits": 0,
+            "fact_recall": null,
+            "coherence_score": 1.0
+          }
+        },
+        "repetition_controlled": {
+          "text": "which are not easily resistant to salt, but is the natural habitat for some part of this research. It can be found in a particular crop or other production field",
+          "metrics": {
+            "words": 30,
+            "distinct_1": 1.0,
+            "distinct_2": 1.0,
+            "repeat_3gram_rate": 0.0,
+            "agri_term_hits": 2,
+            "fact_recall": null,
+            "coherence_score": 1.0
+          }
+        }
+      }
+    },
+    {
+      "prefix": "Crop rotation breaks pathogen life cycles by depriving host-specific fungi, bacteria, and nematodes of",
+      "outputs": {
+        "greedy": {
+          "text": ", and the use of a plant in a field of plant breeding. The research is a major part of the research program, which is a major part of the",
+          "metrics": {
+            "words": 29,
+            "distinct_1": 0.5172,
+            "distinct_2": 0.7857,
+            "repeat_3gram_rate": 0.1481,
+            "agri_term_hits": 1,
+            "fact_recall": null,
+            "coherence_score": 0.8188
+          }
+        },
+        "temperature": {
+          "text": "resistant crop, which is occurring on the part of the disease. Mystone of weed control has not been evolving, and in others this research has been increased",
+          "metrics": {
+            "words": 27,
+            "distinct_1": 0.8519,
+            "distinct_2": 1.0,
+            "repeat_3gram_rate": 0.0,
+            "agri_term_hits": 3,
+            "fact_recall": null,
+            "coherence_score": 1.0
+          }
+        },
+        "top_p": {
+          "text": "on the existing basis of a human science. The treatment of species is a complex that can be useful in organic farming. As a result, a number of countries",
+          "metrics": {
+            "words": 29,
+            "distinct_1": 0.7931,
+            "distinct_2": 1.0,
+            "repeat_3gram_rate": 0.0,
+            "agri_term_hits": 0,
+            "fact_recall": null,
+            "coherence_score": 1.0
+          }
+        },
+        "repetition_controlled": {
+          "text": "on the existing basis of the program, and it has a similar effect on these types in developing countries. In addition to its research, previously published by European Food",
+          "metrics": {
+            "words": 29,
+            "distinct_1": 0.8966,
+            "distinct_2": 1.0,
+            "repeat_3gram_rate": 0.0,
+            "agri_term_hits": 0,
+            "fact_recall": null,
+            "coherence_score": 1.0
+          }
+        }
+      }
+    },
+    {
+      "prefix": "Powdery mildew fungi differ from downy mildews in that they form superficial white mycelium on leaf surfaces and",
+      "outputs": {
+        "greedy": {
+          "text": ".\nThe plant is a very small, very small, and is a very small, very small, and a small, small, small, and small.",
+          "metrics": {
+            "words": 22,
+            "distinct_1": 0.3182,
+            "distinct_2": 0.5714,
+            "repeat_3gram_rate": 0.25,
+            "agri_term_hits": 1,
+            "fact_recall": null,
+            "coherence_score": 0.6607
+          }
+        },
+        "temperature": {
+          "text": "resistant, olive, and other products. Amishis also have a tendency to find a removed tank not only if it is safer than this. Next, each",
+          "metrics": {
+            "words": 25,
+            "distinct_1": 0.96,
+            "distinct_2": 1.0,
+            "repeat_3gram_rate": 0.0,
+            "agri_term_hits": 1,
+            "fact_recall": null,
+            "coherence_score": 1.0
+          }
+        },
+        "top_p": {
+          "text": "Bresa Pellaph\nSongeto de Natos (Lék)\nThe Porcus is a unique",
+          "metrics": {
+            "words": 12,
+            "distinct_1": 1.0,
+            "distinct_2": 1.0,
+            "repeat_3gram_rate": 0.0,
+            "agri_term_hits": 0,
+            "fact_recall": null,
+            "coherence_score": 1.0
+          }
+        },
+        "repetition_controlled": {
+          "text": "Baptulph is a high-quality and useful way to grow well with its fruit. As it has been known, it will not be infected in",
+          "metrics": {
+            "words": 24,
+            "distinct_1": 0.9583,
+            "distinct_2": 1.0,
+            "repeat_3gram_rate": 0.0,
+            "agri_term_hits": 1,
+            "fact_recall": null,
+            "coherence_score": 1.0
+          }
+        }
+      }
+    }
+  ],
+  "multiturn_eval": [
+    {
+      "id": "mt_eval_01",
+      "crop": "potato",
+      "turns": [
+        {
+          "user": "Dark water-soaked lesions appeared on my potato leaves after cool wet weather. What disease is most likely?",
+          "expected_facts": [
+            "late blight",
+            "phytophthora",
+            "potato",
+            "lesion",
+            "wet"
+          ],
+          "strategies": {
+            "greedy": {
+              "text": "### Rice — Healthy\n\n- **Overview:** On This Page Symptoms and Signs Comments on the Disease Management Symptoms and Signs",
+              "metrics": {
+                "words": 18,
+                "distinct_1": 0.7778,
+                "distinct_2": 0.8824,
+                "repeat_3gram_rate": 0.0625,
+                "agri_term_hits": 1,
+                "fact_recall": 0.0,
+                "coherence_score": 0.9099
+              }
+            },
+            "temperature": {
+              "text": "### Potato — Cample White Amount to Table Nishrow-Dormancy Rice not only one of the most common pathogens of tomatoes grown in",
+              "metrics": {
+                "words": 20,
+                "distinct_1": 0.95,
+                "distinct_2": 1.0,
+                "repeat_3gram_rate": 0.0,
+                "agri_term_hits": 0,
+                "fact_recall": 0.2,
+                "coherence_score": 1.0
+              }
+            },
+            "top_p": {
+              "text": "### Rice — Bacterial Management\n\n- **Overview:** Cufenzeb (Symphs) (san",
+              "metrics": {
+                "words": 8,
+                "distinct_1": 1.0,
+                "distinct_2": 1.0,
+                "repeat_3gram_rate": 0.0,
+                "agri_term_hits": 1,
+                "fact_recall": 0.0,
+                "coherence_score": 1.0
+              }
+            },
+            "repetition_controlled": {
+              "text": "### Rice — Bacterial Rating\n\n- **Overview:** Selanda Aphids , Tucotenoonia t",
+              "metrics": {
+                "words": 9,
+                "distinct_1": 1.0,
+                "distinct_2": 1.0,
+                "repeat_3gram_rate": 0.0,
+                "agri_term_hits": 1,
+                "fact_recall": 0.0,
+                "coherence_score": 1.0
+              }
+            }
+          }
+        },
+        {
+          "user": "What cultural steps should I take immediately to limit spread?",
+          "expected_facts": [
+            "remove",
+            "irrigation",
+            "airflow",
+            "fungicide",
+            "infected"
+          ],
+          "strategies": {
+            "greedy": {
+              "text": "### Rice — Healthy\n\n- **Overview:** On This Page Symptoms and Signs Comments on the Disease Management Symptoms and Signs",
+              "metrics": {
+                "words": 18,
+                "distinct_1": 0.7778,
+                "distinct_2": 0.8824,
+                "repeat_3gram_rate": 0.0625,
+                "agri_term_hits": 1,
+                "fact_recall": 0.0,
+                "coherence_score": 0.9099
+              }
+            },
+            "temperature": {
+              "text": "### Potato — Cample\n\n- **Overview:** Cultural Control Rice not an evolving disease associated with others but also allows a increased",
+              "metrics": {
+                "words": 19,
+                "distinct_1": 1.0,
+                "distinct_2": 1.0,
+                "repeat_3gram_rate": 0.0,
+                "agri_term_hits": 1,
+                "fact_recall": 0.0,
+                "coherence_score": 1.0
+              }
+            },
+            "top_p": {
+              "text": "### Rice — Bacterial P \n\n- **Overview:** TCTHSTROBANGE OIL (NUMBER",
+              "metrics": {
+                "words": 8,
+                "distinct_1": 1.0,
+                "distinct_2": 1.0,
+                "repeat_3gram_rate": 0.0,
+                "agri_term_hits": 1,
+                "fact_recall": 0.0,
+                "coherence_score": 1.0
+              }
+            },
+            "repetition_controlled": {
+              "text": "### Rice — Bacterial P \n\n- **Overview:** In this page we have grown some of the advantages of the disease through",
+              "metrics": {
+                "words": 19,
+                "distinct_1": 0.8947,
+                "distinct_2": 0.9444,
+                "repeat_3gram_rate": 0.0,
+                "agri_term_hits": 2,
+                "fact_recall": 0.0,
+                "coherence_score": 0.9722
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "mt_eval_02",
+      "crop": "tomato",
+      "turns": [
+        {
+          "user": "Lower tomato leaves show brown spots with concentric target-like rings and yellow halos. What is this?",
+          "expected_facts": [
+            "early blight",
+            "alternaria",
+            "concentric",
+            "tomato",
+            "lower"
+          ],
+          "strategies": {
+            "greedy": {
+              "text": "### Tomato — Healthy\n\n- **Overview:** PYLLLLLLLLLLLLLLLL",
+              "metrics": {
+                "words": 5,
+                "distinct_1": 1.0,
+                "distinct_2": 1.0,
+                "repeat_3gram_rate": 0.0,
+                "agri_term_hits": 0,
+                "fact_recall": 0.2,
+                "coherence_score": 0.8333
+              }
+            },
+            "temperature": {
+              "text": "### Tomato — Cample White Amount to Table Nishrow Spot\n\n- **Overview:** Vertoluble white, white",
+              "metrics": {
+                "words": 13,
+                "distinct_1": 0.8462,
+                "distinct_2": 1.0,
+                "repeat_3gram_rate": 0.0,
+                "agri_term_hits": 1,
+                "fact_recall": 0.2,
+                "coherence_score": 1.0
+              }
+            },
+            "top_p": {
+              "text": "### Tomato — Bacterial Fusarium Blight\n\n- **Overview:** SLFXYFLL (Var",
+              "metrics": {
+                "words": 8,
+                "distinct_1": 1.0,
+                "distinct_2": 1.0,
+                "repeat_3gram_rate": 0.0,
+                "agri_term_hits": 2,
+                "fact_recall": 0.2,
+                "coherence_score": 1.0
+              }
+            },
+            "repetition_controlled": {
+              "text": "### Tomato — Bacterial Hybrid\n\n- **Overview:** DIMOYROBANGE OIL (NUMBER",
+              "metrics": {
+                "words": 8,
+                "distinct_1": 1.0,
+                "distinct_2": 1.0,
+                "repeat_3gram_rate": 0.0,
+                "agri_term_hits": 1,
+                "fact_recall": 0.2,
+                "coherence_score": 1.0
+              }
+            }
+          }
+        },
+        {
+          "user": "How can I prevent it in next season's planting?",
+          "expected_facts": [
+            "rotate",
+            "mulch",
+            "airflow",
+            "water",
+            "solanaceous"
+          ],
+          "strategies": {
+            "greedy": {
+              "text": "### Tomato — Healthy\n\n- **Overview:** On This Page Symptoms and Signs Comments on the Disease Management Symptoms and Signs",
+              "metrics": {
+                "words": 18,
+                "distinct_1": 0.7778,
+                "distinct_2": 0.8824,
+                "repeat_3gram_rate": 0.0625,
+                "agri_term_hits": 1,
+                "fact_recall": 0.0,
+                "coherence_score": 0.9099
+              }
+            },
+            "temperature": {
+              "text": "### Tomato — Healthy\n\n- **Overview:** On this page Description of the Pest Damage Management Important Links Description of the",
+              "metrics": {
+                "words": 18,
+                "distinct_1": 0.8333,
+                "distinct_2": 0.8824,
+                "repeat_3gram_rate": 0.0625,
+                "agri_term_hits": 0,
+                "fact_recall": 0.0,
+                "coherence_score": 0.9099
+              }
+            },
+            "top_p": {
+              "text": "### Tomato — Bacterial Timing\n\n- **Overview:** Dalisaan (Malolus 1, HG) —",
+              "metrics": {
+                "words": 9,
+                "distinct_1": 1.0,
+                "distinct_2": 1.0,
+                "repeat_3gram_rate": 0.0,
+                "agri_term_hits": 1,
+                "fact_recall": 0.0,
+                "coherence_score": 1.0
+              }
+            },
+            "repetition_controlled": {
+              "text": "### Tomato — Bacterial Sociated\n\n- **Overview:** As a result, cool temperatures of 3 inches and moderate heat of",
+              "metrics": {
+                "words": 17,
+                "distinct_1": 0.9412,
+                "distinct_2": 1.0,
+                "repeat_3gram_rate": 0.0,
+                "agri_term_hits": 1,
+                "fact_recall": 0.0,
+                "coherence_score": 1.0
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "mt_eval_03",
+      "crop": "rice",
+      "turns": [
+        {
+          "user": "My rice crop has diamond-shaped lesions with gray centers on the leaves. How should I diagnose this?",
+          "expected_facts": [
+            "rice blast",
+            "magnaporthe",
+            "diamond",
+            "lesion",
+            "gray"
+          ],
+          "strategies": {
+            "greedy": {
+              "text": "### Rice — Healthy\n\n- **Overview:** PYLLLLLLLLLLLLLLLL",
+              "metrics": {
+                "words": 5,
+                "distinct_1": 1.0,
+                "distinct_2": 1.0,
+                "repeat_3gram_rate": 0.0,
+                "agri_term_hits": 0,
+                "fact_recall": 0.0,
+                "coherence_score": 0.8333
+              }
+            },
+            "temperature": {
+              "text": "### Rice — Healthy\n\n- **Overview:** On this page Description of the Pest Damage Management Important Links Description of the",
+              "metrics": {
+                "words": 18,
+                "distinct_1": 0.8333,
+                "distinct_2": 0.8824,
+                "repeat_3gram_rate": 0.0625,
+                "agri_term_hits": 0,
+                "fact_recall": 0.0,
+                "coherence_score": 0.9099
+              }
+            },
+            "top_p": {
+              "text": "### Rice — Leaf Spot\n\n- **Overview:** RANGE OF ACTIVITY: Pests: narrow (many and",
+              "metrics": {
+                "words": 12,
+                "distinct_1": 1.0,
+                "distinct_2": 1.0,
+                "repeat_3gram_rate": 0.0,
+                "agri_term_hits": 2,
+                "fact_recall": 0.0,
+                "coherence_score": 1.0
+              }
+            },
+            "repetition_controlled": {
+              "text": "### Rice — Red Scale\n\n- **Overview:** On This Page Symptoms and Signs Comments on the Disease Management Symptoms 1",
+              "metrics": {
+                "words": 18,
+                "distinct_1": 0.8889,
+                "distinct_2": 1.0,
+                "repeat_3gram_rate": 0.0,
+                "agri_term_hits": 1,
+                "fact_recall": 0.0,
+                "coherence_score": 1.0
+              }
+            }
+          }
+        },
+        {
+          "user": "Does excess nitrogen fertilization worsen this disease?",
+          "expected_facts": [
+            "nitrogen",
+            "split",
+            "susceptible",
+            "potassium",
+            "blast"
+          ],
+          "strategies": {
+            "greedy": {
+              "text": "### Rice — Healthy\n\n- **Overview:** On This Page Symptoms and Signs Comments on the Disease Management Symptoms and Signs",
+              "metrics": {
+                "words": 18,
+                "distinct_1": 0.7778,
+                "distinct_2": 0.8824,
+                "repeat_3gram_rate": 0.0625,
+                "agri_term_hits": 1,
+                "fact_recall": 0.0,
+                "coherence_score": 0.9099
+              }
+            },
+            "temperature": {
+              "text": "### Rice — Cample\n\n- **Overview:** Cultural Control Rice not an evolving disease associated with rice this disease, but increased",
+              "metrics": {
+                "words": 18,
+                "distinct_1": 0.8333,
+                "distinct_2": 1.0,
+                "repeat_3gram_rate": 0.0,
+                "agri_term_hits": 1,
+                "fact_recall": 0.0,
+                "coherence_score": 1.0
+              }
+            },
+            "top_p": {
+              "text": "### Rice — Powdery Mildew\n\n- **Overview:** VLOINROW NAME (Details W",
+              "metrics": {
+                "words": 9,
+                "distinct_1": 1.0,
+                "distinct_2": 1.0,
+                "repeat_3gram_rate": 0.0,
+                "agri_term_hits": 1,
+                "fact_recall": 0.0,
+                "coherence_score": 1.0
+              }
+            },
+            "repetition_controlled": {
+              "text": "### Rice — Leaf Scale\n\n- **Overview:** NLIN-ZE (NUMBER 1) 4–2 fl",
+              "metrics": {
+                "words": 11,
+                "distinct_1": 1.0,
+                "distinct_2": 1.0,
+                "repeat_3gram_rate": 0.0,
+                "agri_term_hits": 1,
+                "fact_recall": 0.0,
+                "coherence_score": 1.0
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "mt_eval_04",
+      "crop": "wheat",
+      "turns": [
+        {
+          "user": "Orange-brown dusty pustules are scattered on the upper surface of wheat leaves. What is the pathogen?",
+          "expected_facts": [
+            "leaf rust",
+            "puccinia",
+            "wheat",
+            "pustule",
+            "orange"
+          ],
+          "strategies": {
+            "greedy": {
+              "text": "### Rice — Healthy\n\n- **Overview:** On This Page Symptoms and Signs Comments on the Disease Management Symptoms and Signs",
+              "metrics": {
+                "words": 18,
+                "distinct_1": 0.7778,
+                "distinct_2": 0.8824,
+                "repeat_3gram_rate": 0.0625,
+                "agri_term_hits": 1,
+                "fact_recall": 0.0,
+                "coherence_score": 0.9099
+              }
+            },
+            "temperature": {
+              "text": "### Corn — Cample White Amountree\n\n- **Overview:** It is one of the most commonoluble white scler",
+              "metrics": {
+                "words": 15,
+                "distinct_1": 0.9333,
+                "distinct_2": 1.0,
+                "repeat_3gram_rate": 0.0,
+                "agri_term_hits": 0,
+                "fact_recall": 0.0,
+                "coherence_score": 1.0
+              }
+            },
+            "top_p": {
+              "text": "### Rice — Rice — Downy Mildew\n\n- **Overview:** MYFOREN (Example trade name)",
+              "metrics": {
+                "words": 10,
+                "distinct_1": 0.9,
+                "distinct_2": 1.0,
+                "repeat_3gram_rate": 0.0,
+                "agri_term_hits": 1,
+                "fact_recall": 0.0,
+                "coherence_score": 1.0
+              }
+            },
+            "repetition_controlled": {
+              "text": "### Rice — Powdery Mildew\n\n- **Overview:** Year-Round IPM Program Pages Introduction Preplanted This",
+              "metrics": {
+                "words": 12,
+                "distinct_1": 1.0,
+                "distinct_2": 1.0,
+                "repeat_3gram_rate": 0.0,
+                "agri_term_hits": 1,
+                "fact_recall": 0.0,
+                "coherence_score": 1.0
+              }
+            }
+          }
+        },
+        {
+          "user": "What is the most durable long-term management strategy?",
+          "expected_facts": [
+            "resistant",
+            "cultivar",
+            "flag leaf",
+            "fungicide",
+            "scouting"
+          ],
+          "strategies": {
+            "greedy": {
+              "text": "### Rice — General\n\n- **Overview:** The disease is caused by the disease, which is caused by the disease, is the disease",
+              "metrics": {
+                "words": 20,
+                "distinct_1": 0.5,
+                "distinct_2": 0.6316,
+                "repeat_3gram_rate": 0.2222,
+                "agri_term_hits": 1,
+                "fact_recall": 0.0,
+                "coherence_score": 0.7047
+              }
+            },
+            "temperature": {
+              "text": "### Soybean — Cample\n\n- **Overview:** Cultural Control Rice not an evolving disease associated with wheat this disease affecting wheat yields",
+              "metrics": {
+                "words": 19,
+                "distinct_1": 0.8947,
+                "distinct_2": 1.0,
+                "repeat_3gram_rate": 0.0,
+                "agri_term_hits": 1,
+                "fact_recall": 0.0,
+                "coherence_score": 1.0
+              }
+            },
+            "top_p": {
+              "text": "### Rice — Leaf Scale\n\n- **Overview:** A total of three heavy rust-sized fields in wheat production, the wheat is",
+              "metrics": {
+                "words": 18,
+                "distinct_1": 0.9444,
+                "distinct_2": 1.0,
+                "repeat_3gram_rate": 0.0,
+                "agri_term_hits": 1,
+                "fact_recall": 0.0,
+                "coherence_score": 1.0
+              }
+            },
+            "repetition_controlled": {
+              "text": "### Rice — Fungro\n\n- **Overview:** A short distance of flowering, the three intervals (WHI) that",
+              "metrics": {
+                "words": 14,
+                "distinct_1": 1.0,
+                "distinct_2": 1.0,
+                "repeat_3gram_rate": 0.0,
+                "agri_term_hits": 0,
+                "fact_recall": 0.0,
+                "coherence_score": 1.0
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "mt_eval_05",
+      "crop": "apple",
+      "turns": [
+        {
+          "user": "Olive-green velvety spots are forming on young apple leaves and fruit. What is causing this?",
+          "expected_facts": [
+            "apple scab",
+            "venturia",
+            "velvety",
+            "apple",
+            "fruit"
+          ],
+          "strategies": {
+            "greedy": {
+              "text": "### Orange — Healthy\n\n- **Overview:** PYLLLLLLLLLLLLLLLL",
+              "metrics": {
+                "words": 5,
+                "distinct_1": 1.0,
+                "distinct_2": 1.0,
+                "repeat_3gram_rate": 0.0,
+                "agri_term_hits": 0,
+                "fact_recall": 0.0,
+                "coherence_score": 0.8333
+              }
+            },
+            "temperature": {
+              "text": "### Orange — Healthy\n\n- **Overview:** On this page Description of the Pest Damage Management Important Links Description of the",
+              "metrics": {
+                "words": 18,
+                "distinct_1": 0.8333,
+                "distinct_2": 0.8824,
+                "repeat_3gram_rate": 0.0625,
+                "agri_term_hits": 0,
+                "fact_recall": 0.0,
+                "coherence_score": 0.9099
+              }
+            },
+            "top_p": {
+              "text": "### Orange — Red Scale\n\n- **Overview:** Cucumber Tordage: Blast Fruit Sclerotia leafh",
+              "metrics": {
+                "words": 11,
+                "distinct_1": 1.0,
+                "distinct_2": 1.0,
+                "repeat_3gram_rate": 0.0,
+                "agri_term_hits": 1,
+                "fact_recall": 0.2,
+                "coherence_score": 1.0
+              }
+            },
+            "repetition_controlled": {
+              "text": "### Orange — Red Scale\n\n- **Overview:** Cucumber-Certicillium wilt is not the most important component",
+              "metrics": {
+                "words": 13,
+                "distinct_1": 1.0,
+                "distinct_2": 1.0,
+                "repeat_3gram_rate": 0.0,
+                "agri_term_hits": 0,
+                "fact_recall": 0.0,
+                "coherence_score": 1.0
+              }
+            }
+          }
+        },
+        {
+          "user": "Why is fallen leaf sanitation important in autumn?",
+          "expected_facts": [
+            "overwinter",
+            "leaf litter",
+            "inoculum",
+            "spring",
+            "remove"
+          ],
+          "strategies": {
+            "greedy": {
+              "text": "### Orange — Healthy\n\n- **Overview:** On This Page Symptoms and Signs Comments on the Disease Management Symptoms and Signs",
+              "metrics": {
+                "words": 18,
+                "distinct_1": 0.7778,
+                "distinct_2": 0.8824,
+                "repeat_3gram_rate": 0.0625,
+                "agri_term_hits": 1,
+                "fact_recall": 0.0,
+                "coherence_score": 0.9099
+              }
+            },
+            "temperature": {
+              "text": "### Orange — Cample\n\n- **Overview:** Cultural Control Apple not an evolving disease associated with others but also allows a fungicide",
+              "metrics": {
+                "words": 19,
+                "distinct_1": 1.0,
+                "distinct_2": 1.0,
+                "repeat_3gram_rate": 0.0,
+                "agri_term_hits": 2,
+                "fact_recall": 0.0,
+                "coherence_score": 1.0
+              }
+            },
+            "top_p": {
+              "text": "### Orange — Red Scale\n\n- **Overview:** Pests: editing (hours) and evaluations (unless then",
+              "metrics": {
+                "words": 12,
+                "distinct_1": 1.0,
+                "distinct_2": 1.0,
+                "repeat_3gram_rate": 0.0,
+                "agri_term_hits": 0,
+                "fact_recall": 0.0,
+                "coherence_score": 1.0
+              }
+            },
+            "repetition_controlled": {
+              "text": "### Orange — Red Scale\n\n- **Overview:** Pests: judged; Natural enemies: most Panted fruit, grapes",
+              "metrics": {
+                "words": 13,
+                "distinct_1": 1.0,
+                "distinct_2": 1.0,
+                "repeat_3gram_rate": 0.0,
+                "agri_term_hits": 1,
+                "fact_recall": 0.0,
+                "coherence_score": 1.0
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

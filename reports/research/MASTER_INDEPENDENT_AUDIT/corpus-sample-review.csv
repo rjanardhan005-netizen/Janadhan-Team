@@ -1,0 +1,67 @@
+﻿shard,line,document,excerpt category,sampling
+pretrain_train_part_000.jsonl,130760,pt_0148613,broad,six uniformly sampled per shard; excerpt only
+pretrain_train_part_000.jsonl,47026,pt_0053256,broad,six uniformly sampled per shard; excerpt only
+pretrain_train_part_000.jsonl,116961,pt_0132853,broad,six uniformly sampled per shard; excerpt only
+pretrain_train_part_000.jsonl,40620,pt_0046090,broad,six uniformly sampled per shard; excerpt only
+pretrain_train_part_000.jsonl,55476,pt_0062922,broad,six uniformly sampled per shard; excerpt only
+pretrain_train_part_000.jsonl,58472,pt_0066275,unclear or peripheral,six uniformly sampled per shard; excerpt only
+pretrain_train_part_001.jsonl,37040,baai_v3_rank_250.jsonl_58727,broad,six uniformly sampled per shard; excerpt only
+pretrain_train_part_001.jsonl,24344,baai_v3_rank_250.jsonl_38398,broad,six uniformly sampled per shard; excerpt only
+pretrain_train_part_001.jsonl,39602,baai_v3_rank_250.jsonl_62256,broad,six uniformly sampled per shard; excerpt only
+pretrain_train_part_001.jsonl,20354,baai_v3_rank_250.jsonl_32400,unclear or peripheral,six uniformly sampled per shard; excerpt only
+pretrain_train_part_001.jsonl,57763,baai_v3_rank_250.jsonl_96194,broad,six uniformly sampled per shard; excerpt only
+pretrain_train_part_001.jsonl,60901,baai_v3_rank_250.jsonl_102429,unclear or peripheral,six uniformly sampled per shard; excerpt only
+pretrain_train_part_002.jsonl,69712,baai_v3_rank_250.jsonl_302911,broad,six uniformly sampled per shard; excerpt only
+pretrain_train_part_002.jsonl,38328,baai_v3_rank_250.jsonl_210681,unclear or peripheral,six uniformly sampled per shard; excerpt only
+pretrain_train_part_002.jsonl,139,baai_v3_rank_250.jsonl_130450,broad,six uniformly sampled per shard; excerpt only
+pretrain_train_part_002.jsonl,14392,baai_v3_rank_250.jsonl_158200,broad,six uniformly sampled per shard; excerpt only
+pretrain_train_part_002.jsonl,49439,baai_v3_rank_250.jsonl_236844,broad,six uniformly sampled per shard; excerpt only
+pretrain_train_part_002.jsonl,3301,baai_v3_rank_250.jsonl_135823,broad,six uniformly sampled per shard; excerpt only
+pretrain_train_part_003.jsonl,20456,baai_v3_rank_250.jsonl_405802,unclear or peripheral,six uniformly sampled per shard; excerpt only
+pretrain_train_part_003.jsonl,46917,baai_v3_rank_252.jsonl_55821,broad,six uniformly sampled per shard; excerpt only
+pretrain_train_part_003.jsonl,57795,baai_v3_rank_252.jsonl_115157,unclear or peripheral,six uniformly sampled per shard; excerpt only
+pretrain_train_part_003.jsonl,1339,baai_v3_rank_250.jsonl_323136,broad,six uniformly sampled per shard; excerpt only
+pretrain_train_part_003.jsonl,65047,baai_v3_rank_252.jsonl_150568,broad,six uniformly sampled per shard; excerpt only
+pretrain_train_part_003.jsonl,55139,baai_v3_rank_252.jsonl_96420,broad,six uniformly sampled per shard; excerpt only
+pretrain_train_part_004.jsonl,15713,baai_v3_rank_252.jsonl_319761,broad,six uniformly sampled per shard; excerpt only
+pretrain_train_part_004.jsonl,11010,baai_v3_rank_252.jsonl_277545,unclear or peripheral,six uniformly sampled per shard; excerpt only
+pretrain_train_part_004.jsonl,17780,baai_v3_rank_252.jsonl_328520,unclear or peripheral,six uniformly sampled per shard; excerpt only
+pretrain_train_part_004.jsonl,31940,baai_v3_rank_252.jsonl_408027,broad,six uniformly sampled per shard; excerpt only
+pretrain_train_part_004.jsonl,23140,baai_v3_rank_252.jsonl_351262,broad,six uniformly sampled per shard; excerpt only
+pretrain_train_part_004.jsonl,58400,baai_v3_rank_253.jsonl_172505,broad,six uniformly sampled per shard; excerpt only
+pretrain_train_part_005.jsonl,623,baai_v3_rank_253.jsonl_312210,broad,six uniformly sampled per shard; excerpt only
+pretrain_train_part_005.jsonl,16505,baai_v3_rank_253.jsonl_446883,broad,six uniformly sampled per shard; excerpt only
+pretrain_train_part_005.jsonl,52508,baai_v3_rank_254.jsonl_430296,broad,six uniformly sampled per shard; excerpt only
+pretrain_train_part_005.jsonl,25928,baai_v3_rank_254.jsonl_77701,off-domain,six uniformly sampled per shard; excerpt only
+pretrain_train_part_005.jsonl,25140,baai_v3_rank_254.jsonl_71893,broad,six uniformly sampled per shard; excerpt only
+pretrain_train_part_005.jsonl,35302,baai_v3_rank_254.jsonl_216420,broad,six uniformly sampled per shard; excerpt only
+pretrain_train_part_006.jsonl,20023,baai_v3_rank_256.jsonl_139030,unclear or peripheral,six uniformly sampled per shard; excerpt only
+pretrain_train_part_006.jsonl,17066,baai_v3_rank_256.jsonl_42903,broad,six uniformly sampled per shard; excerpt only
+pretrain_train_part_006.jsonl,28209,baai_v3_rank_256.jsonl_252697,plant disease or pathology,six uniformly sampled per shard; excerpt only
+pretrain_train_part_006.jsonl,17717,baai_v3_rank_256.jsonl_61014,unclear or peripheral,six uniformly sampled per shard; excerpt only
+pretrain_train_part_006.jsonl,15179,baai_v3_rank_255.jsonl_454393,broad,six uniformly sampled per shard; excerpt only
+pretrain_train_part_006.jsonl,34333,baai_v3_rank_256.jsonl_345962,broad,six uniformly sampled per shard; excerpt only
+pretrain_train_part_007.jsonl,57237,ic2_v3_rank_00744_36061,unclear or peripheral,six uniformly sampled per shard; excerpt only
+pretrain_train_part_007.jsonl,60188,ic2_v3_rank_00744_46356,broad,six uniformly sampled per shard; excerpt only
+pretrain_train_part_007.jsonl,7518,baai_v3_rank_251.jsonl_156641,broad,six uniformly sampled per shard; excerpt only
+pretrain_train_part_007.jsonl,39983,ic2_v3_rank_01895_126809,unclear or peripheral,six uniformly sampled per shard; excerpt only
+pretrain_train_part_007.jsonl,35196,ic2_v3_rank_01895_93692,broad,six uniformly sampled per shard; excerpt only
+pretrain_train_part_007.jsonl,7285,baai_v3_rank_251.jsonl_148797,broad,six uniformly sampled per shard; excerpt only
+pretrain_train_part_008.jsonl,19130,ic2_v3_rank_00745_16159,unclear or peripheral,six uniformly sampled per shard; excerpt only
+pretrain_train_part_008.jsonl,23798,ic2_v3_rank_00745_34089,plant disease or pathology,six uniformly sampled per shard; excerpt only
+pretrain_train_part_008.jsonl,32147,ic2_v3_rank_00745_74921,unclear or peripheral,six uniformly sampled per shard; excerpt only
+pretrain_train_part_008.jsonl,3958,ic2_v3_rank_00744_58872,broad,six uniformly sampled per shard; excerpt only
+pretrain_train_part_008.jsonl,13974,ic2_v3_rank_00744_99153,broad,six uniformly sampled per shard; excerpt only
+pretrain_train_part_008.jsonl,38725,ic2_v3_rank_00745_107918,plant disease or pathology,six uniformly sampled per shard; excerpt only
+pretrain_train_part_009.jsonl,40045,ic2_v3_rank_00747_116111,unclear or peripheral,six uniformly sampled per shard; excerpt only
+pretrain_train_part_009.jsonl,19603,ic2_v3_rank_00747_2331,unclear or peripheral,six uniformly sampled per shard; excerpt only
+pretrain_train_part_009.jsonl,5337,ic2_v3_rank_00746_42973,plant disease or pathology,six uniformly sampled per shard; excerpt only
+pretrain_train_part_009.jsonl,29152,ic2_v3_rank_00747_65068,broad,six uniformly sampled per shard; excerpt only
+pretrain_train_part_009.jsonl,3353,ic2_v3_rank_00746_33465,broad,six uniformly sampled per shard; excerpt only
+pretrain_train_part_009.jsonl,42616,ic2_v3_rank_00748_9624,unclear or peripheral,six uniformly sampled per shard; excerpt only
+pretrain_train_part_010.jsonl,72,ic2_v3_rank_00748_11702,broad,six uniformly sampled per shard; excerpt only
+pretrain_train_part_010.jsonl,415,ic2_v3_rank_00748_13497,unclear or peripheral,six uniformly sampled per shard; excerpt only
+pretrain_train_part_010.jsonl,382,ic2_v3_rank_00748_13261,broad,six uniformly sampled per shard; excerpt only
+pretrain_train_part_010.jsonl,4,ic2_v3_rank_00748_11566,unclear or peripheral,six uniformly sampled per shard; excerpt only
+pretrain_train_part_010.jsonl,958,ic2_v3_rank_00748_18553,unclear or peripheral,six uniformly sampled per shard; excerpt only
+pretrain_train_part_010.jsonl,697,ic2_v3_rank_00748_16001,unclear or peripheral,six uniformly sampled per shard; excerpt only
